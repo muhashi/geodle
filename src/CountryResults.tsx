@@ -21,6 +21,7 @@ type CountryData = {
 };
 
 type HintResult = 'correct' | 'up' | 'down' | 'wrong';
+type ResultStatus = 'correct' | 'wrong';
 
 const wrapStyle = {
   wordBreak: 'normal' as const,
@@ -72,6 +73,54 @@ const IconBook = () => (
     <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
   </svg>
 );
+
+function StatusIcon({ status, size }: { status: ResultStatus; size: number | string }) {
+  return (
+    <svg
+      aria-hidden="true"
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth={3.5}
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      style={{ width: size, height: size, display: 'block', flexShrink: 0 }}
+    >
+      {status === 'correct' ? (
+        <path d="M5 12.5l4.5 4.5L19 7" />
+      ) : (
+        <path d="M6 6l12 12M18 6 6 18" />
+      )}
+    </svg>
+  );
+}
+
+// Sits in the corner of a result cell so the tick/cross never changes the
+// content width and can't push text onto another line.
+function StatusBadge({ status }: { status: ResultStatus }) {
+  return (
+    <Box
+      aria-hidden="true"
+      style={{
+        position: 'absolute',
+        top: 'clamp(2px, 0.6vw, 4px)',
+        right: 'clamp(2px, 0.6vw, 4px)',
+        width: 'clamp(12px, 1.7vw, 16px)',
+        height: 'clamp(12px, 1.7vw, 16px)',
+        padding: 1.5,
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: 'center',
+        color: 'white',
+        background: 'rgba(0, 0, 0, 0.24)',
+        borderRadius: '50%',
+        pointerEvents: 'none',
+      }}
+    >
+      <StatusIcon status={status} size="100%" />
+    </Box>
+  );
+}
 
 const IconThermometer = () => (
   <svg {...iconProps}>
@@ -144,7 +193,17 @@ function formatCellValue(columnIndex: number, value: DemographicDataType, isTemp
   }
 }
 
-function ResultCard({ background, textColor, children }: { background: string; textColor?: string; children: ReactNode }) {
+function ResultCard({
+  background,
+  textColor,
+  status,
+  children,
+}: {
+  background: string;
+  textColor?: string;
+  status?: ResultStatus;
+  children: ReactNode;
+}) {
   return (
     <Box
       h="100%"
@@ -158,9 +217,11 @@ function ResultCard({ background, textColor, children }: { background: string; t
         minHeight: 'clamp(48px, 15vw, 88px)',
         minWidth: 0,
         overflow: 'hidden',
+        position: 'relative',
       }}
       className="result-card"
     >
+      {status && <StatusBadge status={status} />}
       <Text
         fw={700}
         c={textColor ?? "white"}
@@ -237,6 +298,7 @@ function MobileStatCard({
     alignItems: 'center',
     justifyContent: 'center',
     gap: 2,
+    position: 'relative' as const,
   };
 
   const isCorrect = hint === 'correct';
@@ -245,6 +307,7 @@ function MobileStatCard({
       style={{ ...sharedBoxStyle, background: isCorrect ? HINT_GREEN : HINT_RED }}
       className="result-card"
     >
+      <StatusBadge status={isCorrect ? 'correct' : 'wrong'} />
       <Tooltip label={tip} withinPortal multiline w={220} events={{ hover: true, focus: true, touch: true }}>
         <Text
           c="white"
@@ -313,18 +376,30 @@ function MobileGuessCard({
         padding: '10px 12px 12px',
       }}
     >
-      <Text
-        fw={800}
-        lang="en"
-        style={{
-          fontSize: '1.1rem',
-          display: 'inline-block',
-          ...(isCorrectGuess ? { background: '#cfe3fb', padding: '1px 8px', borderRadius: 6 } : {}),
-          ...wrapStyle,
-        }}
-      >
-        {shortenCountryName(guessData.country)}
-      </Text>
+      <Box style={{ display: 'flex', alignItems: 'center', gap: 6, minWidth: 0 }}>
+        <Text
+          fw={800}
+          lang="en"
+          style={{
+            fontSize: '1.1rem',
+            display: 'inline-block',
+            ...(isCorrectGuess ? { background: '#cfe3fb', padding: '1px 8px', borderRadius: 6 } : {}),
+            ...wrapStyle,
+          }}
+        >
+          {shortenCountryName(guessData.country)}
+        </Text>
+        <Box
+          aria-hidden="true"
+          style={{
+            color: isCorrectGuess ? HINT_GREEN : HINT_RED,
+            display: 'flex',
+            flexShrink: 0,
+          }}
+        >
+          <StatusIcon status={isCorrectGuess ? 'correct' : 'wrong'} size="clamp(14px, 4vw, 18px)" />
+        </Box>
+      </Box>
 
       <Grid columns={3} gap={6} mt={8}>
         {COLUMNS.map(({label}, columnIndex) => {
@@ -446,7 +521,10 @@ function Results({
           return (
             <Fragment key={guessData.country}>
               <Grid.Col span={1} style={colStyle}>
-                <ResultCard background={isCorrectGuess ? HINT_GREEN : HINT_RED}>
+                <ResultCard
+                  background={isCorrectGuess ? HINT_GREEN : HINT_RED}
+                  status={isCorrectGuess ? 'correct' : 'wrong'}
+                >
                   {shortenCountryName(guessData.country)}
                 </ResultCard>
               </Grid.Col>
@@ -457,7 +535,10 @@ function Results({
 
                 return (
                   <Grid.Col span={1} key={`${guessData.country}-${COLUMNS[i].label}`} style={colStyle}>
-                    <ResultCard background={hint === 'correct' ? HINT_GREEN : HINT_RED}>
+                    <ResultCard
+                      background={hint === 'correct' ? HINT_GREEN : HINT_RED}
+                      status={hint === 'correct' ? 'correct' : 'wrong'}
+                    >
                       {displayValue}
                       {hint === 'up' && ' ↑'}
                       {hint === 'down' && ' ↓'}
