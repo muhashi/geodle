@@ -13,7 +13,7 @@ import { ColorSchemeScript, MantineProvider, Box, Container, useMantineTheme, Ba
 import { IconBrandGithub, IconCoffee, IconHistory, IconMail, IconMoon, IconSettings, IconSun } from "@tabler/icons-react";
 import { useDisclosure, useMediaQuery } from "@mantine/hooks";
 import SettingsProvider, { useSettings } from "../src/SettingsProvider";
-import theme from "../src/theme";
+import theme, { themeResolver } from "../src/theme";
 import TitleLogo from "../src/Title";
 import { AdBanner } from "../src/AdSense";
 import { dayNumber } from "../src/country";
@@ -274,7 +274,7 @@ function AppLayout() {
 
 export default function App() {
   return (
-    <MantineProvider theme={theme} defaultColorScheme="light">
+    <MantineProvider theme={theme} cssVariablesResolver={themeResolver} defaultColorScheme="light">
       <SettingsProvider>
         <AppLayout />
       </SettingsProvider>

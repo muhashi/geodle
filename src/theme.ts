@@ -1,14 +1,15 @@
 import {
-    ActionIcon,
-    Badge,
-    Button,
-    createTheme,
-    Modal,
-    Overlay,
-    Paper,
-    Text,
-    Title,
-    Switch,
+  ActionIcon,
+  Badge,
+  Button,
+  createTheme,
+  CSSVariablesResolver,
+  Modal,
+  Overlay,
+  Paper,
+  Switch,
+  Text,
+  Title,
 } from '@mantine/core';
 
 declare module '@mantine/core' {
@@ -17,6 +18,16 @@ declare module '@mantine/core' {
     gridLine: string;
   }
 }
+
+const resolver: CSSVariablesResolver = (theme) => ({
+  variables: {},
+  light: {
+    '--mantine-color-dimmed': theme.colors.gray[7],
+  },
+  dark: {
+    '--mantine-color-dimmed': theme.colors.dark[2],
+  },
+});
 
 export const theme = createTheme({
   primaryColor: 'green',
@@ -89,7 +100,7 @@ export const theme = createTheme({
       },
       styles: {
         root: {
-            userSelect: 'none',
+          userSelect: 'none',
         },
       },
     }),
@@ -146,3 +157,5 @@ export const theme = createTheme({
 });
 
 export default theme;
+
+export const themeResolver = resolver;
