@@ -264,6 +264,12 @@ export function UpdatesPage({ onBack }: { onBack: () => void }) {
   return (
     <StaticPage title="Updates" onBack={onBack}>
       <Update
+        date="Dec 9, 2026"
+        lines={[
+          "Add santa hat!",
+        ]}
+      />
+      <Update
         date="Dec 1, 2026"
         lines={[
           "Add x or ✓ indicators to cells to assist colourblind users.",
