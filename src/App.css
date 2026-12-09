@@ -53,8 +53,26 @@
 
 @keyframes bounce {
   100% {
-    top: -10px;
+    top: 3px;
   }
+}
+
+/* Christmas theme */
+
+.christmas-title {
+  position: relative;
+}
+
+.santa-hat {
+  position: absolute;
+  top: -24px;
+  left: 50%;
+  width: 64px;
+  height: auto;
+  pointer-events: none;
+  transform: translateX(-50%) rotate(7deg);
+  transform-origin: 50% 90%;
+  z-index: 1;
 }
 
 .home-action-card:hover {
