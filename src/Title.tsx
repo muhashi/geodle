@@ -32,15 +32,6 @@ function SantaHat() {
         d="M7 52C10 33 22 12 38 5c10-4 20-2 23 7-5-4-12-2-15 5 8 3 12 11 11 22L7 52Z"
         fill="#c93a2e"
       />
-      {/* Fold highlight */}
-      <path
-        d="M17 46C20 31 29 17 41 11"
-        fill="none"
-        stroke="#e8705f"
-        strokeWidth="5"
-        strokeLinecap="round"
-        opacity="0.5"
-      />
       {/* Fluffy brim */}
       <rect
         x="2"

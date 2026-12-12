@@ -80,8 +80,8 @@ function HomeActionCard({
           ? 'var(--mantine-color-gray-2)'
           : (emphasized ? 'var(--mantine-color-ink-6)' : 'var(--mantine-color-body)'),
         border: disabled
-          ? '2px solid var(--mantine-color-gray-4)'
-          : (emphasized ? 'none' : '2px solid var(--mantine-color-ink-6)'),
+          ? '1px solid var(--mantine-color-gray-4)'
+          : (emphasized ? '1px solid var(--mantine-color-ink-9)' : '1px solid color-mix(in srgb, var(--mantine-color-ink-6) 18%, transparent)'),
         borderRadius: 'var(--mantine-radius-xl)',
         transition: 'transform 0.1s ease-in-out, filter 0.1s ease-in-out',
         opacity: disabled ? 0.7 : 1,
@@ -91,7 +91,7 @@ function HomeActionCard({
       <Text fw={700} fz="lg" c={disabled ? 'dimmed' : (emphasized ? 'white' : 'ink')}>
         {title}
       </Text>
-      <Text fz="xs" c={disabled ? 'dimmed' : (emphasized ? 'ink.1' : 'dimmed')}>
+      <Text fz="xs" c={disabled ? 'dimmed' : (emphasized ? 'ink.1' : 'dimmed')} style={{ fontVariantNumeric: 'tabular-nums' }}>
         {subtitle}
       </Text>
     </UnstyledButton>

@@ -1,4 +1,5 @@
 import { Box, Button, Group, Paper, SimpleGrid, Stack, Text } from '@mantine/core';
+import { useMediaQuery } from '@mantine/hooks';
 import Cookies from 'js-cookie';
 import { useEffect, useMemo, useState } from 'react';
 import ConfettiExplosion from 'react-confetti-blast';
@@ -44,11 +45,6 @@ const correctData: CountryData = {
 
 const TOTAL_GUESSES = 7;
 
-const AD_SLOTS = {
-  GAME_BANNER_TOP: '5571804104',
-  GAME_BANNER_BOTTOM: '1712450148',
-};
-
 function pickRandomCountryData(): CountryData {
   const name = wordlist[Math.floor(Math.random() * wordlist.length)];
   const data = getData(name);
@@ -86,7 +82,7 @@ function loadStatistics(): Statistics {
 function VerticalText({ top, bottom }: { top: string | number; bottom: string }) {
   return (
     <Stack gap={2} align="center">
-      <Text fw={600} fz="lg">{top}</Text>
+      <Text fw={700} fz="lg" style={{ fontVariantNumeric: 'tabular-nums' }}>{top}</Text>
       <Text fz="xs" c="dimmed" tt="uppercase">{bottom}</Text>
     </Stack>
   );
@@ -157,6 +153,7 @@ export function GamePage({
   const [isWon, setIsWon] = useState(false);
   const [hasLoadedSavedGame, setHasLoadedSavedGame] = useState(mode !== 'daily');
   const { tempFahrenheit, areaMiles } = useSettings();
+  const isMobile = useMediaQuery('(max-width: 600px)');
 
   const [target, setTarget] = useState<CountryData | null>(() => (mode === 'daily' ? correctData : null));
   useEffect(() => {
@@ -232,7 +229,7 @@ export function GamePage({
   return (
     <Stack align="center" gap="sm" mb="10vh">
       <Group gap="xs" justify="center" wrap="nowrap">
-        {!isDone && <Box style={{ width: 20, height: 20, visibility: 'hidden' }} />}
+        {!isDone && !isMobile &&<Box style={{ width: 20, height: 20, visibility: 'hidden' }} />}
         <Text ta="center" fw={500}>
           {isDone
             ? (mode === 'daily' ? 'Come back tomorrow for a new country!' : (isWon ? 'Amazing geography skills!' : 'Better luck next time!'))

@@ -16,6 +16,8 @@ import SettingsProvider, { useSettings } from "../src/SettingsProvider";
 import theme, { themeResolver } from "../src/theme";
 import TitleLogo from "../src/Title";
 import { dayNumber } from "../src/country";
+import "@fontsource-variable/public-sans";
+import "@fontsource-variable/public-sans/wght-italic.css";
 import "../src/index.css";
 import "@mantine/core/styles.css";
 import "../src/App.css";

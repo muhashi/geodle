@@ -7,7 +7,12 @@
 
   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 */
+:root {
+  --geodle-original-font: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+}
+
 .title-text {
+  font-family: var(--geodle-original-font);
   user-select: none;
   width: 100%;
   height: 100px;
@@ -25,6 +30,14 @@
   font-size: 50px;
   color: #00a68a;
   font-weight: 1000;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.result-arrow {
+  font-family: var(--geodle-original-font);
 }
 
 .title-text span:nth-child(2) {
@@ -81,6 +94,15 @@
 
 .home-action-card:hover:not([aria-disabled='true']) {
   filter: brightness(1.15);
+}
+
+.home-action-card:focus-visible {
+  outline: 3px solid color-mix(in srgb, var(--mantine-color-green-6) 55%, transparent);
+  outline-offset: 3px;
+}
+
+.mantine-Switch-root, .mantine-Switch-root * {
+  cursor: pointer;
 }
 
 .settings-switch[data-checked="false"] .mantine-Switch-track {

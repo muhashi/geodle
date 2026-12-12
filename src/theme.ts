@@ -29,9 +29,30 @@ const resolver: CSSVariablesResolver = (theme) => ({
   },
 });
 
+const publicSans = '"Public Sans Variable", "Public Sans", Helvetica, "Helvetica Neue", Arial, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif';
+
 export const theme = createTheme({
   primaryColor: 'green',
   defaultRadius: 'lg',
+  fontFamily: publicSans,
+  headings: {
+    fontFamily: publicSans,
+    fontWeight: '800',
+  },
+  fontSizes: {
+    xs: '0.8125rem',
+    sm: '0.9375rem',
+    md: '1.0625rem',
+    lg: '1.1875rem',
+    xl: '1.3125rem',
+  },
+  lineHeights: {
+    xs: '1.4',
+    sm: '1.45',
+    md: '1.5',
+    lg: '1.55',
+    xl: '1.55',
+  },
 
   white: '#fffdf7',
 
@@ -113,6 +134,11 @@ export const theme = createTheme({
       defaultProps: {
         radius: 'xl',
       },
+      styles: {
+        root: {
+          border: '1px solid color-mix(in srgb, var(--mantine-color-ink-6) 16%, transparent)',
+        },
+      },
     }),
     Modal: Modal.extend({
       defaultProps: {
@@ -144,7 +170,7 @@ export const theme = createTheme({
     Title: Title.extend({
       defaultProps: {
         c: 'ink.6',
-        fw: 700,
+        fw: 800,
       },
     }),
     Switch: Switch.extend({

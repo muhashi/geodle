@@ -5,6 +5,7 @@
   "type": "module",
   "homepage": "https://geodle.me",
   "dependencies": {
+    "@fontsource-variable/public-sans": "^5.3.1",
     "@mantine/core": "^9.6.1",
     "@mantine/hooks": "^9.6.1",
     "@react-router/dev": "^8.3.1",

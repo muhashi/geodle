@@ -330,8 +330,9 @@ function MobileStatCard({
       </Tooltip>
       <Text fw={700} c="white" ta="center" lang="en" style={{ fontSize: '0.78rem', ...wrapStyle }}>
           {displayValue}
-          {hint === 'up' && ' ↑'}
-          {hint === 'down' && ' ↓'}
+          {(hint === 'up' || hint === 'down') && (
+            <span className="result-arrow">{hint === 'up' ? ' ↑' : ' ↓'}</span>
+          )}
       </Text>
     </Box>
   );
@@ -389,16 +390,6 @@ function MobileGuessCard({
         >
           {shortenCountryName(guessData.country)}
         </Text>
-        <Box
-          aria-hidden="true"
-          style={{
-            color: isCorrectGuess ? HINT_GREEN : HINT_RED,
-            display: 'flex',
-            flexShrink: 0,
-          }}
-        >
-          <StatusIcon status={isCorrectGuess ? 'correct' : 'wrong'} size="clamp(14px, 4vw, 18px)" />
-        </Box>
       </Box>
 
       <Grid columns={3} gap={6} mt={8}>
@@ -431,7 +422,7 @@ function MobileResults({
   isAreaMiles: boolean;
 }) {
   return (
-    <Box w="95%" maw="50rem" mx="auto">
+    <Box w="100%" maw="50rem" mx="auto">
       <Box style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
         {[...guessesData].reverse().map((guessData) => (
           <MobileGuessCard key={guessData.country} guessData={guessData} correctData={correctData} isTempFahrenheit={isTempFahrenheit} isAreaMiles={isAreaMiles} />
@@ -540,8 +531,9 @@ function Results({
                       status={hint === 'correct' ? 'correct' : 'wrong'}
                     >
                       {displayValue}
-                      {hint === 'up' && ' ↑'}
-                      {hint === 'down' && ' ↓'}
+                      {(hint === 'up' || hint === 'down') && (
+                        <span className="result-arrow">{hint === 'up' ? ' ↑' : ' ↓'}</span>
+                      )}
                     </ResultCard>
                   </Grid.Col>
                 );
