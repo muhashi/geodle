@@ -15,7 +15,6 @@ import { useDisclosure, useMediaQuery } from "@mantine/hooks";
 import SettingsProvider, { useSettings } from "../src/SettingsProvider";
 import theme, { themeResolver } from "../src/theme";
 import TitleLogo from "../src/Title";
-import { AdBanner } from "../src/AdSense";
 import { dayNumber } from "../src/country";
 import "../src/index.css";
 import "@mantine/core/styles.css";
@@ -33,6 +32,9 @@ export function Layout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" data-mantine-color-scheme="light">
       <head>
+        {/* Must be the very first script in <head>, before GTM/gtag/Mediavine,
+            so Mediavine's googletag queue exists before any of them load. */}
+        <script dangerouslySetInnerHTML={{ __html: 'window.googletag = window.googletag || {cmd: []};' }} />
         <ColorSchemeScript defaultColorScheme="light" />
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -241,16 +243,11 @@ function AppLayout() {
       }}
     >
       <Box className="app-layout">
-        {/* <Box className="side-ad">
-          <AdBanner
-            key={`left-${verticalAdRefreshKey}`}
-            slot={AD_SLOTS.DESKTOP_LEFT_RAIL}
-            responsive={false}
-            format="vertical"
-            refreshKey={verticalAdRefreshKey}
-            style={{ maxWidth: 180, maxHeight: '100dvh' }}
-          />
-        </Box> */}
+        {/* Mediavine sidebar rails (desktop only via .side-ad). Rendered in the
+            prerendered HTML so the slots exist from the moment the page loads. */}
+        <Box className="side-ad side-ad-left">
+          <div className="mv_slot_target" data-slot="sidebarBtf"></div>
+        </Box>
 
         <Container size="sm" px="md" py="md" style={{ flex: 1, minWidth: 0 }}>
           {/* reuse Header from src/App.tsx */}
@@ -258,16 +255,9 @@ function AppLayout() {
           <Outlet />
         </Container>
 
-        {/* <Box className="side-ad">
-          <AdBanner
-            key={`right-${verticalAdRefreshKey}`}
-            slot={AD_SLOTS.DESKTOP_RIGHT_RAIL}
-            responsive={false}
-            format="vertical"
-            refreshKey={verticalAdRefreshKey}
-            style={{ maxWidth: 180, maxHeight: '100dvh' }}
-          />
-        </Box> */}
+        <Box className="side-ad side-ad-right">
+          <div className="mv_slot_target" data-slot="sidebarBtf"></div>
+        </Box>
       </Box>
     </Box>
   );

@@ -2,7 +2,6 @@ import { Box, Group, Stack, Text, UnstyledButton } from "@mantine/core";
 import Cookies from "js-cookie";
 import { useEffect, useState } from "react";
 import { Link, useNavigate } from "react-router";
-import { AdBanner } from "../../src/AdSense";
 import { correctCountry, dayNumber } from "../../src/country";
 import { Footer as FooterView } from "../../src/Footer";
 import { MoreGamesButton } from "../components/GamePage";
@@ -157,10 +156,6 @@ export default function Home() {
           </Box>
         </Group>
       </Stack>
-
-      {/* <Box className="horizontal-ad-slot">
-        <AdBanner format="horizontal" responsive={false} slot={AD_SLOTS.HOME_BANNER} style={{ maxWidth: '100dvw', width: '100%', maxHeight: '120px' }} />
-      </Box> */}
 
       <Stack align="center" gap="md">
         <MoreGamesButton />

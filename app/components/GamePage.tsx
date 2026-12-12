@@ -2,7 +2,6 @@ import { Box, Button, Group, Paper, SimpleGrid, Stack, Text } from '@mantine/cor
 import Cookies from 'js-cookie';
 import { useEffect, useMemo, useState } from 'react';
 import ConfettiExplosion from 'react-confetti-blast';
-import { AdBanner } from "../../src/AdSense";
 import {
   correctContinent,
   correctCountry,
@@ -232,12 +231,6 @@ export function GamePage({
 
   return (
     <Stack align="center" gap="sm" mb="10vh">
-      {/* {isDone && (
-        <Box className="horizontal-ad-slot">
-          <AdBanner format="horizontal" responsive={false} slot={AD_SLOTS.GAME_BANNER_TOP} style={{ maxWidth: '100dvw', width: '100%', maxHeight: '120px' }} />
-        </Box>
-      )} */}
-
       <Group gap="xs" justify="center" wrap="nowrap">
         {!isDone && <Box style={{ width: 20, height: 20, visibility: 'hidden' }} />}
         <Text ta="center" fw={500}>
@@ -278,12 +271,6 @@ export function GamePage({
 
       {!isDone && (
         <Results guessesData={guessesData} correctData={target} isTempFahrenheit={tempFahrenheit} isAreaMiles={areaMiles} />
-      )}
-
-      {!isDone && (
-        <Box className="horizontal-ad-slot">
-          <AdBanner format="horizontal" responsive={false} slot={AD_SLOTS.GAME_BANNER_BOTTOM} style={{ maxWidth: '100dvw', width: '100%', maxHeight: '120px' }} />
-        </Box>
       )}
     </Stack>
   );
