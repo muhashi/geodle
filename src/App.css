@@ -26,7 +26,7 @@
   position: relative;
   top: 10px;
   display: inline-block;
-  animation: bounce 0.3s ease 6 alternate;
+  animation: bounce 0.32s cubic-bezier(0.34, 1.56, 0.64, 1) 6 alternate;
   font-size: 50px;
   color: #00a68a;
   font-weight: 1000;
@@ -103,6 +103,22 @@
 
 .mantine-Switch-root, .mantine-Switch-root * {
   cursor: pointer;
+}
+
+/* Result rows animate in (staggered via inline animation-delay per row/cell). */
+@keyframes result-in {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.result-card {
+  animation: result-in 0.35s ease-out backwards;
 }
 
 .settings-switch[data-checked="false"] .mantine-Switch-track {

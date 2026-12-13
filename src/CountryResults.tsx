@@ -1,4 +1,4 @@
-import { Fragment, ReactNode, JSX } from 'react';
+import { Fragment, ReactNode, JSX, CSSProperties } from 'react';
 import { Box, Grid, Text, Tooltip } from '@mantine/core';
 import { useMediaQuery } from '@mantine/hooks';
 
@@ -198,11 +198,13 @@ function ResultCard({
   textColor,
   status,
   children,
+  style,
 }: {
   background: string;
   textColor?: string;
   status?: ResultStatus;
   children: ReactNode;
+  style?: CSSProperties;
 }) {
   return (
     <Box
@@ -218,6 +220,7 @@ function ResultCard({
         minWidth: 0,
         overflow: 'hidden',
         position: 'relative',
+        ...style,
       }}
       className="result-card"
     >
@@ -280,11 +283,13 @@ function MobileStatCard({
   hint,
   displayValue,
   tip,
+  style,
 }: {
   columnIndex: number;
   hint: HintResult;
   displayValue: string;
   tip: string;
+  style?: CSSProperties;
 }) {
   const { label } = COLUMNS[columnIndex];
 
@@ -304,7 +309,7 @@ function MobileStatCard({
   const isCorrect = hint === 'correct';
   return (
     <Box
-      style={{ ...sharedBoxStyle, background: isCorrect ? HINT_GREEN : HINT_RED }}
+      style={{ ...sharedBoxStyle, background: isCorrect ? HINT_GREEN : HINT_RED, ...style }}
       className="result-card"
     >
       <StatusBadge status={isCorrect ? 'correct' : 'wrong'} />
@@ -343,11 +348,13 @@ function MobileGuessCard({
   correctData,
   isTempFahrenheit,
   isAreaMiles,
+  animationDelay = 0,
 }: {
   guessData: CountryData;
   correctData: CountryData;
   isTempFahrenheit: boolean;
   isAreaMiles: boolean;
+  animationDelay?: number;
 }) {
   const isCorrectGuess = guessData.country === correctData.country;
 
@@ -401,7 +408,7 @@ function MobileGuessCard({
 
           return (
             <Grid.Col span={1} key={label} style={colStyle}>
-              <MobileStatCard columnIndex={columnIndex} hint={hint} displayValue={displayValue} tip={tip} />
+              <MobileStatCard columnIndex={columnIndex} hint={hint} displayValue={displayValue} tip={tip} style={{ animationDelay: `${animationDelay + columnIndex * 30}ms` }} />
             </Grid.Col>
           );
         })}
@@ -424,8 +431,8 @@ function MobileResults({
   return (
     <Box w="100%" maw="50rem" mx="auto">
       <Box style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
-        {[...guessesData].reverse().map((guessData) => (
-          <MobileGuessCard key={guessData.country} guessData={guessData} correctData={correctData} isTempFahrenheit={isTempFahrenheit} isAreaMiles={isAreaMiles} />
+        {[...guessesData].reverse().map((guessData, rowIndex) => (
+          <MobileGuessCard key={guessData.country} guessData={guessData} correctData={correctData} isTempFahrenheit={isTempFahrenheit} isAreaMiles={isAreaMiles} animationDelay={rowIndex * 40} />
         ))}
       </Box>
     </Box>
@@ -490,7 +497,7 @@ function Results({
         })}
 
         {/* Guess rows */}
-        {[...guessesData].reverse().map((guessData) => {
+        {[...guessesData].reverse().map((guessData, rowIndex) => {
           const guessValues: DemographicDataType[] = [
             guessData.continent,
             guessData.population,
@@ -515,6 +522,7 @@ function Results({
                 <ResultCard
                   background={isCorrectGuess ? HINT_GREEN : HINT_RED}
                   status={isCorrectGuess ? 'correct' : 'wrong'}
+                  style={{ animationDelay: `${rowIndex * 40}ms` }}
                 >
                   {shortenCountryName(guessData.country)}
                 </ResultCard>
@@ -529,6 +537,7 @@ function Results({
                     <ResultCard
                       background={hint === 'correct' ? HINT_GREEN : HINT_RED}
                       status={hint === 'correct' ? 'correct' : 'wrong'}
+                      style={{ animationDelay: `${rowIndex * 40 + (i + 1) * 30}ms` }}
                     >
                       {displayValue}
                       {(hint === 'up' || hint === 'down') && (
