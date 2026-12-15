@@ -245,8 +245,6 @@ function AppLayout() {
       }}
     >
       <Box className="app-layout">
-        {/* Mediavine sidebar rails (desktop only via .side-ad). Rendered in the
-            prerendered HTML so the slots exist from the moment the page loads. */}
         <Box className="side-ad side-ad-left">
           <div className="mv_slot_target" data-slot="sidebarBtf"></div>
         </Box>

@@ -138,27 +138,14 @@
 }
 
 .side-ad {
-  width: 160px;
+  width: 300px;
   flex-shrink: 0;
   position: sticky;
   top: 24px;
   align-self: flex-start;
 }
 
-.horizontal-ad-slot {
-  max-width: 728px;
-  width: 100%;
-  margin-left: auto;
-  margin-right: auto;
-}
-
-@media (min-width: 75em) {
-  .horizontal-ad-slot {
-    display: none !important;
-  }
-}
-
-@media (max-width: 74.99em) {
+@media (max-width: 1399px) {
   .side-ad {
     display: none !important;
   }
