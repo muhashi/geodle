@@ -151,7 +151,7 @@ export function PrivacyPage({ onBack }: { onBack: () => void }) {
   return (
     <StaticPage title="Privacy Policy" onBack={onBack}>
       <Text size="sm" c="dimmed">
-        Effective date: August 12, 2026
+        Effective date: December 18, 2026
       </Text>
       <Text>
         At Geodle (&quot;we,&quot; &quot;our,&quot; or &quot;us&quot;), we prioritize your privacy and are committed to protecting your personal information. This Privacy Policy explains how we collect, use, and safeguard your data when you visit and use geodle.me (&quot;the Website&quot;). By using Geodle, you agree to the terms outlined in this Privacy Policy.
@@ -164,7 +164,7 @@ export function PrivacyPage({ onBack }: { onBack: () => void }) {
         <ul>
           <li>Automatically Collected Information: Device information, IP address, browser type, operating system, and general usage data (such as pages viewed and session duration).</li>
           <li>Analytics Identifiers: Cookies and pseudonymous identifiers set by Google Tag Manager / Google Analytics to help us understand how the Website is used.</li>
-          <li>Advertising Identifiers: Cookies and identifiers set by Google AdSense to serve and personalize ads. See &quot;Advertising&quot; below.</li>
+          <li>Advertising Identifiers: Cookies and identifiers set by Mediavine to serve and personalize ads. See &quot;Mediavine Programmatic Advertising&quot; below.</li>
           <li>Gameplay Data: We store your game statistics such as your streak, scores, and past results, in cookies on your own device so they persist between visits. This data stays local to your browser; we do not collect or store it on our servers.</li>
           <li>Engagement Identifiers: Cookies or identifiers set by Playlight (see &quot;Other Third-Party Services&quot; below) on game results pages.</li>
         </ul>
@@ -185,8 +185,8 @@ export function PrivacyPage({ onBack }: { onBack: () => void }) {
       <Text component="div">
         We do not sell your personal information. The third parties that receive data about your visit are:
         <ul>
-          <li>Google Analytics / Google Tag Manager, used for website analytics. Google&apos;s handling of this data is described at https://policies.google.com/technologies/partner-sites.</li>
-          <li>Google AdSense, used to serve advertisements. Google uses cookies and advertising identifiers to serve personalized and non-personalized ads. Learn more at https://policies.google.com/technologies/ads and https://policies.google.com/privacy. You can manage personalized ads at https://adssettings.google.com.</li>
+          <li>Google Analytics / Google Tag Manager, used for website analytics. Google&apos;s handling of this data is described at <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noreferrer noopener nofollow">https://policies.google.com/technologies/partner-sites</a>.</li>
+          <li>Mediavine, used to serve advertisements. See &quot;Mediavine Programmatic Advertising&quot; below.</li>
           <li>Playlight, an exit-intent engagement SDK loaded on game results pages that may recommend related sites you might enjoy. See &quot;Other Third-Party Services&quot; below for details.</li>
         </ul>
         We may also disclose information if required by law or to protect our rights, safety, or property.
@@ -211,30 +211,30 @@ export function PrivacyPage({ onBack }: { onBack: () => void }) {
         <ul>
           <li>Gameplay cookies: We use cookies to store your streak, scores, and past results directly on your device, so your progress carries over between visits. These stay on your device and are not sent to us.</li>
           <li>Analytics cookies: We use Google Tag Manager to load Google Analytics, which sets cookies and collects pseudonymous usage data (such as pages viewed and session duration) to help us understand how the Website is used.</li>
-          <li>Advertising cookies: We use Google AdSense to serve ads. AdSense uses cookies, including the DoubleClick cookie, to serve personalized or non-personalized ads based on your visits to this and other sites. You can opt out of personalized advertising by visiting https://adssettings.google.com or https://www.aboutads.info/choices. See https://policies.google.com/technologies/ads for details.</li>
-          <li>Engagement cookies: Playlight, loaded on game results pages, may set its own cookies or identifiers to recommend related sites. See https://playlight.dev/privacy for details.</li>
+          <li>Advertising cookies: See &quot;Mediavine Programmatic Advertising&quot; below.</li>
+          <li>Engagement cookies: Playlight, loaded on game results pages, may set its own cookies or identifiers to recommend related sites. See <a href="https://playlight.dev/privacy" target="_blank" rel="noreferrer noopener nofollow">Playlight Privacy Policy</a> for details.</li>
         </ul>
         You can control or disable cookies through your browser settings at any time. Disabling cookies may affect some features of the Website — including your saved streak and scores, which are stored only in cookies and will be lost if cookies are cleared.
       </Text>
       <Text size="lg" fw={700}>
-        Advertising
+        Mediavine Programmatic Advertising (Ver 1.1)
       </Text>
       <Text component="div">
-        We use Google AdSense to display advertisements on the Website. Key points:
-        <ul>
-          <li>Third-party vendors, including Google, use cookies to serve ads based on your prior visits to this and other websites.</li>
-          <li>Google&apos;s use of advertising cookies enables it and its partners to serve ads based on your visit to this site and/or other sites.</li>
-          <li>You may opt out of personalized advertising by visiting Ads Settings at https://adssettings.google.com.</li>
-          <li>Non-personalized ads may still be shown using contextual information rather than past browsing behavior.</li>
-          <li>For more information on how Google uses data, see https://policies.google.com/technologies/partner-sites.</li>
-        </ul>
+        The Website works with Mediavine to manage third-party interest-based advertising appearing on the Website. Mediavine serves content and advertisements when you visit the Website, which may use first and third-party cookies. A cookie is a small text file which is sent to your computer or mobile device (referred to in this policy as a “device”) by the web server so that a website can remember some information about your browsing activity on the Website.
+        <p>First party cookies are created by the website that you are visiting. A third-party cookie is frequently used in behavioral advertising and analytics and is created by a domain other than the website you are visiting. Third-party cookies, tags, pixels, beacons and other similar technologies (collectively, “Tags”) may be placed on the Website to monitor interaction with advertising content and to target and optimize advertising. Each internet browser has functionality so that you can block both first and third-party cookies and clear your browser’s cache. The "help" feature of the menu bar on most browsers will tell you how to stop accepting new cookies, how to receive notification of new cookies, how to disable existing cookies and how to clear your browser’s cache. For more information about cookies and how to disable them, you can consult the information at <a href="https://www.allaboutcookies.org/manage-cookies/" target="_blank" rel="noreferrer noopener nofollow">All About Cookies</a>.</p>
+        <p>Without cookies you may not be able to take full advantage of the Website content and features. Please note that rejecting cookies does not mean that you will no longer see ads when you visit our Site. In the event you opt-out, you will still see non-personalized advertisements on the Website.</p>
+        <p>The Website collects the following data using a cookie when serving personalized ads:</p>
+        <ul><li>IP Address</li><li>Operating System type</li><li>Operating System version</li><li>Device Type</li><li>Language of the website</li><li>Web browser type</li><li>Email (in hashed form)</li></ul>
+        <p>Mediavine Partners (companies listed below with whom Mediavine shares data) may also use this data to link to other end user information the partner has independently collected to deliver targeted advertisements. Mediavine Partners may also separately collect data about end users from other sources, such as advertising IDs or pixels, and link that data to data collected from Mediavine publishers in order to provide interest-based advertising across your online experience, including devices, browsers and apps. This data includes usage data, cookie information, device information, information about interactions between users and advertisements and websites, geolocation data, traffic data, and information about a visitor’s referral source to a particular website. Mediavine Partners may also create unique IDs to create audience segments, which are used to provide targeted advertising.</p>
+        <p>If you would like more information about this practice and to know your choices to opt-in or opt-out of this data collection, please visit <a href="https://thenai.org/opt-out/" target="_blank" rel="noreferrer noopener nofollow">National Advertising Initiative opt out page</a>. You may also visit <a href="http://optout.aboutads.info/#/" target="_blank" rel="noreferrer noopener nofollow">Digital Advertising Alliance website</a> and <a href="http://optout.networkadvertising.org/#" target="_blank" rel="noreferrer noopener nofollow">Network Advertising Initiative website</a> to learn more information about interest-based advertising. You may download the AppChoices app at <a href="https://youradchoices.com/appchoices" target="_blank" rel="noreferrer noopener nofollow">Digital Advertising Alliance’s AppChoices app</a> to opt out in connection with mobile apps, or use the platform controls on your mobile device to opt out.</p>
+        <p>For specific information about Mediavine Partners, the data each collects and their data collection and privacy policies, please visit <a href="https://www.mediavine.com/ad-partners/" target="_blank" rel="noreferrer noopener nofollow">Mediavine Partners</a>.</p>
       </Text>
       <Text size="lg" fw={700}>
         Other Third-Party Services
       </Text>
       <Text component="div">
         <ul>
-          <li>Playlight: We load the Playlight exit-intent engagement SDK on game results pages. Playlight may set cookies or identifiers to recommend related sites you might enjoy. See https://playlight.dev/privacy for details.</li>
+          <li>Playlight: We load the Playlight SDK on the Website. Playlight may set cookies or identifiers to recommend related sites you might enjoy. See <a href="https://playlight.dev/privacy" target="_blank" rel="noreferrer noopener nofollow">Playlight Privacy Policy</a> for details.</li>
         </ul>
       </Text>
       <Text size="lg" fw={700}>
@@ -263,6 +263,13 @@ export function PrivacyPage({ onBack }: { onBack: () => void }) {
 export function UpdatesPage({ onBack }: { onBack: () => void }) {
   return (
     <StaticPage title="Updates" onBack={onBack}>
+      <Update
+        date="Dec 18, 2026"
+        lines={[
+          "Added Mediavine as an advertising partner.",
+          "Updated Privacy Policy to include more details about Mediavine.",
+        ]}
+      />
       <Update
         date="Dec 9, 2026"
         lines={[
