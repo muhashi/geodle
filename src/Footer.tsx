@@ -264,6 +264,14 @@ export function UpdatesPage({ onBack }: { onBack: () => void }) {
   return (
     <StaticPage title="Updates" onBack={onBack}>
       <Update
+        date="Dec 31, 2026"
+        lines={[
+          "Update temperature to show as correct if within 2°C of the mystery country's temperature.",
+          "Add 'Hard mode' to share text if playing in hard mode.",
+          "Remove Santa hat.",
+        ]}
+      />
+      <Update
         date="Dec 18, 2026"
         lines={[
           "Added Mediavine as an advertising partner.",
