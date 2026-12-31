@@ -45,7 +45,7 @@ function Share({ guessesData }: { guessesData: CountryData[] }) {
       ]
     )
     .map((data) =>
-      data.map(([correct, guess]) => getEmojiHintText(correct, guess)).join('')
+      data.map(([correct, guess], i) => getEmojiHintText(correct, guess, i === 4)).join('')
     )
     .join('\n');
 

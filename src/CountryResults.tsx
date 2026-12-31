@@ -1,8 +1,8 @@
-import { Fragment, ReactNode, JSX, CSSProperties } from 'react';
+import { Fragment, ReactNode, CSSProperties } from 'react';
 import { Box, Grid, Text, Tooltip } from '@mantine/core';
 import { useMediaQuery } from '@mantine/hooks';
 
-import { formatPopulation, getEmojiHintText, tempFahrenheit, km2ToMi2, shortenCountryName } from './helpers';
+import { formatPopulation, getEmojiHintText, tempFahrenheit, km2ToMi2, shortenCountryName, TEMP_TOLERANCE } from './helpers';
 
 
 const HINT_GREEN = '#007326';
@@ -32,48 +32,6 @@ const wrapStyle = {
   msHyphens: 'auto' as const,
 };
 
-const iconProps = {
-  viewBox: '0 0 24 24',
-  fill: 'none',
-  stroke: 'currentColor',
-  strokeWidth: 1.6,
-  strokeLinecap: 'round' as const,
-  strokeLinejoin: 'round' as const,
-  style: { width: 'clamp(14px, 6vw, 26px)', height: 'clamp(14px, 6vw, 26px)', flexShrink: 0 },
-};
-
-const IconGlobe = () => (
-  <svg {...iconProps}>
-    <circle cx="12" cy="12" r="9" />
-    <path d="M3 12h18" />
-    <path d="M12 3c2.5 2.7 4 6 4 9s-1.5 6.3-4 9c-2.5-2.7-4-6-4-9s1.5-6.3 4-9z" />
-  </svg>
-);
-
-const IconUsers = () => (
-  <svg {...iconProps}>
-    <path d="M17 21v-2a4 4 0 0 0-4-4H7a4 4 0 0 0-4 4v2" />
-    <circle cx="9" cy="7" r="4" />
-    <path d="M23 21v-2a4 4 0 0 0-3-3.87" />
-    <path d="M16 3.13a4 4 0 0 1 0 7.75" />
-  </svg>
-);
-
-const IconAnchor = () => (
-  <svg {...iconProps}>
-    <circle cx="12" cy="5" r="3" />
-    <line x1="12" y1="8" x2="12" y2="21" />
-    <path d="M5 12H2a10 10 0 0 0 20 0h-3" />
-  </svg>
-);
-
-const IconBook = () => (
-  <svg {...iconProps}>
-    <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" />
-    <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" />
-  </svg>
-);
-
 function StatusIcon({ status, size }: { status: ResultStatus; size: number | string }) {
   return (
     <svg
@@ -95,8 +53,6 @@ function StatusIcon({ status, size }: { status: ResultStatus; size: number | str
   );
 }
 
-// Sits in the corner of a result cell so the tick/cross never changes the
-// content width and can't push text onto another line.
 function StatusBadge({ status }: { status: ResultStatus }) {
   return (
     <Box
@@ -122,45 +78,25 @@ function StatusBadge({ status }: { status: ResultStatus }) {
   );
 }
 
-const IconThermometer = () => (
-  <svg {...iconProps}>
-    <path d="M14 4v10.5a4 4 0 1 1-4 0V4a2 2 0 0 1 4 0z" />
-    <line x1="12" y1="8" x2="12" y2="14" />
-  </svg>
-);
-
-const IconBuilding = () => (
-  <svg {...iconProps}>
-    <path d="M3 10l9-6 9 6" />
-    <path d="M4 10v9" />
-    <path d="M8 10v9" />
-    <path d="M12 10v9" />
-    <path d="M16 10v9" />
-    <path d="M20 10v9" />
-    <path d="M2 21h20" />
-  </svg>
-);
-
-const COLUMNS: { label: string; icon: () => JSX.Element; tip: string }[] = [
-  { label: 'Continent', icon: IconGlobe, tip: 'Continent matches the correct country' },
-  { label: 'Population', icon: IconUsers, tip: 'Population within 10% of correct country' },
+const COLUMNS: { label: string; tip: string }[] = [
+  { label: 'Continent', tip: 'Continent matches the correct country' },
+  { label: 'Population', tip: 'Population within 10% of correct country' },
   {
     label: 'Landlocked',
-    icon: IconAnchor,
     tip: 'A landlocked country does not have territory connected to an ocean',
   },
-  { label: 'Religion', icon: IconBook, tip: 'Most common religion matches the correct country' },
-  { label: 'Avg. Temp.', icon: IconThermometer, tip: 'Temperature within 10% of correct country' },
-  { label: 'Area', icon: IconBuilding, tip: 'Surface area within 10% of correct country' },
+  { label: 'Religion', tip: 'Most common religion matches the correct country' },
+  { label: 'Avg. Temp.', tip: `Temperature within ${TEMP_TOLERANCE}°C of correct country` },
+  { label: 'Area', tip: 'Surface area within 10% of correct country' },
 ];
 
 const colStyle = { minWidth: 0 };
 
-function getHintResult(correct: DemographicDataType, guess: DemographicDataType): HintResult {
+function getHintResult(correct: DemographicDataType, guess: DemographicDataType, isTemperature: boolean): HintResult {
   if (typeof correct === 'number') correct = Math.round(correct);
   if (typeof guess === 'number') guess = Math.round(guess);
 
-  switch (getEmojiHintText(correct, guess)) {
+  switch (getEmojiHintText(correct, guess, isTemperature)) {
     case '🟩':
       return 'correct';
     case '🔼':
@@ -401,7 +337,7 @@ function MobileGuessCard({
 
       <Grid columns={3} gap={6} mt={8}>
         {COLUMNS.map(({label}, columnIndex) => {
-          const hint = getHintResult(correctValues[columnIndex], guessValues[columnIndex]);
+          const hint = getHintResult(correctValues[columnIndex], guessValues[columnIndex], columnIndex === 4);
           const displayValue = formatCellValue(columnIndex, guessValues[columnIndex], isTempFahrenheit, isAreaMiles);
           const column = COLUMNS[columnIndex];
           const tip = column.label === 'Area' ? `${column.tip} (${isAreaMiles ? 'mi²' : 'km²'})` : column.tip;
@@ -529,7 +465,7 @@ function Results({
               </Grid.Col>
 
               {guessValues.map((guessValue, i) => {
-                const hint = getHintResult(correctValues[i], guessValue);
+                const hint = getHintResult(correctValues[i], guessValue, i === 4);
                 const displayValue = formatCellValue(i, guessValue, isTempFahrenheit, isAreaMiles);
 
                 return (

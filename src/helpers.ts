@@ -1,3 +1,5 @@
+export const TEMP_TOLERANCE = 2; // Celsius
+
 // If numeric value of `a` is within `(100 * MAX_DIFF_PERCENT)`% of `b`,
 // then they're considered approx. equal values
 function isApproxEqual(a: number, b: number) {
@@ -9,10 +11,12 @@ function isApproxEqual(a: number, b: number) {
 
 type DemographicDataType = number | string | boolean;
 
-function getEmojiHintText(correct: DemographicDataType, guess: DemographicDataType) {
+function getEmojiHintText(correct: DemographicDataType, guess: DemographicDataType, isTemperature: boolean) {
   const isCorrect = correct === guess
     || (typeof guess === 'string' && typeof correct === 'string' && guess.toLowerCase() === correct.toLowerCase())
-    || (typeof guess === 'number' && typeof correct === 'number' && isApproxEqual(guess, correct));
+    || (typeof guess === 'number' && typeof correct === 'number' && (isTemperature
+      ? Math.abs(guess - correct) <= TEMP_TOLERANCE
+      : isApproxEqual(guess, correct)));
   const higher = !isCorrect && typeof guess === 'number' && (correct as number) > (guess as number);
   const lower = !isCorrect && typeof guess === 'number' && (correct as number) < (guess as number);
 
