@@ -141,9 +141,9 @@ function SettingsModal({ opened, setOpened }: { opened: boolean; setOpened: (ope
           <Modal.CloseButton />
         </Modal.Header>
         <Modal.Body pb="42px">
-          <Switch className="settings-switch" checked={tempFahrenheit} label="Show temperatures in Fahrenheit" onChange={(e) => setTempFahrenheit(e.currentTarget.checked)} />
+          <Switch className="settings-switch" checked={hideHints} label="Hard mode (Hide population hints)" onChange={(e) => setHideHints(e.currentTarget.checked)} />
+          <Switch className="settings-switch" checked={tempFahrenheit} label="Show temperatures in Fahrenheit" onChange={(e) => setTempFahrenheit(e.currentTarget.checked)} mt="md" />
           <Switch className="settings-switch" checked={areaMiles} label="Show surface area in mi²" onChange={(e) => setAreaMiles(e.currentTarget.checked)} mt="md" />
-          <Switch className="settings-switch" checked={hideHints} label="Hide population hints" onChange={(e) => setHideHints(e.currentTarget.checked)} mt="md" />
         </Modal.Body>
       </Modal.Content>
     </Modal.Root>

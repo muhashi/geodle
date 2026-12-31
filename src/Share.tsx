@@ -10,6 +10,7 @@ import {
   dayNumber,
 } from './country.ts';
 import { getEmojiHintText } from './helpers.ts';
+import { useSettings } from './SettingsProvider';
 
 type CountryData = {
   continent: string;
@@ -23,8 +24,9 @@ type CountryData = {
 
 function Share({ guessesData }: { guessesData: CountryData[] }) {
   const clipboard = useClipboard({ timeout: 750 });
+  const { hideHints } = useSettings();
 
-  const title = `geodle.me ${dayNumber} ${guessesData.length}/7`;
+  const title = `geodle.me ${dayNumber} ${guessesData.length}/7${hideHints ? ' (Hard mode)' : ''}`;
 
   const emojis = guessesData
     .map(
