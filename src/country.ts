@@ -96,6 +96,7 @@ const synonyms = {
   'Federated States of Micronesia': ['FSM'],
   Liechtenstein: ['Lichtenstein'],
   'Guinea-Bissau': ['GuineaBissau', 'Guinea Bissau'],
+  'Nauru': ['Republic of Naoero'],
 };
 
 const [
