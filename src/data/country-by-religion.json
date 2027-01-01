@@ -200,10 +200,6 @@
         "religion": "Christianity"
     },
     {
-        "country": "Cote d'Ivoire",
-        "religion": "Christianity"
-    },
-    {
         "country": "Croatia",
         "religion": "Christianity"
     },
@@ -257,7 +253,7 @@
     },
     {
         "country": "Eritrea",
-        "religion": "Christianity"
+        "religion": "Islam"
     },
     {
         "country": "Estonia",
@@ -497,11 +493,7 @@
     },
     {
         "country": "Macao",
-        "religion": "Folk Religions"
-    },
-    {
-        "country": "Macedonia",
-        "religion": "Christianity"
+        "religion": "Unaffiliated Religions"
     },
     {
         "country": "Madagascar",
@@ -605,7 +597,7 @@
     },
     {
         "country": "Netherlands",
-        "religion": "Christianity"
+        "religion": "Unaffiliated Religions"
     },
     {
         "country": "New Caledonia",
@@ -613,7 +605,7 @@
     },
     {
         "country": "New Zealand",
-        "religion": "Christianity"
+        "religion": "Unaffiliated Religions"
     },
     {
         "country": "Nicaragua",
@@ -625,7 +617,7 @@
     },
     {
         "country": "Nigeria",
-        "religion": "Christianity"
+        "religion": "Islam"
     },
     {
         "country": "Niue",
