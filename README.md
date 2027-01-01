@@ -3,7 +3,7 @@
 
 ![image](https://github.com/user-attachments/assets/faf45c4f-b449-4986-9e07-26a58a76beea)
 
-[Try the game out here](https://geodle.me)! Built with TypeScript, React, Material UI, and Vite. 
+[Try the game out here](https://geodle.me)! Built with TypeScript, React, Mantine, and Vite. 
 
 ### Attributions
 
