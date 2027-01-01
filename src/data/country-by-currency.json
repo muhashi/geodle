@@ -1,0 +1,997 @@
+[
+    {
+        "country": "Afghanistan",
+        "currency_group": "Afghani",
+        "currency_name": "Afghan Afghani"
+    },
+    {
+        "country": "Albania",
+        "currency_group": "Lek",
+        "currency_name": "Albanian Lek"
+    },
+    {
+        "country": "Algeria",
+        "currency_group": "Dinar",
+        "currency_name": "Algerian Dinar"
+    },
+    {
+        "country": "Andorra",
+        "currency_group": "Euro",
+        "currency_name": "Euro"
+    },
+    {
+        "country": "Angola",
+        "currency_group": "Kwanza",
+        "currency_name": "Angolan Kwanza"
+    },
+    {
+        "country": "Antigua and Barbuda",
+        "currency_group": "Dollar",
+        "currency_name": "East Caribbean Dollar"
+    },
+    {
+        "country": "Argentina",
+        "currency_group": "Peso",
+        "currency_name": "Argentine Peso"
+    },
+    {
+        "country": "Armenia",
+        "currency_group": "Dram",
+        "currency_name": "Armenian Dram"
+    },
+    {
+        "country": "Australia",
+        "currency_group": "Dollar",
+        "currency_name": "Australian Dollar"
+    },
+    {
+        "country": "Austria",
+        "currency_group": "Euro",
+        "currency_name": "Euro"
+    },
+    {
+        "country": "Azerbaijan",
+        "currency_group": "Manat",
+        "currency_name": "Azerbaijani Manat"
+    },
+    {
+        "country": "Bahamas",
+        "currency_group": "Dollar",
+        "currency_name": "Bahamian Dollar"
+    },
+    {
+        "country": "Bahrain",
+        "currency_group": "Dinar",
+        "currency_name": "Bahraini Dinar"
+    },
+    {
+        "country": "Bangladesh",
+        "currency_group": "Taka",
+        "currency_name": "Bangladeshi Taka"
+    },
+    {
+        "country": "Barbados",
+        "currency_group": "Dollar",
+        "currency_name": "Barbadian Dollar"
+    },
+    {
+        "country": "Belarus",
+        "currency_group": "Ruble",
+        "currency_name": "Belarusian Ruble"
+    },
+    {
+        "country": "Belgium",
+        "currency_group": "Euro",
+        "currency_name": "Euro"
+    },
+    {
+        "country": "Belize",
+        "currency_group": "Dollar",
+        "currency_name": "Belize Dollar"
+    },
+    {
+        "country": "Benin",
+        "currency_group": "Franc",
+        "currency_name": "West African CFA Franc"
+    },
+    {
+        "country": "Bhutan",
+        "currency_group": "Ngultrum",
+        "currency_name": "Bhutanese Ngultrum"
+    },
+    {
+        "country": "Bolivia",
+        "currency_group": "Boliviano",
+        "currency_name": "Boliviano"
+    },
+    {
+        "country": "Bosnia and Herzegovina",
+        "currency_group": "Mark",
+        "currency_name": "Convertible Mark"
+    },
+    {
+        "country": "Botswana",
+        "currency_group": "Pula",
+        "currency_name": "Botswana Pula"
+    },
+    {
+        "country": "Brazil",
+        "currency_group": "Real",
+        "currency_name": "Brazilian Real"
+    },
+    {
+        "country": "Brunei",
+        "currency_group": "Dollar",
+        "currency_name": "Brunei Dollar"
+    },
+    {
+        "country": "Bulgaria",
+        "currency_group": "Euro",
+        "currency_name": "Euro"
+    },
+    {
+        "country": "Burkina Faso",
+        "currency_group": "Franc",
+        "currency_name": "West African CFA Franc"
+    },
+    {
+        "country": "Burundi",
+        "currency_group": "Franc",
+        "currency_name": "Burundian Franc"
+    },
+    {
+        "country": "Cambodia",
+        "currency_group": "Riel",
+        "currency_name": "Cambodian Riel"
+    },
+    {
+        "country": "Cameroon",
+        "currency_group": "Franc",
+        "currency_name": "Central African CFA Franc"
+    },
+    {
+        "country": "Canada",
+        "currency_group": "Dollar",
+        "currency_name": "Canadian Dollar"
+    },
+    {
+        "country": "Cape Verde",
+        "currency_group": "Escudo",
+        "currency_name": "Cape Verdean Escudo"
+    },
+    {
+        "country": "Central African Republic",
+        "currency_group": "Franc",
+        "currency_name": "Central African CFA Franc"
+    },
+    {
+        "country": "Chad",
+        "currency_group": "Franc",
+        "currency_name": "Central African CFA Franc"
+    },
+    {
+        "country": "Chile",
+        "currency_group": "Peso",
+        "currency_name": "Chilean Peso"
+    },
+    {
+        "country": "China",
+        "currency_group": "Yuan",
+        "currency_name": "Chinese Yuan"
+    },
+    {
+        "country": "Colombia",
+        "currency_group": "Peso",
+        "currency_name": "Colombian Peso"
+    },
+    {
+        "country": "Comoros",
+        "currency_group": "Franc",
+        "currency_name": "Comorian Franc"
+    },
+    {
+        "country": "Cook Islands",
+        "currency_group": "Dollar",
+        "currency_name": "New Zealand Dollar"
+    },
+    {
+        "country": "Costa Rica",
+        "currency_group": "Colon",
+        "currency_name": "Costa Rican Colon"
+    },
+    {
+        "country": "Croatia",
+        "currency_group": "Euro",
+        "currency_name": "Euro"
+    },
+    {
+        "country": "Cuba",
+        "currency_group": "Peso",
+        "currency_name": "Cuban Peso"
+    },
+    {
+        "country": "Cyprus",
+        "currency_group": "Euro",
+        "currency_name": "Euro"
+    },
+    {
+        "country": "Czech Republic",
+        "currency_group": "Crown",
+        "currency_name": "Czech Koruna"
+    },
+    {
+        "country": "Denmark",
+        "currency_group": "Crown",
+        "currency_name": "Danish Krone"
+    },
+    {
+        "country": "Djibouti",
+        "currency_group": "Franc",
+        "currency_name": "Djiboutian Franc"
+    },
+    {
+        "country": "Dominican Republic",
+        "currency_group": "Peso",
+        "currency_name": "Dominican Peso"
+    },
+    {
+        "country": "Ecuador",
+        "currency_group": "Dollar",
+        "currency_name": "US Dollar"
+    },
+    {
+        "country": "Egypt",
+        "currency_group": "Pound",
+        "currency_name": "Egyptian Pound"
+    },
+    {
+        "country": "El Salvador",
+        "currency_group": "Dollar",
+        "currency_name": "US Dollar"
+    },
+    {
+        "country": "Equatorial Guinea",
+        "currency_group": "Franc",
+        "currency_name": "Central African CFA Franc"
+    },
+    {
+        "country": "Eritrea",
+        "currency_group": "Nakfa",
+        "currency_name": "Eritrean Nakfa"
+    },
+    {
+        "country": "Estonia",
+        "currency_group": "Euro",
+        "currency_name": "Euro"
+    },
+    {
+        "country": "Eswatini",
+        "currency_group": "Lilangeni",
+        "currency_name": "Swazi Lilangeni"
+    },
+    {
+        "country": "Ethiopia",
+        "currency_group": "Birr",
+        "currency_name": "Ethiopian Birr"
+    },
+    {
+        "country": "Federated States of Micronesia",
+        "currency_group": "Dollar",
+        "currency_name": "US Dollar"
+    },
+    {
+        "country": "Fiji",
+        "currency_group": "Dollar",
+        "currency_name": "Fijian Dollar"
+    },
+    {
+        "country": "Finland",
+        "currency_group": "Euro",
+        "currency_name": "Euro"
+    },
+    {
+        "country": "France",
+        "currency_group": "Euro",
+        "currency_name": "Euro"
+    },
+    {
+        "country": "French Polynesia",
+        "currency_group": "Franc",
+        "currency_name": "CFP Franc"
+    },
+    {
+        "country": "Gabon",
+        "currency_group": "Franc",
+        "currency_name": "Central African CFA Franc"
+    },
+    {
+        "country": "Gambia",
+        "currency_group": "Dalasi",
+        "currency_name": "Gambian Dalasi"
+    },
+    {
+        "country": "Georgia",
+        "currency_group": "Lari",
+        "currency_name": "Georgian Lari"
+    },
+    {
+        "country": "Germany",
+        "currency_group": "Euro",
+        "currency_name": "Euro"
+    },
+    {
+        "country": "Ghana",
+        "currency_group": "Cedi",
+        "currency_name": "Ghanaian Cedi"
+    },
+    {
+        "country": "Greece",
+        "currency_group": "Euro",
+        "currency_name": "Euro"
+    },
+    {
+        "country": "Grenada",
+        "currency_group": "Dollar",
+        "currency_name": "East Caribbean Dollar"
+    },
+    {
+        "country": "Guatemala",
+        "currency_group": "Quetzal",
+        "currency_name": "Guatemalan Quetzal"
+    },
+    {
+        "country": "Guinea",
+        "currency_group": "Franc",
+        "currency_name": "Guinean Franc"
+    },
+    {
+        "country": "Guinea-Bissau",
+        "currency_group": "Franc",
+        "currency_name": "West African CFA Franc"
+    },
+    {
+        "country": "Guyana",
+        "currency_group": "Dollar",
+        "currency_name": "Guyanese Dollar"
+    },
+    {
+        "country": "Haiti",
+        "currency_group": "Gourde",
+        "currency_name": "Haitian Gourde"
+    },
+    {
+        "country": "Honduras",
+        "currency_group": "Lempira",
+        "currency_name": "Honduran Lempira"
+    },
+    {
+        "country": "Hungary",
+        "currency_group": "Forint",
+        "currency_name": "Hungarian Forint"
+    },
+    {
+        "country": "Iceland",
+        "currency_group": "Crown",
+        "currency_name": "Icelandic Krona"
+    },
+    {
+        "country": "India",
+        "currency_group": "Rupee",
+        "currency_name": "Indian Rupee"
+    },
+    {
+        "country": "Indonesia",
+        "currency_group": "Rupiah",
+        "currency_name": "Indonesian Rupiah"
+    },
+    {
+        "country": "Iran",
+        "currency_group": "Rial",
+        "currency_name": "Iranian Rial"
+    },
+    {
+        "country": "Iraq",
+        "currency_group": "Dinar",
+        "currency_name": "Iraqi Dinar"
+    },
+    {
+        "country": "Ireland",
+        "currency_group": "Euro",
+        "currency_name": "Euro"
+    },
+    {
+        "country": "Israel",
+        "currency_group": "Shekel",
+        "currency_name": "Israeli New Shekel"
+    },
+    {
+        "country": "Italy",
+        "currency_group": "Euro",
+        "currency_name": "Euro"
+    },
+    {
+        "country": "Ivory Coast",
+        "currency_group": "Franc",
+        "currency_name": "West African CFA Franc"
+    },
+    {
+        "country": "Jamaica",
+        "currency_group": "Dollar",
+        "currency_name": "Jamaican Dollar"
+    },
+    {
+        "country": "Japan",
+        "currency_group": "Yen",
+        "currency_name": "Japanese Yen"
+    },
+    {
+        "country": "Jordan",
+        "currency_group": "Dinar",
+        "currency_name": "Jordanian Dinar"
+    },
+    {
+        "country": "Kazakhstan",
+        "currency_group": "Tenge",
+        "currency_name": "Kazakhstani Tenge"
+    },
+    {
+        "country": "Kenya",
+        "currency_group": "Shilling",
+        "currency_name": "Kenyan Shilling"
+    },
+    {
+        "country": "Kiribati",
+        "currency_group": "Dollar",
+        "currency_name": "Australian Dollar"
+    },
+    {
+        "country": "Kosovo",
+        "currency_group": "Euro",
+        "currency_name": "Euro"
+    },
+    {
+        "country": "Kuwait",
+        "currency_group": "Dinar",
+        "currency_name": "Kuwaiti Dinar"
+    },
+    {
+        "country": "Kyrgyzstan",
+        "currency_group": "Som",
+        "currency_name": "Kyrgyzstani Som"
+    },
+    {
+        "country": "Laos",
+        "currency_group": "Kip",
+        "currency_name": "Lao Kip"
+    },
+    {
+        "country": "Latvia",
+        "currency_group": "Euro",
+        "currency_name": "Euro"
+    },
+    {
+        "country": "Lebanon",
+        "currency_group": "Pound",
+        "currency_name": "Lebanese Pound"
+    },
+    {
+        "country": "Lesotho",
+        "currency_group": "Loti",
+        "currency_name": "Lesotho Loti"
+    },
+    {
+        "country": "Liberia",
+        "currency_group": "Dollar",
+        "currency_name": "Liberian Dollar"
+    },
+    {
+        "country": "Libya",
+        "currency_group": "Dinar",
+        "currency_name": "Libyan Dinar"
+    },
+    {
+        "country": "Liechtenstein",
+        "currency_group": "Franc",
+        "currency_name": "Swiss Franc"
+    },
+    {
+        "country": "Lithuania",
+        "currency_group": "Euro",
+        "currency_name": "Euro"
+    },
+    {
+        "country": "Luxembourg",
+        "currency_group": "Euro",
+        "currency_name": "Euro"
+    },
+    {
+        "country": "Madagascar",
+        "currency_group": "Ariary",
+        "currency_name": "Malagasy Ariary"
+    },
+    {
+        "country": "Malawi",
+        "currency_group": "Kwacha",
+        "currency_name": "Malawian Kwacha"
+    },
+    {
+        "country": "Malaysia",
+        "currency_group": "Ringgit",
+        "currency_name": "Malaysian Ringgit"
+    },
+    {
+        "country": "Maldives",
+        "currency_group": "Rufiyaa",
+        "currency_name": "Maldivian Rufiyaa"
+    },
+    {
+        "country": "Mali",
+        "currency_group": "Franc",
+        "currency_name": "West African CFA Franc"
+    },
+    {
+        "country": "Malta",
+        "currency_group": "Euro",
+        "currency_name": "Euro"
+    },
+    {
+        "country": "Marshall Islands",
+        "currency_group": "Dollar",
+        "currency_name": "US Dollar"
+    },
+    {
+        "country": "Mauritania",
+        "currency_group": "Ouguiya",
+        "currency_name": "Mauritanian Ouguiya"
+    },
+    {
+        "country": "Mauritius",
+        "currency_group": "Rupee",
+        "currency_name": "Mauritian Rupee"
+    },
+    {
+        "country": "Mexico",
+        "currency_group": "Peso",
+        "currency_name": "Mexican Peso"
+    },
+    {
+        "country": "Moldova",
+        "currency_group": "Leu",
+        "currency_name": "Moldovan Leu"
+    },
+    {
+        "country": "Monaco",
+        "currency_group": "Euro",
+        "currency_name": "Euro"
+    },
+    {
+        "country": "Mongolia",
+        "currency_group": "Tugrik",
+        "currency_name": "Mongolian Tugrik"
+    },
+    {
+        "country": "Montenegro",
+        "currency_group": "Euro",
+        "currency_name": "Euro"
+    },
+    {
+        "country": "Morocco",
+        "currency_group": "Dirham",
+        "currency_name": "Moroccan Dirham"
+    },
+    {
+        "country": "Mozambique",
+        "currency_group": "Metical",
+        "currency_name": "Mozambican Metical"
+    },
+    {
+        "country": "Myanmar",
+        "currency_group": "Kyat",
+        "currency_name": "Myanmar Kyat"
+    },
+    {
+        "country": "Namibia",
+        "currency_group": "Dollar",
+        "currency_name": "Namibian Dollar"
+    },
+    {
+        "country": "Nauru",
+        "currency_group": "Dollar",
+        "currency_name": "Australian Dollar"
+    },
+    {
+        "country": "Nepal",
+        "currency_group": "Rupee",
+        "currency_name": "Nepalese Rupee"
+    },
+    {
+        "country": "Netherlands",
+        "currency_group": "Euro",
+        "currency_name": "Euro"
+    },
+    {
+        "country": "New Caledonia",
+        "currency_group": "Franc",
+        "currency_name": "CFP Franc"
+    },
+    {
+        "country": "New Zealand",
+        "currency_group": "Dollar",
+        "currency_name": "New Zealand Dollar"
+    },
+    {
+        "country": "Nicaragua",
+        "currency_group": "Cordoba",
+        "currency_name": "Nicaraguan Cordoba"
+    },
+    {
+        "country": "Niger",
+        "currency_group": "Franc",
+        "currency_name": "West African CFA Franc"
+    },
+    {
+        "country": "Nigeria",
+        "currency_group": "Naira",
+        "currency_name": "Nigerian Naira"
+    },
+    {
+        "country": "Niue",
+        "currency_group": "Dollar",
+        "currency_name": "New Zealand Dollar"
+    },
+    {
+        "country": "North Korea",
+        "currency_group": "Won",
+        "currency_name": "North Korean Won"
+    },
+    {
+        "country": "North Macedonia",
+        "currency_group": "Dinar",
+        "currency_name": "Macedonian Denar"
+    },
+    {
+        "country": "Norway",
+        "currency_group": "Crown",
+        "currency_name": "Norwegian Krone"
+    },
+    {
+        "country": "Oman",
+        "currency_group": "Rial",
+        "currency_name": "Omani Rial"
+    },
+    {
+        "country": "Pakistan",
+        "currency_group": "Rupee",
+        "currency_name": "Pakistani Rupee"
+    },
+    {
+        "country": "Palau",
+        "currency_group": "Dollar",
+        "currency_name": "US Dollar"
+    },
+    {
+        "country": "Palestine",
+        "currency_group": "Shekel",
+        "currency_name": "Israeli New Shekel"
+    },
+    {
+        "country": "Panama",
+        "currency_group": "Balboa",
+        "currency_name": "Panamanian Balboa"
+    },
+    {
+        "country": "Papua New Guinea",
+        "currency_group": "Kina",
+        "currency_name": "Papua New Guinean Kina"
+    },
+    {
+        "country": "Paraguay",
+        "currency_group": "Guarani",
+        "currency_name": "Paraguayan Guarani"
+    },
+    {
+        "country": "Peru",
+        "currency_group": "Sol",
+        "currency_name": "Peruvian Sol"
+    },
+    {
+        "country": "Philippines",
+        "currency_group": "Peso",
+        "currency_name": "Philippine Peso"
+    },
+    {
+        "country": "Poland",
+        "currency_group": "Zloty",
+        "currency_name": "Polish Zloty"
+    },
+    {
+        "country": "Portugal",
+        "currency_group": "Euro",
+        "currency_name": "Euro"
+    },
+    {
+        "country": "Qatar",
+        "currency_group": "Rial",
+        "currency_name": "Qatari Riyal"
+    },
+    {
+        "country": "Republic of the Congo",
+        "currency_group": "Franc",
+        "currency_name": "Central African CFA Franc"
+    },
+    {
+        "country": "Romania",
+        "currency_group": "Leu",
+        "currency_name": "Romanian Leu"
+    },
+    {
+        "country": "Russia",
+        "currency_group": "Ruble",
+        "currency_name": "Russian Ruble"
+    },
+    {
+        "country": "Rwanda",
+        "currency_group": "Franc",
+        "currency_name": "Rwandan Franc"
+    },
+    {
+        "country": "Saint Kitts and Nevis",
+        "currency_group": "Dollar",
+        "currency_name": "East Caribbean Dollar"
+    },
+    {
+        "country": "Saint Lucia",
+        "currency_group": "Dollar",
+        "currency_name": "East Caribbean Dollar"
+    },
+    {
+        "country": "Saint Vincent and the Grenadines",
+        "currency_group": "Dollar",
+        "currency_name": "East Caribbean Dollar"
+    },
+    {
+        "country": "Samoa",
+        "currency_group": "Tala",
+        "currency_name": "Samoan Tala"
+    },
+    {
+        "country": "San Marino",
+        "currency_group": "Euro",
+        "currency_name": "Euro"
+    },
+    {
+        "country": "Sao Tome and Principe",
+        "currency_group": "Dobra",
+        "currency_name": "Sao Tome and Principe Dobra"
+    },
+    {
+        "country": "Saudi Arabia",
+        "currency_group": "Rial",
+        "currency_name": "Saudi Riyal"
+    },
+    {
+        "country": "Senegal",
+        "currency_group": "Franc",
+        "currency_name": "West African CFA Franc"
+    },
+    {
+        "country": "Serbia",
+        "currency_group": "Dinar",
+        "currency_name": "Serbian Dinar"
+    },
+    {
+        "country": "Seychelles",
+        "currency_group": "Rupee",
+        "currency_name": "Seychellois Rupee"
+    },
+    {
+        "country": "Sierra Leone",
+        "currency_group": "Leone",
+        "currency_name": "Sierra Leonean Leone"
+    },
+    {
+        "country": "Singapore",
+        "currency_group": "Dollar",
+        "currency_name": "Singapore Dollar"
+    },
+    {
+        "country": "Slovakia",
+        "currency_group": "Euro",
+        "currency_name": "Euro"
+    },
+    {
+        "country": "Slovenia",
+        "currency_group": "Euro",
+        "currency_name": "Euro"
+    },
+    {
+        "country": "Solomon Islands",
+        "currency_group": "Dollar",
+        "currency_name": "Solomon Islands Dollar"
+    },
+    {
+        "country": "Somalia",
+        "currency_group": "Shilling",
+        "currency_name": "Somali Shilling"
+    },
+    {
+        "country": "South Africa",
+        "currency_group": "Rand",
+        "currency_name": "South African Rand"
+    },
+    {
+        "country": "South Korea",
+        "currency_group": "Won",
+        "currency_name": "South Korean Won"
+    },
+    {
+        "country": "South Sudan",
+        "currency_group": "Pound",
+        "currency_name": "South Sudanese Pound"
+    },
+    {
+        "country": "Spain",
+        "currency_group": "Euro",
+        "currency_name": "Euro"
+    },
+    {
+        "country": "Sri Lanka",
+        "currency_group": "Rupee",
+        "currency_name": "Sri Lankan Rupee"
+    },
+    {
+        "country": "Sudan",
+        "currency_group": "Pound",
+        "currency_name": "Sudanese Pound"
+    },
+    {
+        "country": "Suriname",
+        "currency_group": "Dollar",
+        "currency_name": "Surinamese Dollar"
+    },
+    {
+        "country": "Sweden",
+        "currency_group": "Crown",
+        "currency_name": "Swedish Krona"
+    },
+    {
+        "country": "Switzerland",
+        "currency_group": "Franc",
+        "currency_name": "Swiss Franc"
+    },
+    {
+        "country": "Syria",
+        "currency_group": "Pound",
+        "currency_name": "Syrian Pound"
+    },
+    {
+        "country": "Taiwan",
+        "currency_group": "Dollar",
+        "currency_name": "New Taiwan Dollar"
+    },
+    {
+        "country": "Tajikistan",
+        "currency_group": "Somoni",
+        "currency_name": "Tajikistani Somoni"
+    },
+    {
+        "country": "Tanzania",
+        "currency_group": "Shilling",
+        "currency_name": "Tanzanian Shilling"
+    },
+    {
+        "country": "Thailand",
+        "currency_group": "Baht",
+        "currency_name": "Thai Baht"
+    },
+    {
+        "country": "The Democratic Republic of Congo",
+        "currency_group": "Franc",
+        "currency_name": "Congolese Franc"
+    },
+    {
+        "country": "Timor-Leste",
+        "currency_group": "Dollar",
+        "currency_name": "US Dollar"
+    },
+    {
+        "country": "Togo",
+        "currency_group": "Franc",
+        "currency_name": "West African CFA Franc"
+    },
+    {
+        "country": "Tonga",
+        "currency_group": "Pa'anga",
+        "currency_name": "Tongan Pa'anga"
+    },
+    {
+        "country": "Trinidad and Tobago",
+        "currency_group": "Dollar",
+        "currency_name": "Trinidad and Tobago Dollar"
+    },
+    {
+        "country": "Tunisia",
+        "currency_group": "Dinar",
+        "currency_name": "Tunisian Dinar"
+    },
+    {
+        "country": "Türkiye",
+        "currency_group": "Lira",
+        "currency_name": "Turkish Lira"
+    },
+    {
+        "country": "Turkmenistan",
+        "currency_group": "Manat",
+        "currency_name": "Turkmenistani Manat"
+    },
+    {
+        "country": "Tuvalu",
+        "currency_group": "Dollar",
+        "currency_name": "Australian Dollar"
+    },
+    {
+        "country": "Uganda",
+        "currency_group": "Shilling",
+        "currency_name": "Ugandan Shilling"
+    },
+    {
+        "country": "Ukraine",
+        "currency_group": "Hryvnia",
+        "currency_name": "Ukrainian Hryvnia"
+    },
+    {
+        "country": "United Arab Emirates",
+        "currency_group": "Dirham",
+        "currency_name": "UAE Dirham"
+    },
+    {
+        "country": "United Kingdom",
+        "currency_group": "Pound",
+        "currency_name": "Pound Sterling"
+    },
+    {
+        "country": "United States",
+        "currency_group": "Dollar",
+        "currency_name": "US Dollar"
+    },
+    {
+        "country": "Uruguay",
+        "currency_group": "Peso",
+        "currency_name": "Uruguayan Peso"
+    },
+    {
+        "country": "Uzbekistan",
+        "currency_group": "Som",
+        "currency_name": "Uzbekistani Som"
+    },
+    {
+        "country": "Vanuatu",
+        "currency_group": "Vatu",
+        "currency_name": "Vanuatu Vatu"
+    },
+    {
+        "country": "Venezuela",
+        "currency_group": "Bolivar",
+        "currency_name": "Venezuelan Bolivar"
+    },
+    {
+        "country": "Vietnam",
+        "currency_group": "Dong",
+        "currency_name": "Vietnamese Dong"
+    },
+    {
+        "country": "Yemen",
+        "currency_group": "Rial",
+        "currency_name": "Yemeni Rial"
+    },
+    {
+        "country": "Zambia",
+        "currency_group": "Kwacha",
+        "currency_name": "Zambian Kwacha"
+    },
+    {
+        "country": "Zimbabwe",
+        "currency_group": "ZiG",
+        "currency_name": "Zimbabwe Gold"
+    }
+]
