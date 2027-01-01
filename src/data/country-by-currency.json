@@ -676,8 +676,8 @@
     },
     {
         "country": "Panama",
-        "currency_group": "Balboa",
-        "currency_name": "Panamanian Balboa"
+        "currency_group": "Dollar",
+        "currency_name": "Panamanian Balboa and US Dollar"
     },
     {
         "country": "Papua New Guinea",
