@@ -1,0 +1,902 @@
+{
+    "Aruba": [
+        "Dutch",
+        "Papiamento"
+    ],
+    "Afghanistan": [
+        "Pashto",
+        "Persian"
+    ],
+    "Angola": [
+        "Portuguese"
+    ],
+    "Anguilla": [
+        "English"
+    ],
+    "Åland Islands": [
+        "Swedish"
+    ],
+    "Albania": [
+        "Albanian"
+    ],
+    "Andorra": [
+        "Catalan"
+    ],
+    "United Arab Emirates": [
+        "Arabic"
+    ],
+    "Argentina": [
+        "Spanish"
+    ],
+    "Armenia": [
+        "Armenian"
+    ],
+    "American Samoa": [
+        "English",
+        "Samoan"
+    ],
+    "Antarctica": [],
+    "French Southern and Antarctic Lands": [
+        "French"
+    ],
+    "Antigua and Barbuda": [
+        "English"
+    ],
+    "Australia": [
+        "English"
+    ],
+    "Austria": [
+        "German"
+    ],
+    "Azerbaijan": [
+        "Azerbaijani"
+    ],
+    "Burundi": [
+        "English",
+        "French",
+        "Kirundi"
+    ],
+    "Belgium": [
+        "German",
+        "French",
+        "Dutch"
+    ],
+    "Benin": [
+        "French"
+    ],
+    "Burkina Faso": [
+        "French"
+    ],
+    "Bangladesh": [
+        "Bengali"
+    ],
+    "Bulgaria": [
+        "Bulgarian"
+    ],
+    "Bahrain": [
+        "Arabic"
+    ],
+    "Bahamas": [
+        "English"
+    ],
+    "Bosnia and Herzegovina": [
+        "Bosnian",
+        "Croatian",
+        "Serbian"
+    ],
+    "Saint Barthélemy": [
+        "French"
+    ],
+    "Saint Helena, Ascension and Tristan da Cunha": [
+        "English"
+    ],
+    "Belarus": [
+        "Belarusian",
+        "Russian"
+    ],
+    "Belize": [
+        "English"
+    ],
+    "Bermuda": [
+        "English"
+    ],
+    "Bolivia": [
+        "Aymara",
+        "Guaraní",
+        "Quechua",
+        "Spanish"
+    ],
+    "Caribbean Netherlands": [
+        "English",
+        "Dutch",
+        "Papiamento"
+    ],
+    "Brazil": [
+        "Portuguese"
+    ],
+    "Barbados": [
+        "English"
+    ],
+    "Brunei": [
+        "Malay"
+    ],
+    "Bhutan": [
+        "Dzongkha"
+    ],
+    "Bouvet Island": [
+        "Norwegian"
+    ],
+    "Botswana": [
+        "English",
+        "Tswana"
+    ],
+    "Central African Republic": [
+        "French",
+        "Sango"
+    ],
+    "Canada": [
+        "English",
+        "French"
+    ],
+    "Cocos (Keeling) Islands": [
+        "English"
+    ],
+    "Switzerland": [
+        "French",
+        "German",
+        "Italian",
+        "Romansh"
+    ],
+    "Chile": [
+        "Spanish"
+    ],
+    "China": [
+        "Chinese"
+    ],
+    "Ivory Coast": [
+        "French"
+    ],
+    "Cameroon": [
+        "English",
+        "French"
+    ],
+    "The Democratic Republic of Congo": [
+        "French"
+    ],
+    "Republic of the Congo": [
+        "French"
+    ],
+    "Cook Islands": [
+        "English",
+        "Cook Islands Māori"
+    ],
+    "Colombia": [
+        "Spanish"
+    ],
+    "Comoros": [
+        "Arabic",
+        "French",
+        "Comorian"
+    ],
+    "Cape Verde": [
+        "Portuguese"
+    ],
+    "Costa Rica": [
+        "Spanish"
+    ],
+    "Cuba": [
+        "Spanish"
+    ],
+    "Curaçao": [
+        "English",
+        "Dutch",
+        "Papiamento"
+    ],
+    "Christmas Island": [
+        "English"
+    ],
+    "Cayman Islands": [
+        "English"
+    ],
+    "Cyprus": [
+        "Greek",
+        "Turkish"
+    ],
+    "Czech Republic": [
+        "Czech"
+    ],
+    "Germany": [
+        "German"
+    ],
+    "Djibouti": [
+        "Arabic",
+        "French"
+    ],
+    "Dominica": [
+        "English"
+    ],
+    "Denmark": [
+        "Danish"
+    ],
+    "Dominican Republic": [
+        "Spanish"
+    ],
+    "Algeria": [
+        "Arabic",
+        "Berber"
+    ],
+    "Ecuador": [
+        "Spanish"
+    ],
+    "Egypt": [
+        "Arabic"
+    ],
+    "Eritrea": [
+        "Arabic",
+        "English",
+        "Tigrinya"
+    ],
+    "Western Sahara": [
+        "Berber",
+        "Hassaniya",
+        "Spanish"
+    ],
+    "Spain": [
+        "Spanish"
+    ],
+    "Estonia": [
+        "Estonian"
+    ],
+    "Ethiopia": [
+        "Amharic"
+    ],
+    "Finland": [
+        "Finnish",
+        "Swedish"
+    ],
+    "Fiji": [
+        "English",
+        "Fijian",
+        "Fiji Hindi"
+    ],
+    "Falkland Islands": [
+        "English"
+    ],
+    "France": [
+        "French"
+    ],
+    "Faroe Islands": [
+        "Danish",
+        "Faroese"
+    ],
+    "Federated States of Micronesia": [
+        "English"
+    ],
+    "Gabon": [
+        "French"
+    ],
+    "United Kingdom": [
+        "English"
+    ],
+    "Georgia": [
+        "Georgian"
+    ],
+    "Guernsey": [
+        "English",
+        "French",
+        "Guernésiais"
+    ],
+    "Ghana": [
+        "English"
+    ],
+    "Gibraltar": [
+        "English"
+    ],
+    "Guinea": [
+        "French"
+    ],
+    "Guadeloupe": [
+        "French"
+    ],
+    "Gambia": [
+        "English"
+    ],
+    "Guinea-Bissau": [
+        "Portuguese",
+        "Upper Guinea Creole"
+    ],
+    "Equatorial Guinea": [
+        "French",
+        "Portuguese",
+        "Spanish"
+    ],
+    "Greece": [
+        "Greek"
+    ],
+    "Grenada": [
+        "English"
+    ],
+    "Greenland": [
+        "Greenlandic"
+    ],
+    "Guatemala": [
+        "Spanish"
+    ],
+    "French Guiana": [
+        "French"
+    ],
+    "Guam": [
+        "Chamorro",
+        "English",
+        "Spanish"
+    ],
+    "Guyana": [
+        "English"
+    ],
+    "Hong Kong": [
+        "English",
+        "Chinese"
+    ],
+    "Heard Island and McDonald Islands": [
+        "English"
+    ],
+    "Honduras": [
+        "Spanish"
+    ],
+    "Croatia": [
+        "Croatian"
+    ],
+    "Haiti": [
+        "French",
+        "Haitian Creole"
+    ],
+    "Hungary": [
+        "Hungarian"
+    ],
+    "Indonesia": [
+        "Indonesian"
+    ],
+    "Isle of Man": [
+        "English",
+        "Manx"
+    ],
+    "India": [
+        "English",
+        "Hindi"
+    ],
+    "British Indian Ocean Territory": [
+        "English"
+    ],
+    "Ireland": [
+        "English",
+        "Irish"
+    ],
+    "Iran": [
+        "Persian"
+    ],
+    "Iraq": [
+        "Arabic",
+        "Kurdish",
+        "Syriac"
+    ],
+    "Iceland": [
+        "Icelandic"
+    ],
+    "Israel": [
+        "Hebrew"
+    ],
+    "Italy": [
+        "Italian"
+    ],
+    "Jamaica": [
+        "English",
+        "Jamaican Patois"
+    ],
+    "Jersey": [
+        "English",
+        "French",
+        "Jèrriais"
+    ],
+    "Jordan": [
+        "Arabic"
+    ],
+    "Japan": [
+        "Japanese"
+    ],
+    "Kazakhstan": [
+        "Kazakh",
+        "Russian"
+    ],
+    "Kenya": [
+        "English",
+        "Swahili"
+    ],
+    "Kyrgyzstan": [
+        "Kyrgyz",
+        "Russian"
+    ],
+    "Cambodia": [
+        "Khmer"
+    ],
+    "Kiribati": [
+        "English",
+        "Gilbertese"
+    ],
+    "Saint Kitts and Nevis": [
+        "English"
+    ],
+    "South Korea": [
+        "Korean"
+    ],
+    "Kosovo": [
+        "Albanian",
+        "Serbian"
+    ],
+    "Kuwait": [
+        "Arabic"
+    ],
+    "Laos": [
+        "Lao"
+    ],
+    "Lebanon": [
+        "Arabic",
+        "French"
+    ],
+    "Liberia": [
+        "English"
+    ],
+    "Libya": [
+        "Arabic"
+    ],
+    "Saint Lucia": [
+        "English"
+    ],
+    "Liechtenstein": [
+        "German"
+    ],
+    "Sri Lanka": [
+        "Sinhala",
+        "Tamil"
+    ],
+    "Lesotho": [
+        "English",
+        "Sotho"
+    ],
+    "Lithuania": [
+        "Lithuanian"
+    ],
+    "Luxembourg": [
+        "German",
+        "French",
+        "Luxembourgish"
+    ],
+    "Latvia": [
+        "Latvian"
+    ],
+    "Macau": [
+        "Portuguese",
+        "Chinese"
+    ],
+    "Saint Martin": [
+        "French"
+    ],
+    "Morocco": [
+        "Arabic",
+        "Berber"
+    ],
+    "Monaco": [
+        "French"
+    ],
+    "Moldova": [
+        "Romanian"
+    ],
+    "Madagascar": [
+        "French",
+        "Malagasy"
+    ],
+    "Maldives": [
+        "Maldivian"
+    ],
+    "Mexico": [
+        "Spanish"
+    ],
+    "Marshall Islands": [
+        "English",
+        "Marshallese"
+    ],
+    "North Macedonia": [
+        "Albanian",
+        "Macedonian"
+    ],
+    "Mali": [
+        "French"
+    ],
+    "Malta": [
+        "English",
+        "Maltese"
+    ],
+    "Myanmar": [
+        "Burmese"
+    ],
+    "Montenegro": [
+        "Montenegrin"
+    ],
+    "Mongolia": [
+        "Mongolian"
+    ],
+    "Northern Mariana Islands": [
+        "Carolinian",
+        "Chamorro",
+        "English"
+    ],
+    "Mozambique": [
+        "Portuguese"
+    ],
+    "Mauritania": [
+        "Arabic"
+    ],
+    "Montserrat": [
+        "English"
+    ],
+    "Martinique": [
+        "French"
+    ],
+    "Mauritius": [
+        "English",
+        "French",
+        "Mauritian Creole"
+    ],
+    "Malawi": [
+        "English",
+        "Chewa"
+    ],
+    "Malaysia": [
+        "Malay"
+    ],
+    "Mayotte": [
+        "French"
+    ],
+    "Namibia": [
+        "English"
+    ],
+    "New Caledonia": [
+        "French"
+    ],
+    "Niger": [
+        "French"
+    ],
+    "Norfolk Island": [
+        "English",
+        "Norfuk"
+    ],
+    "Nigeria": [
+        "English"
+    ],
+    "Nicaragua": [
+        "Spanish"
+    ],
+    "Niue": [
+        "English",
+        "Niuean"
+    ],
+    "Netherlands": [
+        "Dutch"
+    ],
+    "Norway": [
+        "Norwegian",
+        "Sami"
+    ],
+    "Nepal": [
+        "Nepali"
+    ],
+    "Nauru": [
+        "English",
+        "Nauruan"
+    ],
+    "New Zealand": [
+        "English",
+        "Māori",
+        "New Zealand Sign Language"
+    ],
+    "Oman": [
+        "Arabic"
+    ],
+    "Pakistan": [
+        "English",
+        "Urdu"
+    ],
+    "Panama": [
+        "Spanish"
+    ],
+    "Pitcairn Islands": [
+        "English"
+    ],
+    "Peru": [
+        "Aymara",
+        "Quechua",
+        "Spanish"
+    ],
+    "Philippines": [
+        "English",
+        "Filipino"
+    ],
+    "Palau": [
+        "English",
+        "Palauan"
+    ],
+    "Papua New Guinea": [
+        "English",
+        "Hiri Motu",
+        "Tok Pisin"
+    ],
+    "Poland": [
+        "Polish"
+    ],
+    "Puerto Rico": [
+        "English",
+        "Spanish"
+    ],
+    "North Korea": [
+        "Korean"
+    ],
+    "Portugal": [
+        "Portuguese"
+    ],
+    "Paraguay": [
+        "Guaraní",
+        "Spanish"
+    ],
+    "Palestine": [
+        "Arabic"
+    ],
+    "French Polynesia": [
+        "French"
+    ],
+    "Qatar": [
+        "Arabic"
+    ],
+    "Réunion": [
+        "French"
+    ],
+    "Romania": [
+        "Romanian"
+    ],
+    "Russia": [
+        "Russian"
+    ],
+    "Rwanda": [
+        "English",
+        "French",
+        "Kinyarwanda",
+        "Swahili"
+    ],
+    "Saudi Arabia": [
+        "Arabic"
+    ],
+    "Sudan": [
+        "Arabic",
+        "English"
+    ],
+    "Senegal": [
+        "French"
+    ],
+    "Singapore": [
+        "English",
+        "Malay",
+        "Tamil",
+        "Chinese"
+    ],
+    "South Georgia": [
+        "English"
+    ],
+    "Svalbard and Jan Mayen": [
+        "Norwegian"
+    ],
+    "Solomon Islands": [
+        "English"
+    ],
+    "Sierra Leone": [
+        "English"
+    ],
+    "El Salvador": [
+        "Spanish"
+    ],
+    "San Marino": [
+        "Italian"
+    ],
+    "Somalia": [
+        "Arabic",
+        "Somali"
+    ],
+    "Saint Pierre and Miquelon": [
+        "French"
+    ],
+    "Serbia": [
+        "Serbian"
+    ],
+    "South Sudan": [
+        "English"
+    ],
+    "Sao Tome and Principe": [
+        "Portuguese"
+    ],
+    "Suriname": [
+        "Dutch"
+    ],
+    "Slovakia": [
+        "Slovak"
+    ],
+    "Slovenia": [
+        "Slovene"
+    ],
+    "Sweden": [
+        "Swedish"
+    ],
+    "Eswatini": [
+        "English",
+        "Swazi"
+    ],
+    "Sint Maarten": [
+        "English",
+        "French",
+        "Dutch"
+    ],
+    "Seychelles": [
+        "Seychellois Creole",
+        "English",
+        "French"
+    ],
+    "Syria": [
+        "Arabic"
+    ],
+    "Turks and Caicos Islands": [
+        "English"
+    ],
+    "Chad": [
+        "Arabic",
+        "French"
+    ],
+    "Togo": [
+        "French"
+    ],
+    "Thailand": [
+        "Thai"
+    ],
+    "Tajikistan": [
+        "Russian",
+        "Persian"
+    ],
+    "Tokelau": [
+        "English",
+        "Samoan",
+        "Tokelauan"
+    ],
+    "Turkmenistan": [
+        "Turkmen"
+    ],
+    "Timor-Leste": [
+        "Portuguese",
+        "Tetum"
+    ],
+    "Tonga": [
+        "English",
+        "Tongan"
+    ],
+    "Trinidad and Tobago": [
+        "English"
+    ],
+    "Tunisia": [
+        "Arabic"
+    ],
+    "Türkiye": [
+        "Turkish"
+    ],
+    "Tuvalu": [
+        "English",
+        "Tuvaluan"
+    ],
+    "Taiwan": [
+        "Chinese"
+    ],
+    "Tanzania": [
+        "English",
+        "Swahili"
+    ],
+    "Uganda": [
+        "English",
+        "Swahili"
+    ],
+    "Ukraine": [
+        "Ukrainian"
+    ],
+    "United States Minor Outlying Islands": [
+        "English"
+    ],
+    "Uruguay": [
+        "Spanish"
+    ],
+    "United States": [
+        "English"
+    ],
+    "Uzbekistan": [
+        "Uzbek"
+    ],
+    "Vatican City": [
+        "Italian",
+        "Latin"
+    ],
+    "Saint Vincent and the Grenadines": [
+        "English"
+    ],
+    "Venezuela": [
+        "Spanish"
+    ],
+    "British Virgin Islands": [
+        "English"
+    ],
+    "United States Virgin Islands": [
+        "English"
+    ],
+    "Vietnam": [
+        "Vietnamese"
+    ],
+    "Vanuatu": [
+        "Bislama",
+        "English",
+        "French"
+    ],
+    "Wallis and Futuna": [
+        "French"
+    ],
+    "Samoa": [
+        "English",
+        "Samoan"
+    ],
+    "Abkhazia": [
+        "Abkhaz",
+        "Russian"
+    ],
+    "Northern Cyprus": [
+        "Turkish"
+    ],
+    "South Ossetia": [
+        "Ossetian",
+        "Russian"
+    ],
+    "Yemen": [
+        "Arabic"
+    ],
+    "South Africa": [
+        "Afrikaans",
+        "English",
+        "Southern Ndebele",
+        "Northern Sotho",
+        "Sotho",
+        "Swazi",
+        "Tswana",
+        "Tsonga",
+        "Venda",
+        "Xhosa",
+        "Zulu"
+    ],
+    "Zambia": [
+        "English"
+    ],
+    "Zimbabwe": [
+        "Chibarwe",
+        "English",
+        "Kalanga",
+        "Khoisan",
+        "Ndau",
+        "Northern Ndebele",
+        "Chewa",
+        "Shona",
+        "Sotho",
+        "Tonga",
+        "Tswana",
+        "Tsonga",
+        "Venda",
+        "Xhosa",
+        "Zimbabwean Sign Language"
+    ]
+}
