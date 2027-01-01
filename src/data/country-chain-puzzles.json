@@ -1,0 +1,6582 @@
+[
+    {
+        "start": "Afghanistan",
+        "end": "Argentina",
+        "par": 3
+    },
+    {
+        "start": "Afghanistan",
+        "end": "Bolivia",
+        "par": 3
+    },
+    {
+        "start": "Afghanistan",
+        "end": "Cambodia",
+        "par": 3
+    },
+    {
+        "start": "Afghanistan",
+        "end": "Chile",
+        "par": 3
+    },
+    {
+        "start": "Afghanistan",
+        "end": "Colombia",
+        "par": 3
+    },
+    {
+        "start": "Afghanistan",
+        "end": "Costa Rica",
+        "par": 3
+    },
+    {
+        "start": "Afghanistan",
+        "end": "Cuba",
+        "par": 3
+    },
+    {
+        "start": "Afghanistan",
+        "end": "Denmark",
+        "par": 3
+    },
+    {
+        "start": "Afghanistan",
+        "end": "Dominican Republic",
+        "par": 3
+    },
+    {
+        "start": "Afghanistan",
+        "end": "Guatemala",
+        "par": 3
+    },
+    {
+        "start": "Afghanistan",
+        "end": "Honduras",
+        "par": 3
+    },
+    {
+        "start": "Afghanistan",
+        "end": "Hungary",
+        "par": 3
+    },
+    {
+        "start": "Afghanistan",
+        "end": "Iceland",
+        "par": 3
+    },
+    {
+        "start": "Afghanistan",
+        "end": "Mexico",
+        "par": 3
+    },
+    {
+        "start": "Afghanistan",
+        "end": "Moldova",
+        "par": 3
+    },
+    {
+        "start": "Afghanistan",
+        "end": "Nicaragua",
+        "par": 3
+    },
+    {
+        "start": "Afghanistan",
+        "end": "Norway",
+        "par": 3
+    },
+    {
+        "start": "Afghanistan",
+        "end": "Paraguay",
+        "par": 3
+    },
+    {
+        "start": "Afghanistan",
+        "end": "Peru",
+        "par": 3
+    },
+    {
+        "start": "Afghanistan",
+        "end": "Poland",
+        "par": 3
+    },
+    {
+        "start": "Afghanistan",
+        "end": "Romania",
+        "par": 3
+    },
+    {
+        "start": "Afghanistan",
+        "end": "Sweden",
+        "par": 3
+    },
+    {
+        "start": "Afghanistan",
+        "end": "Ukraine",
+        "par": 3
+    },
+    {
+        "start": "Afghanistan",
+        "end": "Venezuela",
+        "par": 3
+    },
+    {
+        "start": "Albania",
+        "end": "Bhutan",
+        "par": 3
+    },
+    {
+        "start": "Albania",
+        "end": "Cambodia",
+        "par": 3
+    },
+    {
+        "start": "Albania",
+        "end": "Czech Republic",
+        "par": 3
+    },
+    {
+        "start": "Albania",
+        "end": "Japan",
+        "par": 3
+    },
+    {
+        "start": "Albania",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Albania",
+        "end": "Mongolia",
+        "par": 3
+    },
+    {
+        "start": "Albania",
+        "end": "North Korea",
+        "par": 3
+    },
+    {
+        "start": "Albania",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Albania",
+        "end": "Uruguay",
+        "par": 3
+    },
+    {
+        "start": "Albania",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Algeria",
+        "end": "Bhutan",
+        "par": 3
+    },
+    {
+        "start": "Algeria",
+        "end": "Cambodia",
+        "par": 3
+    },
+    {
+        "start": "Algeria",
+        "end": "Czech Republic",
+        "par": 3
+    },
+    {
+        "start": "Algeria",
+        "end": "Japan",
+        "par": 3
+    },
+    {
+        "start": "Algeria",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Algeria",
+        "end": "Mongolia",
+        "par": 3
+    },
+    {
+        "start": "Algeria",
+        "end": "North Korea",
+        "par": 3
+    },
+    {
+        "start": "Algeria",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Algeria",
+        "end": "Uruguay",
+        "par": 3
+    },
+    {
+        "start": "Algeria",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Andorra",
+        "end": "Bhutan",
+        "par": 3
+    },
+    {
+        "start": "Andorra",
+        "end": "Cambodia",
+        "par": 3
+    },
+    {
+        "start": "Andorra",
+        "end": "Israel",
+        "par": 3
+    },
+    {
+        "start": "Andorra",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Andorra",
+        "end": "Myanmar",
+        "par": 3
+    },
+    {
+        "start": "Andorra",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Andorra",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Angola",
+        "end": "Bhutan",
+        "par": 3
+    },
+    {
+        "start": "Angola",
+        "end": "Cambodia",
+        "par": 3
+    },
+    {
+        "start": "Angola",
+        "end": "Israel",
+        "par": 3
+    },
+    {
+        "start": "Angola",
+        "end": "Japan",
+        "par": 3
+    },
+    {
+        "start": "Angola",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Angola",
+        "end": "Myanmar",
+        "par": 3
+    },
+    {
+        "start": "Angola",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Angola",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Angola",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Antigua and Barbuda",
+        "end": "Israel",
+        "par": 3
+    },
+    {
+        "start": "Argentina",
+        "end": "Bangladesh",
+        "par": 3
+    },
+    {
+        "start": "Argentina",
+        "end": "Bhutan",
+        "par": 3
+    },
+    {
+        "start": "Argentina",
+        "end": "Cambodia",
+        "par": 3
+    },
+    {
+        "start": "Argentina",
+        "end": "Israel",
+        "par": 3
+    },
+    {
+        "start": "Argentina",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Argentina",
+        "end": "Malaysia",
+        "par": 3
+    },
+    {
+        "start": "Argentina",
+        "end": "Maldives",
+        "par": 3
+    },
+    {
+        "start": "Argentina",
+        "end": "Mauritania",
+        "par": 3
+    },
+    {
+        "start": "Argentina",
+        "end": "Myanmar",
+        "par": 3
+    },
+    {
+        "start": "Argentina",
+        "end": "Oman",
+        "par": 3
+    },
+    {
+        "start": "Argentina",
+        "end": "Palestine",
+        "par": 3
+    },
+    {
+        "start": "Argentina",
+        "end": "Qatar",
+        "par": 3
+    },
+    {
+        "start": "Argentina",
+        "end": "Saudi Arabia",
+        "par": 3
+    },
+    {
+        "start": "Argentina",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Argentina",
+        "end": "Turkmenistan",
+        "par": 3
+    },
+    {
+        "start": "Argentina",
+        "end": "United Arab Emirates",
+        "par": 3
+    },
+    {
+        "start": "Argentina",
+        "end": "Uzbekistan",
+        "par": 3
+    },
+    {
+        "start": "Argentina",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Argentina",
+        "end": "Yemen",
+        "par": 3
+    },
+    {
+        "start": "Armenia",
+        "end": "Bhutan",
+        "par": 3
+    },
+    {
+        "start": "Armenia",
+        "end": "Cambodia",
+        "par": 3
+    },
+    {
+        "start": "Armenia",
+        "end": "Israel",
+        "par": 3
+    },
+    {
+        "start": "Armenia",
+        "end": "Japan",
+        "par": 3
+    },
+    {
+        "start": "Armenia",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Armenia",
+        "end": "Myanmar",
+        "par": 3
+    },
+    {
+        "start": "Armenia",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Armenia",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Armenia",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Australia",
+        "end": "Israel",
+        "par": 3
+    },
+    {
+        "start": "Austria",
+        "end": "Bhutan",
+        "par": 3
+    },
+    {
+        "start": "Austria",
+        "end": "Cambodia",
+        "par": 3
+    },
+    {
+        "start": "Austria",
+        "end": "Israel",
+        "par": 3
+    },
+    {
+        "start": "Austria",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Austria",
+        "end": "Myanmar",
+        "par": 3
+    },
+    {
+        "start": "Austria",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Austria",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Azerbaijan",
+        "end": "Bhutan",
+        "par": 3
+    },
+    {
+        "start": "Azerbaijan",
+        "end": "Cambodia",
+        "par": 3
+    },
+    {
+        "start": "Azerbaijan",
+        "end": "Czech Republic",
+        "par": 3
+    },
+    {
+        "start": "Azerbaijan",
+        "end": "Japan",
+        "par": 3
+    },
+    {
+        "start": "Azerbaijan",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Azerbaijan",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Azerbaijan",
+        "end": "Uruguay",
+        "par": 3
+    },
+    {
+        "start": "Azerbaijan",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Bahamas",
+        "end": "Israel",
+        "par": 3
+    },
+    {
+        "start": "Bahrain",
+        "end": "Bhutan",
+        "par": 3
+    },
+    {
+        "start": "Bahrain",
+        "end": "Cambodia",
+        "par": 3
+    },
+    {
+        "start": "Bahrain",
+        "end": "Czech Republic",
+        "par": 3
+    },
+    {
+        "start": "Bahrain",
+        "end": "Japan",
+        "par": 3
+    },
+    {
+        "start": "Bahrain",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Bahrain",
+        "end": "Mongolia",
+        "par": 3
+    },
+    {
+        "start": "Bahrain",
+        "end": "North Korea",
+        "par": 3
+    },
+    {
+        "start": "Bahrain",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Bahrain",
+        "end": "Uruguay",
+        "par": 3
+    },
+    {
+        "start": "Bahrain",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Bangladesh",
+        "end": "Bolivia",
+        "par": 3
+    },
+    {
+        "start": "Bangladesh",
+        "end": "Chile",
+        "par": 3
+    },
+    {
+        "start": "Bangladesh",
+        "end": "Colombia",
+        "par": 3
+    },
+    {
+        "start": "Bangladesh",
+        "end": "Costa Rica",
+        "par": 3
+    },
+    {
+        "start": "Bangladesh",
+        "end": "Cuba",
+        "par": 3
+    },
+    {
+        "start": "Bangladesh",
+        "end": "Czech Republic",
+        "par": 3
+    },
+    {
+        "start": "Bangladesh",
+        "end": "Denmark",
+        "par": 3
+    },
+    {
+        "start": "Bangladesh",
+        "end": "Dominican Republic",
+        "par": 3
+    },
+    {
+        "start": "Bangladesh",
+        "end": "Guatemala",
+        "par": 3
+    },
+    {
+        "start": "Bangladesh",
+        "end": "Honduras",
+        "par": 3
+    },
+    {
+        "start": "Bangladesh",
+        "end": "Hungary",
+        "par": 3
+    },
+    {
+        "start": "Bangladesh",
+        "end": "Iceland",
+        "par": 3
+    },
+    {
+        "start": "Bangladesh",
+        "end": "Japan",
+        "par": 3
+    },
+    {
+        "start": "Bangladesh",
+        "end": "Mexico",
+        "par": 3
+    },
+    {
+        "start": "Bangladesh",
+        "end": "Moldova",
+        "par": 3
+    },
+    {
+        "start": "Bangladesh",
+        "end": "Nicaragua",
+        "par": 3
+    },
+    {
+        "start": "Bangladesh",
+        "end": "North Korea",
+        "par": 3
+    },
+    {
+        "start": "Bangladesh",
+        "end": "Norway",
+        "par": 3
+    },
+    {
+        "start": "Bangladesh",
+        "end": "Paraguay",
+        "par": 3
+    },
+    {
+        "start": "Bangladesh",
+        "end": "Peru",
+        "par": 3
+    },
+    {
+        "start": "Bangladesh",
+        "end": "Poland",
+        "par": 3
+    },
+    {
+        "start": "Bangladesh",
+        "end": "Romania",
+        "par": 3
+    },
+    {
+        "start": "Bangladesh",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Bangladesh",
+        "end": "Sweden",
+        "par": 3
+    },
+    {
+        "start": "Bangladesh",
+        "end": "Ukraine",
+        "par": 3
+    },
+    {
+        "start": "Bangladesh",
+        "end": "Uruguay",
+        "par": 3
+    },
+    {
+        "start": "Bangladesh",
+        "end": "Venezuela",
+        "par": 3
+    },
+    {
+        "start": "Bangladesh",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Barbados",
+        "end": "Israel",
+        "par": 3
+    },
+    {
+        "start": "Belarus",
+        "end": "Bhutan",
+        "par": 3
+    },
+    {
+        "start": "Belarus",
+        "end": "Cambodia",
+        "par": 3
+    },
+    {
+        "start": "Belarus",
+        "end": "Israel",
+        "par": 3
+    },
+    {
+        "start": "Belarus",
+        "end": "Japan",
+        "par": 3
+    },
+    {
+        "start": "Belarus",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Belarus",
+        "end": "Myanmar",
+        "par": 3
+    },
+    {
+        "start": "Belarus",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Belarus",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Belarus",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Belgium",
+        "end": "Bhutan",
+        "par": 3
+    },
+    {
+        "start": "Belgium",
+        "end": "Cambodia",
+        "par": 3
+    },
+    {
+        "start": "Belgium",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Belgium",
+        "end": "Myanmar",
+        "par": 3
+    },
+    {
+        "start": "Belgium",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Belgium",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Belize",
+        "end": "Israel",
+        "par": 3
+    },
+    {
+        "start": "Benin",
+        "end": "Bhutan",
+        "par": 3
+    },
+    {
+        "start": "Benin",
+        "end": "Cambodia",
+        "par": 3
+    },
+    {
+        "start": "Benin",
+        "end": "Japan",
+        "par": 3
+    },
+    {
+        "start": "Benin",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Benin",
+        "end": "Myanmar",
+        "par": 3
+    },
+    {
+        "start": "Benin",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Benin",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Benin",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Bolivia",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Bosnia and Herzegovina",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Brazil",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Bulgaria",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Burkina Faso",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Cape Verde",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Central African Republic",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Chad",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Chile",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Colombia",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Comoros",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Costa Rica",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Croatia",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Cuba",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Cyprus",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Denmark",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Djibouti",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Dominican Republic",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Egypt",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Equatorial Guinea",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Ethiopia",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Finland",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "France",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "French Polynesia",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Gabon",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Georgia",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Germany",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Greece",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Guatemala",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Guinea",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Guinea-Bissau",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Haiti",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Honduras",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Hungary",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Iceland",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Indonesia",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Iran",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Iraq",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Israel",
+        "par": 4
+    },
+    {
+        "start": "Bhutan",
+        "end": "Italy",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Ivory Coast",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Jordan",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Kosovo",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Kuwait",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Latvia",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Lebanon",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Libya",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Liechtenstein",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Lithuania",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Luxembourg",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Madagascar",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Maldives",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Mali",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Mauritania",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Mexico",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Moldova",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Monaco",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Montenegro",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Morocco",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Mozambique",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "New Caledonia",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Nicaragua",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Niger",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "North Macedonia",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Norway",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Oman",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Palestine",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Paraguay",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Peru",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Poland",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Portugal",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Qatar",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Republic of the Congo",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Romania",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "San Marino",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Sao Tome and Principe",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Saudi Arabia",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Senegal",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Serbia",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Slovakia",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Slovenia",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Somalia",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Spain",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Sweden",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Switzerland",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Syria",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "The Democratic Republic of Congo",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Togo",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Tunisia",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Turkmenistan",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Türkiye",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Ukraine",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "United Arab Emirates",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Uzbekistan",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Venezuela",
+        "par": 3
+    },
+    {
+        "start": "Bhutan",
+        "end": "Yemen",
+        "par": 3
+    },
+    {
+        "start": "Bolivia",
+        "end": "Cambodia",
+        "par": 3
+    },
+    {
+        "start": "Bolivia",
+        "end": "Israel",
+        "par": 3
+    },
+    {
+        "start": "Bolivia",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Bolivia",
+        "end": "Malaysia",
+        "par": 3
+    },
+    {
+        "start": "Bolivia",
+        "end": "Maldives",
+        "par": 3
+    },
+    {
+        "start": "Bolivia",
+        "end": "Mauritania",
+        "par": 3
+    },
+    {
+        "start": "Bolivia",
+        "end": "Myanmar",
+        "par": 3
+    },
+    {
+        "start": "Bolivia",
+        "end": "Oman",
+        "par": 3
+    },
+    {
+        "start": "Bolivia",
+        "end": "Palestine",
+        "par": 3
+    },
+    {
+        "start": "Bolivia",
+        "end": "Qatar",
+        "par": 3
+    },
+    {
+        "start": "Bolivia",
+        "end": "Saudi Arabia",
+        "par": 3
+    },
+    {
+        "start": "Bolivia",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Bolivia",
+        "end": "Turkmenistan",
+        "par": 3
+    },
+    {
+        "start": "Bolivia",
+        "end": "United Arab Emirates",
+        "par": 3
+    },
+    {
+        "start": "Bolivia",
+        "end": "Uzbekistan",
+        "par": 3
+    },
+    {
+        "start": "Bolivia",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Bolivia",
+        "end": "Yemen",
+        "par": 3
+    },
+    {
+        "start": "Bosnia and Herzegovina",
+        "end": "Cambodia",
+        "par": 3
+    },
+    {
+        "start": "Bosnia and Herzegovina",
+        "end": "Czech Republic",
+        "par": 3
+    },
+    {
+        "start": "Bosnia and Herzegovina",
+        "end": "Japan",
+        "par": 3
+    },
+    {
+        "start": "Bosnia and Herzegovina",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Bosnia and Herzegovina",
+        "end": "Mongolia",
+        "par": 3
+    },
+    {
+        "start": "Bosnia and Herzegovina",
+        "end": "North Korea",
+        "par": 3
+    },
+    {
+        "start": "Bosnia and Herzegovina",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Bosnia and Herzegovina",
+        "end": "Uruguay",
+        "par": 3
+    },
+    {
+        "start": "Bosnia and Herzegovina",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Botswana",
+        "end": "Israel",
+        "par": 3
+    },
+    {
+        "start": "Botswana",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Brazil",
+        "end": "Cambodia",
+        "par": 3
+    },
+    {
+        "start": "Brazil",
+        "end": "Israel",
+        "par": 3
+    },
+    {
+        "start": "Brazil",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Brazil",
+        "end": "Myanmar",
+        "par": 3
+    },
+    {
+        "start": "Brazil",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Brazil",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Bulgaria",
+        "end": "Cambodia",
+        "par": 3
+    },
+    {
+        "start": "Bulgaria",
+        "end": "Israel",
+        "par": 3
+    },
+    {
+        "start": "Bulgaria",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Bulgaria",
+        "end": "Myanmar",
+        "par": 3
+    },
+    {
+        "start": "Bulgaria",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Bulgaria",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Burkina Faso",
+        "end": "Cambodia",
+        "par": 3
+    },
+    {
+        "start": "Burkina Faso",
+        "end": "Czech Republic",
+        "par": 3
+    },
+    {
+        "start": "Burkina Faso",
+        "end": "Japan",
+        "par": 3
+    },
+    {
+        "start": "Burkina Faso",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Burkina Faso",
+        "end": "Mongolia",
+        "par": 3
+    },
+    {
+        "start": "Burkina Faso",
+        "end": "North Korea",
+        "par": 3
+    },
+    {
+        "start": "Burkina Faso",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Burkina Faso",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Burundi",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Cape Verde",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Central African Republic",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Chad",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Chile",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Colombia",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Comoros",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Costa Rica",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Croatia",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Cuba",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Cyprus",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Czech Republic",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Denmark",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Djibouti",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Dominican Republic",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Egypt",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Equatorial Guinea",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Estonia",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Ethiopia",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Finland",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "France",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "French Polynesia",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Gabon",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Georgia",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Germany",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Greece",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Guatemala",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Guinea",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Guinea-Bissau",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Haiti",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Honduras",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Hungary",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Iceland",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Indonesia",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Iran",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Iraq",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Israel",
+        "par": 4
+    },
+    {
+        "start": "Cambodia",
+        "end": "Italy",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Ivory Coast",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Japan",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Jordan",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Kazakhstan",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Kosovo",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Kuwait",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Kyrgyzstan",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Latvia",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Lebanon",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Libya",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Liechtenstein",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Lithuania",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Luxembourg",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Madagascar",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Maldives",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Mali",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Mauritania",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Mexico",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Moldova",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Monaco",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Montenegro",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Morocco",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Mozambique",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Netherlands",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "New Caledonia",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Nicaragua",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Niger",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "North Korea",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "North Macedonia",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Norway",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Oman",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Palestine",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Paraguay",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Peru",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Poland",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Portugal",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Qatar",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Republic of the Congo",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Romania",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "San Marino",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Sao Tome and Principe",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Saudi Arabia",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Senegal",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Serbia",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Slovakia",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Slovenia",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Somalia",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Spain",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Sweden",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Switzerland",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Syria",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Tajikistan",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "The Democratic Republic of Congo",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Togo",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Tunisia",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Turkmenistan",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Türkiye",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Ukraine",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "United Arab Emirates",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Uruguay",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Uzbekistan",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Venezuela",
+        "par": 3
+    },
+    {
+        "start": "Cambodia",
+        "end": "Yemen",
+        "par": 3
+    },
+    {
+        "start": "Cameroon",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Cape Verde",
+        "end": "Israel",
+        "par": 3
+    },
+    {
+        "start": "Cape Verde",
+        "end": "Japan",
+        "par": 3
+    },
+    {
+        "start": "Cape Verde",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Cape Verde",
+        "end": "Myanmar",
+        "par": 3
+    },
+    {
+        "start": "Cape Verde",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Cape Verde",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Cape Verde",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Central African Republic",
+        "end": "Japan",
+        "par": 3
+    },
+    {
+        "start": "Central African Republic",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Central African Republic",
+        "end": "Myanmar",
+        "par": 3
+    },
+    {
+        "start": "Central African Republic",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Central African Republic",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Central African Republic",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Chad",
+        "end": "Czech Republic",
+        "par": 3
+    },
+    {
+        "start": "Chad",
+        "end": "Japan",
+        "par": 3
+    },
+    {
+        "start": "Chad",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Chad",
+        "end": "Mongolia",
+        "par": 3
+    },
+    {
+        "start": "Chad",
+        "end": "North Korea",
+        "par": 3
+    },
+    {
+        "start": "Chad",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Chad",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Chile",
+        "end": "Israel",
+        "par": 3
+    },
+    {
+        "start": "Chile",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Chile",
+        "end": "Malaysia",
+        "par": 3
+    },
+    {
+        "start": "Chile",
+        "end": "Maldives",
+        "par": 3
+    },
+    {
+        "start": "Chile",
+        "end": "Mauritania",
+        "par": 3
+    },
+    {
+        "start": "Chile",
+        "end": "Myanmar",
+        "par": 3
+    },
+    {
+        "start": "Chile",
+        "end": "Oman",
+        "par": 3
+    },
+    {
+        "start": "Chile",
+        "end": "Palestine",
+        "par": 3
+    },
+    {
+        "start": "Chile",
+        "end": "Qatar",
+        "par": 3
+    },
+    {
+        "start": "Chile",
+        "end": "Saudi Arabia",
+        "par": 3
+    },
+    {
+        "start": "Chile",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Chile",
+        "end": "Turkmenistan",
+        "par": 3
+    },
+    {
+        "start": "Chile",
+        "end": "United Arab Emirates",
+        "par": 3
+    },
+    {
+        "start": "Chile",
+        "end": "Uzbekistan",
+        "par": 3
+    },
+    {
+        "start": "Chile",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Chile",
+        "end": "Yemen",
+        "par": 3
+    },
+    {
+        "start": "China",
+        "end": "Israel",
+        "par": 3
+    },
+    {
+        "start": "Colombia",
+        "end": "Israel",
+        "par": 3
+    },
+    {
+        "start": "Colombia",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Colombia",
+        "end": "Malaysia",
+        "par": 3
+    },
+    {
+        "start": "Colombia",
+        "end": "Maldives",
+        "par": 3
+    },
+    {
+        "start": "Colombia",
+        "end": "Mauritania",
+        "par": 3
+    },
+    {
+        "start": "Colombia",
+        "end": "Myanmar",
+        "par": 3
+    },
+    {
+        "start": "Colombia",
+        "end": "Oman",
+        "par": 3
+    },
+    {
+        "start": "Colombia",
+        "end": "Palestine",
+        "par": 3
+    },
+    {
+        "start": "Colombia",
+        "end": "Qatar",
+        "par": 3
+    },
+    {
+        "start": "Colombia",
+        "end": "Saudi Arabia",
+        "par": 3
+    },
+    {
+        "start": "Colombia",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Colombia",
+        "end": "Turkmenistan",
+        "par": 3
+    },
+    {
+        "start": "Colombia",
+        "end": "United Arab Emirates",
+        "par": 3
+    },
+    {
+        "start": "Colombia",
+        "end": "Uzbekistan",
+        "par": 3
+    },
+    {
+        "start": "Colombia",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Colombia",
+        "end": "Yemen",
+        "par": 3
+    },
+    {
+        "start": "Comoros",
+        "end": "Czech Republic",
+        "par": 3
+    },
+    {
+        "start": "Comoros",
+        "end": "Japan",
+        "par": 3
+    },
+    {
+        "start": "Comoros",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Comoros",
+        "end": "Mongolia",
+        "par": 3
+    },
+    {
+        "start": "Comoros",
+        "end": "North Korea",
+        "par": 3
+    },
+    {
+        "start": "Comoros",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Comoros",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Cook Islands",
+        "end": "Israel",
+        "par": 3
+    },
+    {
+        "start": "Costa Rica",
+        "end": "Israel",
+        "par": 3
+    },
+    {
+        "start": "Costa Rica",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Costa Rica",
+        "end": "Malaysia",
+        "par": 3
+    },
+    {
+        "start": "Costa Rica",
+        "end": "Maldives",
+        "par": 3
+    },
+    {
+        "start": "Costa Rica",
+        "end": "Mauritania",
+        "par": 3
+    },
+    {
+        "start": "Costa Rica",
+        "end": "Myanmar",
+        "par": 3
+    },
+    {
+        "start": "Costa Rica",
+        "end": "Oman",
+        "par": 3
+    },
+    {
+        "start": "Costa Rica",
+        "end": "Palestine",
+        "par": 3
+    },
+    {
+        "start": "Costa Rica",
+        "end": "Qatar",
+        "par": 3
+    },
+    {
+        "start": "Costa Rica",
+        "end": "Saudi Arabia",
+        "par": 3
+    },
+    {
+        "start": "Costa Rica",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Costa Rica",
+        "end": "Turkmenistan",
+        "par": 3
+    },
+    {
+        "start": "Costa Rica",
+        "end": "United Arab Emirates",
+        "par": 3
+    },
+    {
+        "start": "Costa Rica",
+        "end": "Uzbekistan",
+        "par": 3
+    },
+    {
+        "start": "Costa Rica",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Costa Rica",
+        "end": "Yemen",
+        "par": 3
+    },
+    {
+        "start": "Croatia",
+        "end": "Israel",
+        "par": 3
+    },
+    {
+        "start": "Croatia",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Croatia",
+        "end": "Myanmar",
+        "par": 3
+    },
+    {
+        "start": "Croatia",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Croatia",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Cuba",
+        "end": "Israel",
+        "par": 3
+    },
+    {
+        "start": "Cuba",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Cuba",
+        "end": "Malaysia",
+        "par": 3
+    },
+    {
+        "start": "Cuba",
+        "end": "Maldives",
+        "par": 3
+    },
+    {
+        "start": "Cuba",
+        "end": "Mauritania",
+        "par": 3
+    },
+    {
+        "start": "Cuba",
+        "end": "Myanmar",
+        "par": 3
+    },
+    {
+        "start": "Cuba",
+        "end": "Oman",
+        "par": 3
+    },
+    {
+        "start": "Cuba",
+        "end": "Palestine",
+        "par": 3
+    },
+    {
+        "start": "Cuba",
+        "end": "Qatar",
+        "par": 3
+    },
+    {
+        "start": "Cuba",
+        "end": "Saudi Arabia",
+        "par": 3
+    },
+    {
+        "start": "Cuba",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Cuba",
+        "end": "Turkmenistan",
+        "par": 3
+    },
+    {
+        "start": "Cuba",
+        "end": "United Arab Emirates",
+        "par": 3
+    },
+    {
+        "start": "Cuba",
+        "end": "Uzbekistan",
+        "par": 3
+    },
+    {
+        "start": "Cuba",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Cuba",
+        "end": "Yemen",
+        "par": 3
+    },
+    {
+        "start": "Cyprus",
+        "end": "Israel",
+        "par": 3
+    },
+    {
+        "start": "Cyprus",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Cyprus",
+        "end": "Myanmar",
+        "par": 3
+    },
+    {
+        "start": "Cyprus",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Cyprus",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Czech Republic",
+        "end": "Djibouti",
+        "par": 3
+    },
+    {
+        "start": "Czech Republic",
+        "end": "Egypt",
+        "par": 3
+    },
+    {
+        "start": "Czech Republic",
+        "end": "Guinea",
+        "par": 3
+    },
+    {
+        "start": "Czech Republic",
+        "end": "Guinea-Bissau",
+        "par": 3
+    },
+    {
+        "start": "Czech Republic",
+        "end": "Indonesia",
+        "par": 3
+    },
+    {
+        "start": "Czech Republic",
+        "end": "Iran",
+        "par": 3
+    },
+    {
+        "start": "Czech Republic",
+        "end": "Iraq",
+        "par": 3
+    },
+    {
+        "start": "Czech Republic",
+        "end": "Israel",
+        "par": 4
+    },
+    {
+        "start": "Czech Republic",
+        "end": "Ivory Coast",
+        "par": 3
+    },
+    {
+        "start": "Czech Republic",
+        "end": "Jordan",
+        "par": 3
+    },
+    {
+        "start": "Czech Republic",
+        "end": "Kuwait",
+        "par": 3
+    },
+    {
+        "start": "Czech Republic",
+        "end": "Lebanon",
+        "par": 3
+    },
+    {
+        "start": "Czech Republic",
+        "end": "Libya",
+        "par": 3
+    },
+    {
+        "start": "Czech Republic",
+        "end": "Malaysia",
+        "par": 3
+    },
+    {
+        "start": "Czech Republic",
+        "end": "Maldives",
+        "par": 3
+    },
+    {
+        "start": "Czech Republic",
+        "end": "Mali",
+        "par": 3
+    },
+    {
+        "start": "Czech Republic",
+        "end": "Mauritania",
+        "par": 3
+    },
+    {
+        "start": "Czech Republic",
+        "end": "Morocco",
+        "par": 3
+    },
+    {
+        "start": "Czech Republic",
+        "end": "Niger",
+        "par": 3
+    },
+    {
+        "start": "Czech Republic",
+        "end": "Oman",
+        "par": 3
+    },
+    {
+        "start": "Czech Republic",
+        "end": "Palestine",
+        "par": 3
+    },
+    {
+        "start": "Czech Republic",
+        "end": "Qatar",
+        "par": 3
+    },
+    {
+        "start": "Czech Republic",
+        "end": "Saudi Arabia",
+        "par": 3
+    },
+    {
+        "start": "Czech Republic",
+        "end": "Senegal",
+        "par": 3
+    },
+    {
+        "start": "Czech Republic",
+        "end": "Somalia",
+        "par": 3
+    },
+    {
+        "start": "Czech Republic",
+        "end": "Sri Lanka",
+        "par": 3
+    },
+    {
+        "start": "Czech Republic",
+        "end": "Syria",
+        "par": 3
+    },
+    {
+        "start": "Czech Republic",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Czech Republic",
+        "end": "Tunisia",
+        "par": 3
+    },
+    {
+        "start": "Czech Republic",
+        "end": "Turkmenistan",
+        "par": 3
+    },
+    {
+        "start": "Czech Republic",
+        "end": "Türkiye",
+        "par": 3
+    },
+    {
+        "start": "Czech Republic",
+        "end": "United Arab Emirates",
+        "par": 3
+    },
+    {
+        "start": "Czech Republic",
+        "end": "Uzbekistan",
+        "par": 3
+    },
+    {
+        "start": "Czech Republic",
+        "end": "Yemen",
+        "par": 3
+    },
+    {
+        "start": "Denmark",
+        "end": "Israel",
+        "par": 3
+    },
+    {
+        "start": "Denmark",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Denmark",
+        "end": "Malaysia",
+        "par": 3
+    },
+    {
+        "start": "Denmark",
+        "end": "Maldives",
+        "par": 3
+    },
+    {
+        "start": "Denmark",
+        "end": "Mauritania",
+        "par": 3
+    },
+    {
+        "start": "Denmark",
+        "end": "Myanmar",
+        "par": 3
+    },
+    {
+        "start": "Denmark",
+        "end": "Oman",
+        "par": 3
+    },
+    {
+        "start": "Denmark",
+        "end": "Palestine",
+        "par": 3
+    },
+    {
+        "start": "Denmark",
+        "end": "Qatar",
+        "par": 3
+    },
+    {
+        "start": "Denmark",
+        "end": "Saudi Arabia",
+        "par": 3
+    },
+    {
+        "start": "Denmark",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Denmark",
+        "end": "Turkmenistan",
+        "par": 3
+    },
+    {
+        "start": "Denmark",
+        "end": "United Arab Emirates",
+        "par": 3
+    },
+    {
+        "start": "Denmark",
+        "end": "Uzbekistan",
+        "par": 3
+    },
+    {
+        "start": "Denmark",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Denmark",
+        "end": "Yemen",
+        "par": 3
+    },
+    {
+        "start": "Djibouti",
+        "end": "Japan",
+        "par": 3
+    },
+    {
+        "start": "Djibouti",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Djibouti",
+        "end": "Mongolia",
+        "par": 3
+    },
+    {
+        "start": "Djibouti",
+        "end": "North Korea",
+        "par": 3
+    },
+    {
+        "start": "Djibouti",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Djibouti",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Dominican Republic",
+        "end": "Israel",
+        "par": 3
+    },
+    {
+        "start": "Dominican Republic",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Dominican Republic",
+        "end": "Malaysia",
+        "par": 3
+    },
+    {
+        "start": "Dominican Republic",
+        "end": "Maldives",
+        "par": 3
+    },
+    {
+        "start": "Dominican Republic",
+        "end": "Mauritania",
+        "par": 3
+    },
+    {
+        "start": "Dominican Republic",
+        "end": "Myanmar",
+        "par": 3
+    },
+    {
+        "start": "Dominican Republic",
+        "end": "Oman",
+        "par": 3
+    },
+    {
+        "start": "Dominican Republic",
+        "end": "Palestine",
+        "par": 3
+    },
+    {
+        "start": "Dominican Republic",
+        "end": "Qatar",
+        "par": 3
+    },
+    {
+        "start": "Dominican Republic",
+        "end": "Saudi Arabia",
+        "par": 3
+    },
+    {
+        "start": "Dominican Republic",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Dominican Republic",
+        "end": "Turkmenistan",
+        "par": 3
+    },
+    {
+        "start": "Dominican Republic",
+        "end": "United Arab Emirates",
+        "par": 3
+    },
+    {
+        "start": "Dominican Republic",
+        "end": "Uzbekistan",
+        "par": 3
+    },
+    {
+        "start": "Dominican Republic",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Dominican Republic",
+        "end": "Yemen",
+        "par": 3
+    },
+    {
+        "start": "Ecuador",
+        "end": "Israel",
+        "par": 3
+    },
+    {
+        "start": "Egypt",
+        "end": "Japan",
+        "par": 3
+    },
+    {
+        "start": "Egypt",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Egypt",
+        "end": "Mongolia",
+        "par": 3
+    },
+    {
+        "start": "Egypt",
+        "end": "North Korea",
+        "par": 3
+    },
+    {
+        "start": "Egypt",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Egypt",
+        "end": "Uruguay",
+        "par": 3
+    },
+    {
+        "start": "Egypt",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "El Salvador",
+        "end": "Israel",
+        "par": 3
+    },
+    {
+        "start": "Equatorial Guinea",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Equatorial Guinea",
+        "end": "Myanmar",
+        "par": 3
+    },
+    {
+        "start": "Equatorial Guinea",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Equatorial Guinea",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Eritrea",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Estonia",
+        "end": "Israel",
+        "par": 3
+    },
+    {
+        "start": "Estonia",
+        "end": "Sri Lanka",
+        "par": 3
+    },
+    {
+        "start": "Estonia",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Eswatini",
+        "end": "Israel",
+        "par": 3
+    },
+    {
+        "start": "Eswatini",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Ethiopia",
+        "end": "Israel",
+        "par": 3
+    },
+    {
+        "start": "Ethiopia",
+        "end": "Japan",
+        "par": 3
+    },
+    {
+        "start": "Ethiopia",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Ethiopia",
+        "end": "Myanmar",
+        "par": 3
+    },
+    {
+        "start": "Ethiopia",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Ethiopia",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Ethiopia",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Federated States of Micronesia",
+        "end": "Israel",
+        "par": 3
+    },
+    {
+        "start": "Fiji",
+        "end": "Israel",
+        "par": 3
+    },
+    {
+        "start": "Finland",
+        "end": "Israel",
+        "par": 3
+    },
+    {
+        "start": "Finland",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Finland",
+        "end": "Myanmar",
+        "par": 3
+    },
+    {
+        "start": "Finland",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Finland",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "France",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "France",
+        "end": "Myanmar",
+        "par": 3
+    },
+    {
+        "start": "France",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "France",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "French Polynesia",
+        "end": "Japan",
+        "par": 3
+    },
+    {
+        "start": "French Polynesia",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "French Polynesia",
+        "end": "Myanmar",
+        "par": 3
+    },
+    {
+        "start": "French Polynesia",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "French Polynesia",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "French Polynesia",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Gabon",
+        "end": "Japan",
+        "par": 3
+    },
+    {
+        "start": "Gabon",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Gabon",
+        "end": "Myanmar",
+        "par": 3
+    },
+    {
+        "start": "Gabon",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Gabon",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Gabon",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Gambia",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Georgia",
+        "end": "Israel",
+        "par": 3
+    },
+    {
+        "start": "Georgia",
+        "end": "Japan",
+        "par": 3
+    },
+    {
+        "start": "Georgia",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Georgia",
+        "end": "Myanmar",
+        "par": 3
+    },
+    {
+        "start": "Georgia",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Georgia",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Georgia",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Germany",
+        "end": "Israel",
+        "par": 3
+    },
+    {
+        "start": "Germany",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Germany",
+        "end": "Myanmar",
+        "par": 3
+    },
+    {
+        "start": "Germany",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Germany",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Ghana",
+        "end": "Israel",
+        "par": 3
+    },
+    {
+        "start": "Ghana",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Greece",
+        "end": "Israel",
+        "par": 3
+    },
+    {
+        "start": "Greece",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Greece",
+        "end": "Myanmar",
+        "par": 3
+    },
+    {
+        "start": "Greece",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Greece",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Grenada",
+        "end": "Israel",
+        "par": 3
+    },
+    {
+        "start": "Guatemala",
+        "end": "Israel",
+        "par": 3
+    },
+    {
+        "start": "Guatemala",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Guatemala",
+        "end": "Malaysia",
+        "par": 3
+    },
+    {
+        "start": "Guatemala",
+        "end": "Maldives",
+        "par": 3
+    },
+    {
+        "start": "Guatemala",
+        "end": "Mauritania",
+        "par": 3
+    },
+    {
+        "start": "Guatemala",
+        "end": "Myanmar",
+        "par": 3
+    },
+    {
+        "start": "Guatemala",
+        "end": "Oman",
+        "par": 3
+    },
+    {
+        "start": "Guatemala",
+        "end": "Palestine",
+        "par": 3
+    },
+    {
+        "start": "Guatemala",
+        "end": "Qatar",
+        "par": 3
+    },
+    {
+        "start": "Guatemala",
+        "end": "Saudi Arabia",
+        "par": 3
+    },
+    {
+        "start": "Guatemala",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Guatemala",
+        "end": "Turkmenistan",
+        "par": 3
+    },
+    {
+        "start": "Guatemala",
+        "end": "United Arab Emirates",
+        "par": 3
+    },
+    {
+        "start": "Guatemala",
+        "end": "Uzbekistan",
+        "par": 3
+    },
+    {
+        "start": "Guatemala",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Guatemala",
+        "end": "Yemen",
+        "par": 3
+    },
+    {
+        "start": "Guinea",
+        "end": "Japan",
+        "par": 3
+    },
+    {
+        "start": "Guinea",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Guinea",
+        "end": "Mongolia",
+        "par": 3
+    },
+    {
+        "start": "Guinea",
+        "end": "North Korea",
+        "par": 3
+    },
+    {
+        "start": "Guinea",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Guinea",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Guinea-Bissau",
+        "end": "Japan",
+        "par": 3
+    },
+    {
+        "start": "Guinea-Bissau",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Guinea-Bissau",
+        "end": "Mongolia",
+        "par": 3
+    },
+    {
+        "start": "Guinea-Bissau",
+        "end": "North Korea",
+        "par": 3
+    },
+    {
+        "start": "Guinea-Bissau",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Guinea-Bissau",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Guyana",
+        "end": "Israel",
+        "par": 3
+    },
+    {
+        "start": "Haiti",
+        "end": "Japan",
+        "par": 3
+    },
+    {
+        "start": "Haiti",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Haiti",
+        "end": "Myanmar",
+        "par": 3
+    },
+    {
+        "start": "Haiti",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Haiti",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Haiti",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Honduras",
+        "end": "Israel",
+        "par": 3
+    },
+    {
+        "start": "Honduras",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Honduras",
+        "end": "Malaysia",
+        "par": 3
+    },
+    {
+        "start": "Honduras",
+        "end": "Maldives",
+        "par": 3
+    },
+    {
+        "start": "Honduras",
+        "end": "Mauritania",
+        "par": 3
+    },
+    {
+        "start": "Honduras",
+        "end": "Myanmar",
+        "par": 3
+    },
+    {
+        "start": "Honduras",
+        "end": "Oman",
+        "par": 3
+    },
+    {
+        "start": "Honduras",
+        "end": "Palestine",
+        "par": 3
+    },
+    {
+        "start": "Honduras",
+        "end": "Qatar",
+        "par": 3
+    },
+    {
+        "start": "Honduras",
+        "end": "Saudi Arabia",
+        "par": 3
+    },
+    {
+        "start": "Honduras",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Honduras",
+        "end": "Turkmenistan",
+        "par": 3
+    },
+    {
+        "start": "Honduras",
+        "end": "United Arab Emirates",
+        "par": 3
+    },
+    {
+        "start": "Honduras",
+        "end": "Uzbekistan",
+        "par": 3
+    },
+    {
+        "start": "Honduras",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Honduras",
+        "end": "Yemen",
+        "par": 3
+    },
+    {
+        "start": "Hungary",
+        "end": "Israel",
+        "par": 3
+    },
+    {
+        "start": "Hungary",
+        "end": "Japan",
+        "par": 3
+    },
+    {
+        "start": "Hungary",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Hungary",
+        "end": "Malaysia",
+        "par": 3
+    },
+    {
+        "start": "Hungary",
+        "end": "Maldives",
+        "par": 3
+    },
+    {
+        "start": "Hungary",
+        "end": "Mauritania",
+        "par": 3
+    },
+    {
+        "start": "Hungary",
+        "end": "Myanmar",
+        "par": 3
+    },
+    {
+        "start": "Hungary",
+        "end": "Oman",
+        "par": 3
+    },
+    {
+        "start": "Hungary",
+        "end": "Palestine",
+        "par": 3
+    },
+    {
+        "start": "Hungary",
+        "end": "Qatar",
+        "par": 3
+    },
+    {
+        "start": "Hungary",
+        "end": "Saudi Arabia",
+        "par": 3
+    },
+    {
+        "start": "Hungary",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Hungary",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Hungary",
+        "end": "Turkmenistan",
+        "par": 3
+    },
+    {
+        "start": "Hungary",
+        "end": "United Arab Emirates",
+        "par": 3
+    },
+    {
+        "start": "Hungary",
+        "end": "Uzbekistan",
+        "par": 3
+    },
+    {
+        "start": "Hungary",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Hungary",
+        "end": "Yemen",
+        "par": 3
+    },
+    {
+        "start": "Iceland",
+        "end": "Israel",
+        "par": 3
+    },
+    {
+        "start": "Iceland",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Iceland",
+        "end": "Malaysia",
+        "par": 3
+    },
+    {
+        "start": "Iceland",
+        "end": "Maldives",
+        "par": 3
+    },
+    {
+        "start": "Iceland",
+        "end": "Mauritania",
+        "par": 3
+    },
+    {
+        "start": "Iceland",
+        "end": "Myanmar",
+        "par": 3
+    },
+    {
+        "start": "Iceland",
+        "end": "Oman",
+        "par": 3
+    },
+    {
+        "start": "Iceland",
+        "end": "Palestine",
+        "par": 3
+    },
+    {
+        "start": "Iceland",
+        "end": "Qatar",
+        "par": 3
+    },
+    {
+        "start": "Iceland",
+        "end": "Saudi Arabia",
+        "par": 3
+    },
+    {
+        "start": "Iceland",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Iceland",
+        "end": "Turkmenistan",
+        "par": 3
+    },
+    {
+        "start": "Iceland",
+        "end": "United Arab Emirates",
+        "par": 3
+    },
+    {
+        "start": "Iceland",
+        "end": "Uzbekistan",
+        "par": 3
+    },
+    {
+        "start": "Iceland",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Iceland",
+        "end": "Yemen",
+        "par": 3
+    },
+    {
+        "start": "India",
+        "end": "Israel",
+        "par": 3
+    },
+    {
+        "start": "Indonesia",
+        "end": "Japan",
+        "par": 3
+    },
+    {
+        "start": "Indonesia",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Indonesia",
+        "end": "Mongolia",
+        "par": 3
+    },
+    {
+        "start": "Indonesia",
+        "end": "North Korea",
+        "par": 3
+    },
+    {
+        "start": "Indonesia",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Indonesia",
+        "end": "Uruguay",
+        "par": 3
+    },
+    {
+        "start": "Indonesia",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Iran",
+        "end": "Japan",
+        "par": 3
+    },
+    {
+        "start": "Iran",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Iran",
+        "end": "Mongolia",
+        "par": 3
+    },
+    {
+        "start": "Iran",
+        "end": "North Korea",
+        "par": 3
+    },
+    {
+        "start": "Iran",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Iran",
+        "end": "Uruguay",
+        "par": 3
+    },
+    {
+        "start": "Iran",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Iraq",
+        "end": "Japan",
+        "par": 3
+    },
+    {
+        "start": "Iraq",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Iraq",
+        "end": "Mongolia",
+        "par": 3
+    },
+    {
+        "start": "Iraq",
+        "end": "North Korea",
+        "par": 3
+    },
+    {
+        "start": "Iraq",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Iraq",
+        "end": "Uruguay",
+        "par": 3
+    },
+    {
+        "start": "Iraq",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Ireland",
+        "end": "Israel",
+        "par": 3
+    },
+    {
+        "start": "Ireland",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Italy",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Jamaica",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Japan",
+        "par": 4
+    },
+    {
+        "start": "Israel",
+        "end": "Kenya",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Kiribati",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Laos",
+        "par": 4
+    },
+    {
+        "start": "Israel",
+        "end": "Latvia",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Lesotho",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Liberia",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Liechtenstein",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Lithuania",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Malawi",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Malta",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Marshall Islands",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Mexico",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Moldova",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Mongolia",
+        "par": 4
+    },
+    {
+        "start": "Israel",
+        "end": "Montenegro",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Mozambique",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Myanmar",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Namibia",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Nauru",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Nepal",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Netherlands",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "New Zealand",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Nicaragua",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Niue",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "North Korea",
+        "par": 4
+    },
+    {
+        "start": "Israel",
+        "end": "Norway",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Palau",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Panama",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Papua New Guinea",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Paraguay",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Peru",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Philippines",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Poland",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Portugal",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Romania",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Russia",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Saint Kitts and Nevis",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Saint Lucia",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Saint Vincent and the Grenadines",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Samoa",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "San Marino",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Sao Tome and Principe",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Singapore",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Slovakia",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Slovenia",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Solomon Islands",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "South Africa",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "South Korea",
+        "par": 4
+    },
+    {
+        "start": "Israel",
+        "end": "Spain",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Sri Lanka",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Suriname",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Sweden",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Taiwan",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Tanzania",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Timor-Leste",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Tonga",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Trinidad and Tobago",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Tuvalu",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Uganda",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Ukraine",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "United States",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Uruguay",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Venezuela",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Vietnam",
+        "par": 4
+    },
+    {
+        "start": "Israel",
+        "end": "Zambia",
+        "par": 3
+    },
+    {
+        "start": "Israel",
+        "end": "Zimbabwe",
+        "par": 3
+    },
+    {
+        "start": "Italy",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Italy",
+        "end": "Myanmar",
+        "par": 3
+    },
+    {
+        "start": "Italy",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Italy",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Ivory Coast",
+        "end": "Japan",
+        "par": 3
+    },
+    {
+        "start": "Ivory Coast",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Ivory Coast",
+        "end": "Mongolia",
+        "par": 3
+    },
+    {
+        "start": "Ivory Coast",
+        "end": "North Korea",
+        "par": 3
+    },
+    {
+        "start": "Ivory Coast",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Ivory Coast",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Japan",
+        "end": "Jordan",
+        "par": 3
+    },
+    {
+        "start": "Japan",
+        "end": "Kuwait",
+        "par": 3
+    },
+    {
+        "start": "Japan",
+        "end": "Lebanon",
+        "par": 3
+    },
+    {
+        "start": "Japan",
+        "end": "Libya",
+        "par": 3
+    },
+    {
+        "start": "Japan",
+        "end": "Liechtenstein",
+        "par": 3
+    },
+    {
+        "start": "Japan",
+        "end": "Madagascar",
+        "par": 3
+    },
+    {
+        "start": "Japan",
+        "end": "Malaysia",
+        "par": 3
+    },
+    {
+        "start": "Japan",
+        "end": "Maldives",
+        "par": 3
+    },
+    {
+        "start": "Japan",
+        "end": "Mali",
+        "par": 3
+    },
+    {
+        "start": "Japan",
+        "end": "Mauritania",
+        "par": 3
+    },
+    {
+        "start": "Japan",
+        "end": "Moldova",
+        "par": 3
+    },
+    {
+        "start": "Japan",
+        "end": "Morocco",
+        "par": 3
+    },
+    {
+        "start": "Japan",
+        "end": "Mozambique",
+        "par": 3
+    },
+    {
+        "start": "Japan",
+        "end": "New Caledonia",
+        "par": 3
+    },
+    {
+        "start": "Japan",
+        "end": "Niger",
+        "par": 3
+    },
+    {
+        "start": "Japan",
+        "end": "North Macedonia",
+        "par": 3
+    },
+    {
+        "start": "Japan",
+        "end": "Oman",
+        "par": 3
+    },
+    {
+        "start": "Japan",
+        "end": "Palestine",
+        "par": 3
+    },
+    {
+        "start": "Japan",
+        "end": "Qatar",
+        "par": 3
+    },
+    {
+        "start": "Japan",
+        "end": "Republic of the Congo",
+        "par": 3
+    },
+    {
+        "start": "Japan",
+        "end": "Romania",
+        "par": 3
+    },
+    {
+        "start": "Japan",
+        "end": "Sao Tome and Principe",
+        "par": 3
+    },
+    {
+        "start": "Japan",
+        "end": "Saudi Arabia",
+        "par": 3
+    },
+    {
+        "start": "Japan",
+        "end": "Senegal",
+        "par": 3
+    },
+    {
+        "start": "Japan",
+        "end": "Serbia",
+        "par": 3
+    },
+    {
+        "start": "Japan",
+        "end": "Somalia",
+        "par": 3
+    },
+    {
+        "start": "Japan",
+        "end": "Sri Lanka",
+        "par": 3
+    },
+    {
+        "start": "Japan",
+        "end": "Switzerland",
+        "par": 3
+    },
+    {
+        "start": "Japan",
+        "end": "Syria",
+        "par": 3
+    },
+    {
+        "start": "Japan",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Japan",
+        "end": "The Democratic Republic of Congo",
+        "par": 3
+    },
+    {
+        "start": "Japan",
+        "end": "Togo",
+        "par": 3
+    },
+    {
+        "start": "Japan",
+        "end": "Tunisia",
+        "par": 3
+    },
+    {
+        "start": "Japan",
+        "end": "Turkmenistan",
+        "par": 3
+    },
+    {
+        "start": "Japan",
+        "end": "Türkiye",
+        "par": 3
+    },
+    {
+        "start": "Japan",
+        "end": "Ukraine",
+        "par": 3
+    },
+    {
+        "start": "Japan",
+        "end": "United Arab Emirates",
+        "par": 3
+    },
+    {
+        "start": "Japan",
+        "end": "Uzbekistan",
+        "par": 3
+    },
+    {
+        "start": "Japan",
+        "end": "Yemen",
+        "par": 3
+    },
+    {
+        "start": "Jordan",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Jordan",
+        "end": "Mongolia",
+        "par": 3
+    },
+    {
+        "start": "Jordan",
+        "end": "North Korea",
+        "par": 3
+    },
+    {
+        "start": "Jordan",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Jordan",
+        "end": "Uruguay",
+        "par": 3
+    },
+    {
+        "start": "Jordan",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Kenya",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Kosovo",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Kosovo",
+        "end": "Mongolia",
+        "par": 3
+    },
+    {
+        "start": "Kosovo",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Kuwait",
+        "end": "Laos",
+        "par": 3
+    },
+    {
+        "start": "Kuwait",
+        "end": "Mongolia",
+        "par": 3
+    },
+    {
+        "start": "Kuwait",
+        "end": "North Korea",
+        "par": 3
+    },
+    {
+        "start": "Kuwait",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Kuwait",
+        "end": "Uruguay",
+        "par": 3
+    },
+    {
+        "start": "Kuwait",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "Latvia",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "Lebanon",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "Libya",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "Liechtenstein",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "Lithuania",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "Luxembourg",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "Madagascar",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "Maldives",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "Mali",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "Mauritania",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "Mexico",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "Moldova",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "Monaco",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "Montenegro",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "Morocco",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "Mozambique",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "New Caledonia",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "Nicaragua",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "Niger",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "North Macedonia",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "Norway",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "Oman",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "Palestine",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "Paraguay",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "Peru",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "Poland",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "Portugal",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "Qatar",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "Republic of the Congo",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "Romania",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "San Marino",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "Sao Tome and Principe",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "Saudi Arabia",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "Senegal",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "Serbia",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "Slovakia",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "Slovenia",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "Somalia",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "Spain",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "Sweden",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "Switzerland",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "Syria",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "The Democratic Republic of Congo",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "Togo",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "Tunisia",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "Turkmenistan",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "Türkiye",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "Ukraine",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "United Arab Emirates",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "Uzbekistan",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "Venezuela",
+        "par": 3
+    },
+    {
+        "start": "Laos",
+        "end": "Yemen",
+        "par": 3
+    },
+    {
+        "start": "Latvia",
+        "end": "Myanmar",
+        "par": 3
+    },
+    {
+        "start": "Latvia",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Latvia",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Lebanon",
+        "end": "Mongolia",
+        "par": 3
+    },
+    {
+        "start": "Lebanon",
+        "end": "North Korea",
+        "par": 3
+    },
+    {
+        "start": "Lebanon",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Lebanon",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Lesotho",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Libya",
+        "end": "Mongolia",
+        "par": 3
+    },
+    {
+        "start": "Libya",
+        "end": "North Korea",
+        "par": 3
+    },
+    {
+        "start": "Libya",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Libya",
+        "end": "Uruguay",
+        "par": 3
+    },
+    {
+        "start": "Libya",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Liechtenstein",
+        "end": "Myanmar",
+        "par": 3
+    },
+    {
+        "start": "Liechtenstein",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Liechtenstein",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Liechtenstein",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Lithuania",
+        "end": "Myanmar",
+        "par": 3
+    },
+    {
+        "start": "Lithuania",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Lithuania",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Luxembourg",
+        "end": "Myanmar",
+        "par": 3
+    },
+    {
+        "start": "Luxembourg",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Luxembourg",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Madagascar",
+        "end": "Myanmar",
+        "par": 3
+    },
+    {
+        "start": "Madagascar",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Madagascar",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Madagascar",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Malawi",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Malaysia",
+        "end": "Mexico",
+        "par": 3
+    },
+    {
+        "start": "Malaysia",
+        "end": "Moldova",
+        "par": 3
+    },
+    {
+        "start": "Malaysia",
+        "end": "Nicaragua",
+        "par": 3
+    },
+    {
+        "start": "Malaysia",
+        "end": "North Korea",
+        "par": 3
+    },
+    {
+        "start": "Malaysia",
+        "end": "Norway",
+        "par": 3
+    },
+    {
+        "start": "Malaysia",
+        "end": "Paraguay",
+        "par": 3
+    },
+    {
+        "start": "Malaysia",
+        "end": "Peru",
+        "par": 3
+    },
+    {
+        "start": "Malaysia",
+        "end": "Poland",
+        "par": 3
+    },
+    {
+        "start": "Malaysia",
+        "end": "Romania",
+        "par": 3
+    },
+    {
+        "start": "Malaysia",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Malaysia",
+        "end": "Sweden",
+        "par": 3
+    },
+    {
+        "start": "Malaysia",
+        "end": "Ukraine",
+        "par": 3
+    },
+    {
+        "start": "Malaysia",
+        "end": "Uruguay",
+        "par": 3
+    },
+    {
+        "start": "Malaysia",
+        "end": "Venezuela",
+        "par": 3
+    },
+    {
+        "start": "Malaysia",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Maldives",
+        "end": "Mexico",
+        "par": 3
+    },
+    {
+        "start": "Maldives",
+        "end": "Moldova",
+        "par": 3
+    },
+    {
+        "start": "Maldives",
+        "end": "Mongolia",
+        "par": 3
+    },
+    {
+        "start": "Maldives",
+        "end": "Nicaragua",
+        "par": 3
+    },
+    {
+        "start": "Maldives",
+        "end": "North Korea",
+        "par": 3
+    },
+    {
+        "start": "Maldives",
+        "end": "Norway",
+        "par": 3
+    },
+    {
+        "start": "Maldives",
+        "end": "Paraguay",
+        "par": 3
+    },
+    {
+        "start": "Maldives",
+        "end": "Peru",
+        "par": 3
+    },
+    {
+        "start": "Maldives",
+        "end": "Poland",
+        "par": 3
+    },
+    {
+        "start": "Maldives",
+        "end": "Romania",
+        "par": 3
+    },
+    {
+        "start": "Maldives",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Maldives",
+        "end": "Sweden",
+        "par": 3
+    },
+    {
+        "start": "Maldives",
+        "end": "Ukraine",
+        "par": 3
+    },
+    {
+        "start": "Maldives",
+        "end": "Uruguay",
+        "par": 3
+    },
+    {
+        "start": "Maldives",
+        "end": "Venezuela",
+        "par": 3
+    },
+    {
+        "start": "Maldives",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Mali",
+        "end": "Mongolia",
+        "par": 3
+    },
+    {
+        "start": "Mali",
+        "end": "North Korea",
+        "par": 3
+    },
+    {
+        "start": "Mali",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Mali",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Malta",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Mauritania",
+        "end": "Mexico",
+        "par": 3
+    },
+    {
+        "start": "Mauritania",
+        "end": "Moldova",
+        "par": 3
+    },
+    {
+        "start": "Mauritania",
+        "end": "Mongolia",
+        "par": 3
+    },
+    {
+        "start": "Mauritania",
+        "end": "Nicaragua",
+        "par": 3
+    },
+    {
+        "start": "Mauritania",
+        "end": "North Korea",
+        "par": 3
+    },
+    {
+        "start": "Mauritania",
+        "end": "Norway",
+        "par": 3
+    },
+    {
+        "start": "Mauritania",
+        "end": "Paraguay",
+        "par": 3
+    },
+    {
+        "start": "Mauritania",
+        "end": "Peru",
+        "par": 3
+    },
+    {
+        "start": "Mauritania",
+        "end": "Poland",
+        "par": 3
+    },
+    {
+        "start": "Mauritania",
+        "end": "Romania",
+        "par": 3
+    },
+    {
+        "start": "Mauritania",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Mauritania",
+        "end": "Sweden",
+        "par": 3
+    },
+    {
+        "start": "Mauritania",
+        "end": "Ukraine",
+        "par": 3
+    },
+    {
+        "start": "Mauritania",
+        "end": "Uruguay",
+        "par": 3
+    },
+    {
+        "start": "Mauritania",
+        "end": "Venezuela",
+        "par": 3
+    },
+    {
+        "start": "Mauritania",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Mauritius",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Mexico",
+        "end": "Myanmar",
+        "par": 3
+    },
+    {
+        "start": "Mexico",
+        "end": "Oman",
+        "par": 3
+    },
+    {
+        "start": "Mexico",
+        "end": "Palestine",
+        "par": 3
+    },
+    {
+        "start": "Mexico",
+        "end": "Qatar",
+        "par": 3
+    },
+    {
+        "start": "Mexico",
+        "end": "Saudi Arabia",
+        "par": 3
+    },
+    {
+        "start": "Mexico",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Mexico",
+        "end": "Turkmenistan",
+        "par": 3
+    },
+    {
+        "start": "Mexico",
+        "end": "United Arab Emirates",
+        "par": 3
+    },
+    {
+        "start": "Mexico",
+        "end": "Uzbekistan",
+        "par": 3
+    },
+    {
+        "start": "Mexico",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Mexico",
+        "end": "Yemen",
+        "par": 3
+    },
+    {
+        "start": "Moldova",
+        "end": "Myanmar",
+        "par": 3
+    },
+    {
+        "start": "Moldova",
+        "end": "Oman",
+        "par": 3
+    },
+    {
+        "start": "Moldova",
+        "end": "Palestine",
+        "par": 3
+    },
+    {
+        "start": "Moldova",
+        "end": "Qatar",
+        "par": 3
+    },
+    {
+        "start": "Moldova",
+        "end": "Saudi Arabia",
+        "par": 3
+    },
+    {
+        "start": "Moldova",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Moldova",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Moldova",
+        "end": "Turkmenistan",
+        "par": 3
+    },
+    {
+        "start": "Moldova",
+        "end": "United Arab Emirates",
+        "par": 3
+    },
+    {
+        "start": "Moldova",
+        "end": "Uzbekistan",
+        "par": 3
+    },
+    {
+        "start": "Moldova",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Moldova",
+        "end": "Yemen",
+        "par": 3
+    },
+    {
+        "start": "Monaco",
+        "end": "Myanmar",
+        "par": 3
+    },
+    {
+        "start": "Monaco",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Monaco",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Mongolia",
+        "end": "Morocco",
+        "par": 3
+    },
+    {
+        "start": "Mongolia",
+        "end": "Niger",
+        "par": 3
+    },
+    {
+        "start": "Mongolia",
+        "end": "Oman",
+        "par": 3
+    },
+    {
+        "start": "Mongolia",
+        "end": "Palestine",
+        "par": 3
+    },
+    {
+        "start": "Mongolia",
+        "end": "Qatar",
+        "par": 3
+    },
+    {
+        "start": "Mongolia",
+        "end": "Saudi Arabia",
+        "par": 3
+    },
+    {
+        "start": "Mongolia",
+        "end": "Senegal",
+        "par": 3
+    },
+    {
+        "start": "Mongolia",
+        "end": "Somalia",
+        "par": 3
+    },
+    {
+        "start": "Mongolia",
+        "end": "Syria",
+        "par": 3
+    },
+    {
+        "start": "Mongolia",
+        "end": "Tunisia",
+        "par": 3
+    },
+    {
+        "start": "Mongolia",
+        "end": "Turkmenistan",
+        "par": 3
+    },
+    {
+        "start": "Mongolia",
+        "end": "Türkiye",
+        "par": 3
+    },
+    {
+        "start": "Mongolia",
+        "end": "United Arab Emirates",
+        "par": 3
+    },
+    {
+        "start": "Mongolia",
+        "end": "Uzbekistan",
+        "par": 3
+    },
+    {
+        "start": "Mongolia",
+        "end": "Yemen",
+        "par": 3
+    },
+    {
+        "start": "Montenegro",
+        "end": "Myanmar",
+        "par": 3
+    },
+    {
+        "start": "Montenegro",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Montenegro",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Morocco",
+        "end": "North Korea",
+        "par": 3
+    },
+    {
+        "start": "Morocco",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Morocco",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Mozambique",
+        "end": "Myanmar",
+        "par": 3
+    },
+    {
+        "start": "Mozambique",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Mozambique",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Mozambique",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Myanmar",
+        "end": "New Caledonia",
+        "par": 3
+    },
+    {
+        "start": "Myanmar",
+        "end": "Nicaragua",
+        "par": 3
+    },
+    {
+        "start": "Myanmar",
+        "end": "North Macedonia",
+        "par": 3
+    },
+    {
+        "start": "Myanmar",
+        "end": "Norway",
+        "par": 3
+    },
+    {
+        "start": "Myanmar",
+        "end": "Paraguay",
+        "par": 3
+    },
+    {
+        "start": "Myanmar",
+        "end": "Peru",
+        "par": 3
+    },
+    {
+        "start": "Myanmar",
+        "end": "Poland",
+        "par": 3
+    },
+    {
+        "start": "Myanmar",
+        "end": "Portugal",
+        "par": 3
+    },
+    {
+        "start": "Myanmar",
+        "end": "Republic of the Congo",
+        "par": 3
+    },
+    {
+        "start": "Myanmar",
+        "end": "Romania",
+        "par": 3
+    },
+    {
+        "start": "Myanmar",
+        "end": "San Marino",
+        "par": 3
+    },
+    {
+        "start": "Myanmar",
+        "end": "Sao Tome and Principe",
+        "par": 3
+    },
+    {
+        "start": "Myanmar",
+        "end": "Serbia",
+        "par": 3
+    },
+    {
+        "start": "Myanmar",
+        "end": "Slovakia",
+        "par": 3
+    },
+    {
+        "start": "Myanmar",
+        "end": "Slovenia",
+        "par": 3
+    },
+    {
+        "start": "Myanmar",
+        "end": "Spain",
+        "par": 3
+    },
+    {
+        "start": "Myanmar",
+        "end": "Sweden",
+        "par": 3
+    },
+    {
+        "start": "Myanmar",
+        "end": "Switzerland",
+        "par": 3
+    },
+    {
+        "start": "Myanmar",
+        "end": "The Democratic Republic of Congo",
+        "par": 3
+    },
+    {
+        "start": "Myanmar",
+        "end": "Togo",
+        "par": 3
+    },
+    {
+        "start": "Myanmar",
+        "end": "Ukraine",
+        "par": 3
+    },
+    {
+        "start": "Myanmar",
+        "end": "Venezuela",
+        "par": 3
+    },
+    {
+        "start": "Netherlands",
+        "end": "Sri Lanka",
+        "par": 3
+    },
+    {
+        "start": "Netherlands",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "New Caledonia",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "New Caledonia",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "New Caledonia",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Nicaragua",
+        "end": "Oman",
+        "par": 3
+    },
+    {
+        "start": "Nicaragua",
+        "end": "Palestine",
+        "par": 3
+    },
+    {
+        "start": "Nicaragua",
+        "end": "Qatar",
+        "par": 3
+    },
+    {
+        "start": "Nicaragua",
+        "end": "Saudi Arabia",
+        "par": 3
+    },
+    {
+        "start": "Nicaragua",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Nicaragua",
+        "end": "Turkmenistan",
+        "par": 3
+    },
+    {
+        "start": "Nicaragua",
+        "end": "United Arab Emirates",
+        "par": 3
+    },
+    {
+        "start": "Nicaragua",
+        "end": "Uzbekistan",
+        "par": 3
+    },
+    {
+        "start": "Nicaragua",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Nicaragua",
+        "end": "Yemen",
+        "par": 3
+    },
+    {
+        "start": "Niger",
+        "end": "North Korea",
+        "par": 3
+    },
+    {
+        "start": "Niger",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Niger",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Nigeria",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "North Korea",
+        "end": "Oman",
+        "par": 3
+    },
+    {
+        "start": "North Korea",
+        "end": "Palestine",
+        "par": 3
+    },
+    {
+        "start": "North Korea",
+        "end": "Qatar",
+        "par": 3
+    },
+    {
+        "start": "North Korea",
+        "end": "Saudi Arabia",
+        "par": 3
+    },
+    {
+        "start": "North Korea",
+        "end": "Senegal",
+        "par": 3
+    },
+    {
+        "start": "North Korea",
+        "end": "Somalia",
+        "par": 3
+    },
+    {
+        "start": "North Korea",
+        "end": "Sri Lanka",
+        "par": 3
+    },
+    {
+        "start": "North Korea",
+        "end": "Syria",
+        "par": 3
+    },
+    {
+        "start": "North Korea",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "North Korea",
+        "end": "Tunisia",
+        "par": 3
+    },
+    {
+        "start": "North Korea",
+        "end": "Turkmenistan",
+        "par": 3
+    },
+    {
+        "start": "North Korea",
+        "end": "Türkiye",
+        "par": 3
+    },
+    {
+        "start": "North Korea",
+        "end": "United Arab Emirates",
+        "par": 3
+    },
+    {
+        "start": "North Korea",
+        "end": "Uzbekistan",
+        "par": 3
+    },
+    {
+        "start": "North Korea",
+        "end": "Yemen",
+        "par": 3
+    },
+    {
+        "start": "North Macedonia",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "North Macedonia",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "North Macedonia",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Norway",
+        "end": "Oman",
+        "par": 3
+    },
+    {
+        "start": "Norway",
+        "end": "Palestine",
+        "par": 3
+    },
+    {
+        "start": "Norway",
+        "end": "Qatar",
+        "par": 3
+    },
+    {
+        "start": "Norway",
+        "end": "Saudi Arabia",
+        "par": 3
+    },
+    {
+        "start": "Norway",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Norway",
+        "end": "Turkmenistan",
+        "par": 3
+    },
+    {
+        "start": "Norway",
+        "end": "United Arab Emirates",
+        "par": 3
+    },
+    {
+        "start": "Norway",
+        "end": "Uzbekistan",
+        "par": 3
+    },
+    {
+        "start": "Norway",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Norway",
+        "end": "Yemen",
+        "par": 3
+    },
+    {
+        "start": "Oman",
+        "end": "Paraguay",
+        "par": 3
+    },
+    {
+        "start": "Oman",
+        "end": "Peru",
+        "par": 3
+    },
+    {
+        "start": "Oman",
+        "end": "Poland",
+        "par": 3
+    },
+    {
+        "start": "Oman",
+        "end": "Romania",
+        "par": 3
+    },
+    {
+        "start": "Oman",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Oman",
+        "end": "Sweden",
+        "par": 3
+    },
+    {
+        "start": "Oman",
+        "end": "Ukraine",
+        "par": 3
+    },
+    {
+        "start": "Oman",
+        "end": "Uruguay",
+        "par": 3
+    },
+    {
+        "start": "Oman",
+        "end": "Venezuela",
+        "par": 3
+    },
+    {
+        "start": "Oman",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Palestine",
+        "end": "Paraguay",
+        "par": 3
+    },
+    {
+        "start": "Palestine",
+        "end": "Peru",
+        "par": 3
+    },
+    {
+        "start": "Palestine",
+        "end": "Poland",
+        "par": 3
+    },
+    {
+        "start": "Palestine",
+        "end": "Romania",
+        "par": 3
+    },
+    {
+        "start": "Palestine",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Palestine",
+        "end": "Sweden",
+        "par": 3
+    },
+    {
+        "start": "Palestine",
+        "end": "Ukraine",
+        "par": 3
+    },
+    {
+        "start": "Palestine",
+        "end": "Uruguay",
+        "par": 3
+    },
+    {
+        "start": "Palestine",
+        "end": "Venezuela",
+        "par": 3
+    },
+    {
+        "start": "Palestine",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Papua New Guinea",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Paraguay",
+        "end": "Qatar",
+        "par": 3
+    },
+    {
+        "start": "Paraguay",
+        "end": "Saudi Arabia",
+        "par": 3
+    },
+    {
+        "start": "Paraguay",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Paraguay",
+        "end": "Turkmenistan",
+        "par": 3
+    },
+    {
+        "start": "Paraguay",
+        "end": "United Arab Emirates",
+        "par": 3
+    },
+    {
+        "start": "Paraguay",
+        "end": "Uzbekistan",
+        "par": 3
+    },
+    {
+        "start": "Paraguay",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Paraguay",
+        "end": "Yemen",
+        "par": 3
+    },
+    {
+        "start": "Peru",
+        "end": "Qatar",
+        "par": 3
+    },
+    {
+        "start": "Peru",
+        "end": "Saudi Arabia",
+        "par": 3
+    },
+    {
+        "start": "Peru",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Peru",
+        "end": "Turkmenistan",
+        "par": 3
+    },
+    {
+        "start": "Peru",
+        "end": "United Arab Emirates",
+        "par": 3
+    },
+    {
+        "start": "Peru",
+        "end": "Uzbekistan",
+        "par": 3
+    },
+    {
+        "start": "Peru",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Peru",
+        "end": "Yemen",
+        "par": 3
+    },
+    {
+        "start": "Philippines",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Poland",
+        "end": "Qatar",
+        "par": 3
+    },
+    {
+        "start": "Poland",
+        "end": "Saudi Arabia",
+        "par": 3
+    },
+    {
+        "start": "Poland",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Poland",
+        "end": "Turkmenistan",
+        "par": 3
+    },
+    {
+        "start": "Poland",
+        "end": "United Arab Emirates",
+        "par": 3
+    },
+    {
+        "start": "Poland",
+        "end": "Uzbekistan",
+        "par": 3
+    },
+    {
+        "start": "Poland",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Poland",
+        "end": "Yemen",
+        "par": 3
+    },
+    {
+        "start": "Portugal",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Portugal",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Qatar",
+        "end": "Romania",
+        "par": 3
+    },
+    {
+        "start": "Qatar",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Qatar",
+        "end": "Sweden",
+        "par": 3
+    },
+    {
+        "start": "Qatar",
+        "end": "Ukraine",
+        "par": 3
+    },
+    {
+        "start": "Qatar",
+        "end": "Uruguay",
+        "par": 3
+    },
+    {
+        "start": "Qatar",
+        "end": "Venezuela",
+        "par": 3
+    },
+    {
+        "start": "Qatar",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Republic of the Congo",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Republic of the Congo",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Republic of the Congo",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Romania",
+        "end": "Saudi Arabia",
+        "par": 3
+    },
+    {
+        "start": "Romania",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Romania",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Romania",
+        "end": "Turkmenistan",
+        "par": 3
+    },
+    {
+        "start": "Romania",
+        "end": "United Arab Emirates",
+        "par": 3
+    },
+    {
+        "start": "Romania",
+        "end": "Uzbekistan",
+        "par": 3
+    },
+    {
+        "start": "Romania",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Romania",
+        "end": "Yemen",
+        "par": 3
+    },
+    {
+        "start": "Rwanda",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Samoa",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "San Marino",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "San Marino",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Sao Tome and Principe",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Sao Tome and Principe",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Sao Tome and Principe",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Saudi Arabia",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Saudi Arabia",
+        "end": "Sweden",
+        "par": 3
+    },
+    {
+        "start": "Saudi Arabia",
+        "end": "Ukraine",
+        "par": 3
+    },
+    {
+        "start": "Saudi Arabia",
+        "end": "Uruguay",
+        "par": 3
+    },
+    {
+        "start": "Saudi Arabia",
+        "end": "Venezuela",
+        "par": 3
+    },
+    {
+        "start": "Saudi Arabia",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Senegal",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Senegal",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Serbia",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Serbia",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Serbia",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Seychelles",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Sierra Leone",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Slovakia",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Slovakia",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Slovenia",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Slovenia",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Somalia",
+        "end": "South Korea",
+        "par": 3
+    },
+    {
+        "start": "Somalia",
+        "end": "Uruguay",
+        "par": 3
+    },
+    {
+        "start": "Somalia",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "South Africa",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "South Korea",
+        "end": "Sri Lanka",
+        "par": 3
+    },
+    {
+        "start": "South Korea",
+        "end": "Switzerland",
+        "par": 3
+    },
+    {
+        "start": "South Korea",
+        "end": "Syria",
+        "par": 3
+    },
+    {
+        "start": "South Korea",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "South Korea",
+        "end": "The Democratic Republic of Congo",
+        "par": 3
+    },
+    {
+        "start": "South Korea",
+        "end": "Togo",
+        "par": 3
+    },
+    {
+        "start": "South Korea",
+        "end": "Tunisia",
+        "par": 3
+    },
+    {
+        "start": "South Korea",
+        "end": "Turkmenistan",
+        "par": 3
+    },
+    {
+        "start": "South Korea",
+        "end": "Türkiye",
+        "par": 3
+    },
+    {
+        "start": "South Korea",
+        "end": "Ukraine",
+        "par": 3
+    },
+    {
+        "start": "South Korea",
+        "end": "United Arab Emirates",
+        "par": 3
+    },
+    {
+        "start": "South Korea",
+        "end": "Uzbekistan",
+        "par": 3
+    },
+    {
+        "start": "South Korea",
+        "end": "Yemen",
+        "par": 3
+    },
+    {
+        "start": "South Sudan",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Spain",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Spain",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Sri Lanka",
+        "end": "Uruguay",
+        "par": 3
+    },
+    {
+        "start": "Sudan",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Sweden",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Sweden",
+        "end": "Turkmenistan",
+        "par": 3
+    },
+    {
+        "start": "Sweden",
+        "end": "United Arab Emirates",
+        "par": 3
+    },
+    {
+        "start": "Sweden",
+        "end": "Uzbekistan",
+        "par": 3
+    },
+    {
+        "start": "Sweden",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Sweden",
+        "end": "Yemen",
+        "par": 3
+    },
+    {
+        "start": "Switzerland",
+        "end": "Thailand",
+        "par": 3
+    },
+    {
+        "start": "Switzerland",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Syria",
+        "end": "Uruguay",
+        "par": 3
+    },
+    {
+        "start": "Syria",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Tanzania",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Thailand",
+        "end": "The Democratic Republic of Congo",
+        "par": 3
+    },
+    {
+        "start": "Thailand",
+        "end": "Togo",
+        "par": 3
+    },
+    {
+        "start": "Thailand",
+        "end": "Ukraine",
+        "par": 3
+    },
+    {
+        "start": "Thailand",
+        "end": "Uruguay",
+        "par": 3
+    },
+    {
+        "start": "Thailand",
+        "end": "Venezuela",
+        "par": 3
+    },
+    {
+        "start": "The Democratic Republic of Congo",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Togo",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Tonga",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Tunisia",
+        "end": "Uruguay",
+        "par": 3
+    },
+    {
+        "start": "Tunisia",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Turkmenistan",
+        "end": "Ukraine",
+        "par": 3
+    },
+    {
+        "start": "Turkmenistan",
+        "end": "Uruguay",
+        "par": 3
+    },
+    {
+        "start": "Turkmenistan",
+        "end": "Venezuela",
+        "par": 3
+    },
+    {
+        "start": "Turkmenistan",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Türkiye",
+        "end": "Uruguay",
+        "par": 3
+    },
+    {
+        "start": "Türkiye",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Uganda",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Ukraine",
+        "end": "United Arab Emirates",
+        "par": 3
+    },
+    {
+        "start": "Ukraine",
+        "end": "Uzbekistan",
+        "par": 3
+    },
+    {
+        "start": "Ukraine",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Ukraine",
+        "end": "Yemen",
+        "par": 3
+    },
+    {
+        "start": "United Arab Emirates",
+        "end": "Uruguay",
+        "par": 3
+    },
+    {
+        "start": "United Arab Emirates",
+        "end": "Venezuela",
+        "par": 3
+    },
+    {
+        "start": "United Arab Emirates",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "United Kingdom",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Uruguay",
+        "end": "Uzbekistan",
+        "par": 3
+    },
+    {
+        "start": "Uruguay",
+        "end": "Yemen",
+        "par": 3
+    },
+    {
+        "start": "Uzbekistan",
+        "end": "Venezuela",
+        "par": 3
+    },
+    {
+        "start": "Uzbekistan",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Vanuatu",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Venezuela",
+        "end": "Vietnam",
+        "par": 3
+    },
+    {
+        "start": "Venezuela",
+        "end": "Yemen",
+        "par": 3
+    },
+    {
+        "start": "Vietnam",
+        "end": "Yemen",
+        "par": 3
+    },
+    {
+        "start": "Vietnam",
+        "end": "Zambia",
+        "par": 3
+    },
+    {
+        "start": "Vietnam",
+        "end": "Zimbabwe",
+        "par": 3
+    }
+]
