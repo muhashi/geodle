@@ -9,6 +9,7 @@ import {
   Text,
   Title,
 } from '@mantine/core';
+import { IconHeart, IconHeartFilled } from '@tabler/icons-react';
 import Cookies from 'js-cookie';
 import ConfettiExplosion from 'react-confetti-blast';
 import CountryChainBestSolutionModal from '../../src/CountryChainBestSolutionModal';
@@ -277,8 +278,32 @@ function ChainGame({
       <Stack align="center" gap={6} w="100%">
         <Group gap="xs" justify="center" wrap="wrap">
           <Badge size="sm">Shortest Path: {puzzle.par}</Badge>
-          <Badge size="sm" variant="light" color={lives > 0 ? 'red' : 'gray'}>
-            Lives: {lives}/{STARTING_LIVES}
+          <Badge
+            size="sm"
+            variant="light"
+            color={lives > 0 ? 'red' : 'gray'}
+            aria-label={`Lives: ${lives}/${STARTING_LIVES}`}
+            title={`Lives: ${lives}/${STARTING_LIVES}`}
+          >
+            <Group gap={2} component="span" wrap="nowrap" align="center">
+              {Array.from({ length: STARTING_LIVES }, (_, index) => (
+                index < lives ? (
+                  <IconHeartFilled
+                    key={index}
+                    size={14}
+                    color="var(--mantine-color-red-6)"
+                    aria-hidden="true"
+                  />
+                ) : (
+                  <IconHeart
+                    key={index}
+                    size={14}
+                    color="var(--mantine-color-gray-5)"
+                    aria-hidden="true"
+                  />
+                )
+              ))}
+            </Group>
           </Badge>
         </Group>
         {!isDone && (
