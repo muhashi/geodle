@@ -16,6 +16,7 @@ import CountryChainBestSolutionModal from '../../src/CountryChainBestSolutionMod
 import CountryChainFacts from '../../src/CountryChainFacts';
 import CountryChainForm from '../../src/CountryChainForm';
 import CountryChainGraph from '../../src/CountryChainGraph';
+import CountryChainInfoModal from '../../src/CountryChainInfoModal';
 import CountryChainShare from '../../src/CountryChainShare';
 import CountryChainStatistics from '../../src/CountryChainStatistics';
 import { loadCountryChainData, type ChainPuzzle, type CountryChainData } from '../../src/countryChainData';
@@ -264,14 +265,7 @@ function ChainGame({
 
     const nextChain = [...chain, guess];
     setChain(nextChain);
-    if (guess === puzzle.end) {
-      setFeedback(null);
-    } else {
-      setFeedback({
-        kind: 'info',
-        text: `${last} → ${guess} via ${sharedLinks.map((link) => link.label).join(', ')}.`,
-      });
-    }
+    setFeedback(null);
   };
 
   return (
@@ -306,6 +300,7 @@ function ChainGame({
               ))}
             </Group>
           </Badge>
+          <CountryChainInfoModal />
         </Group>
         {!isDone && (
           <Text ta="center" c="dimmed">
