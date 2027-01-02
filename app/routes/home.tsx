@@ -167,7 +167,7 @@ function ChainHomeCard({ onClick }: { onClick: () => void }) {
   }
 
   return (
-    <Box w="100%" component={Link} to="/chain" prefetch="render" td="none">
+    <Box w="65%" component={Link} to="/chain" prefetch="render" td="none">
       <HomeActionCard
         title={status === 'in-progress' ? 'Resume Country Chain' : 'Country Chain'}
         subtitle={status === 'in-progress' ? 'Continue where you left off!' : 'Link countries by borders, languages & more'}

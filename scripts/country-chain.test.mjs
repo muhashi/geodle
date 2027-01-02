@@ -99,6 +99,30 @@ test('country chain stats track average links, best links and streak', () => {
   });
 });
 
+test('each country appears at most twice as a start and twice as an end', () => {
+  const startCounts = new Map();
+  const endCounts = new Map();
+  for (const puzzle of puzzles) {
+    startCounts.set(puzzle.start, (startCounts.get(puzzle.start) ?? 0) + 1);
+    endCounts.set(puzzle.end, (endCounts.get(puzzle.end) ?? 0) + 1);
+  }
+  assert.ok([...startCounts.values()].every((count) => count <= 2));
+  assert.ok([...endCounts.values()].every((count) => count <= 2));
+});
+
+test('consecutive puzzles do not share a country', () => {
+  for (let i = 1; i < puzzles.length; i += 1) {
+    const previous = puzzles[i - 1];
+    const current = puzzles[i];
+    assert.ok(
+      ![current.start, current.end].some(
+        (country) => country === previous.start || country === previous.end,
+      ),
+      `Puzzles ${i} and ${i + 1} share a country`,
+    );
+  }
+});
+
 test('daily numbering starts at #1 on Jan 1 2027 and wraps through the puzzle list', () => {
   const launch = getCountryChainDayNumber(new Date(2027, 0, 1, 12));
   const nextDay = getCountryChainDayNumber(new Date(2027, 0, 2, 12));

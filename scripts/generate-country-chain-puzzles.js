@@ -108,19 +108,40 @@ for (let i = pool.length - 1; i >= 0; i--) {
   }
 }
 
+// Keep each country in the start spot at most twice and in the end spot at most twice.
+// When a country appears multiple times in the same spot, the highest par puzzles win.
+pool.sort((a, b) => b.par - a.par);
+const startCounts = new Map();
+const endCounts = new Map();
+const selected = [];
+for (const puzzle of pool) {
+  const startCount = startCounts.get(puzzle.start) ?? 0;
+  const endCount = endCounts.get(puzzle.end) ?? 0;
+  if (startCount >= 2 || endCount >= 2) continue;
+  startCounts.set(puzzle.start, startCount + 1);
+  endCounts.set(puzzle.end, endCount + 1);
+  selected.push(puzzle);
+}
+
+// Shuffle the selected puzzles for the daily order
+for (let i = selected.length - 1; i > 0; i--) {
+  const j = randomInt(i + 1);
+  [selected[i], selected[j]] = [selected[j], selected[i]];
+}
+
 // Build the list, always adding a puzzle that doesn't clash with the last one
 const result = [];
-while (pool.length) {
-  const i = pool.findLastIndex(p => !clashes(result.at(-1), p));
+while (selected.length) {
+  const i = selected.findLastIndex(p => !clashes(result.at(-1), p));
   if (i === -1) break;
-  result.push(pool[i]);
-  pool[i] = pool[pool.length - 1];
-  pool.pop();
+  result.push(selected[i]);
+  selected[i] = selected[selected.length - 1];
+  selected.pop();
 }
 
 // Fit any leftovers into random gaps earlier in the list
 const skipped = [];
-for (const p of pool) {
+for (const p of selected) {
   const gaps = [];
   for (let k = 0; k <= result.length; k++) {
     if (!clashes(result[k - 1], p) && !clashes(p, result[k])) gaps.push(k);
