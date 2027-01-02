@@ -2,9 +2,24 @@ import { Fragment } from 'react';
 import { Badge, Box, Group, Paper, Stack, Text } from '@mantine/core';
 import type { LinkIndex, SharedLink } from './countryChainLinks';
 
-function GraphNode({ country, role }: { country: string; role: string }) {
+function formatList(items: string[], emptyText: string) {
+  return items.length > 0 ? items.join(', ') : emptyText;
+}
+
+function GraphNode({
+  country,
+  role,
+  facts,
+}: {
+  country: string;
+  role: string;
+  facts: ReturnType<LinkIndex['getFacts']>;
+}) {
   const isStart = role === 'Start';
   const isEnd = role === 'End';
+  const currency = facts
+    ? (facts.currencyGroup ? facts.currencyGroup : facts.currencyName) ?? 'N/A'
+    : 'N/A';
 
   return (
     <Paper
@@ -35,6 +50,23 @@ function GraphNode({ country, role }: { country: string; role: string }) {
           {country}
         </Text>
       </Group>
+      {facts && (
+        <Stack gap={2} mt="xs">
+          <Text fz="sm" style={{ overflowWrap: 'anywhere' }}>
+            <strong>Borders:</strong> {formatList(facts.borders, 'None')}
+          </Text>
+          <Text fz="sm" style={{ overflowWrap: 'anywhere' }}>
+            <strong>Official languages:</strong>{' '}
+            {facts.languages.length > 0 ? facts.languages.join(', ') : 'N/A'}
+          </Text>
+          <Text fz="sm">
+            <strong>Religion:</strong> {facts.religion ?? 'N/A'}
+          </Text>
+          <Text fz="sm">
+            <strong>Currency:</strong> {currency}
+          </Text>
+        </Stack>
+      )}
     </Paper>
   );
 }
@@ -111,6 +143,9 @@ export default function CountryChainGraph({
   index: LinkIndex;
 }) {
   const completed = chain.length > 0 && chain[chain.length - 1] === end;
+  const last = chain[chain.length - 1];
+  const secondToLast = chain.length >= 2 ? chain[chain.length - 2] : null;
+  const detailCountries = last === end && secondToLast ? [secondToLast, end] : [last, end];
 
   return (
     <Stack gap={0} w="100%" aria-label="Country chain graph">
@@ -120,13 +155,18 @@ export default function CountryChainGraph({
           <GraphNode
             country={country}
             role={i === 0 ? 'Start' : country === end ? 'End' : `Step ${i}`}
+            facts={detailCountries.includes(country) ? index.getFacts(country) : null}
           />
         </Fragment>
       ))}
       {!completed && (
         <>
           <Box style={{ height: 24 }} aria-hidden="true" />
-          <GraphNode country={end} role="End" />
+          <GraphNode
+            country={end}
+            role="End"
+            facts={detailCountries.includes(end) ? index.getFacts(end) : null}
+          />
         </>
       )}
     </Stack>

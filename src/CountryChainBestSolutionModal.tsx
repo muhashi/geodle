@@ -33,16 +33,11 @@ export default function CountryChainBestSolutionModal({
       }
     >
       <Stack gap="sm">
+        <Text>Note: there may be more than one solution.</Text>
         {!chain ? (
           <Text>No solution found.</Text>
         ) : (
           <>
-            <Text fw={700} style={{ overflowWrap: 'anywhere', wordBreak: 'break-word' }}>
-              {chain.join(' → ')}
-            </Text>
-            <Text c="dimmed" fz="sm">
-              {chain.length - 1} links
-            </Text>
             <Stack gap={0}>
               {chain.map((country, i) => (
                 <Fragment key={`${country}-${i}`}>

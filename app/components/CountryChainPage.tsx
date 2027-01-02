@@ -13,7 +13,6 @@ import { IconHeart, IconHeartFilled } from '@tabler/icons-react';
 import Cookies from 'js-cookie';
 import ConfettiExplosion from 'react-confetti-blast';
 import CountryChainBestSolutionModal from '../../src/CountryChainBestSolutionModal';
-import CountryChainFacts from '../../src/CountryChainFacts';
 import CountryChainForm from '../../src/CountryChainForm';
 import CountryChainGraph from '../../src/CountryChainGraph';
 import CountryChainInfoModal from '../../src/CountryChainInfoModal';
@@ -180,12 +179,6 @@ function ChainGame({
   const linksMade = chain.length - 1;
   const isLost = !solved && lives <= 0;
   const isDone = solved || isLost;
-
-  const detailCountries = useMemo(() => {
-    const last = chain[chain.length - 1];
-    const secondToLast = chain.length >= 2 ? chain[chain.length - 2] : null;
-    return last === puzzle.end && secondToLast ? [secondToLast, puzzle.end] : [last, puzzle.end];
-  }, [chain, puzzle.end]);
 
   useEffect(() => {
     if (typeof document === 'undefined') {
@@ -389,12 +382,6 @@ function ChainGame({
         <CountryChainGraph
           end={puzzle.end}
           chain={chain}
-          index={index}
-        />
-        <CountryChainFacts
-          countries={detailCountries}
-          start={puzzle.start}
-          end={puzzle.end}
           index={index}
         />
       </Stack>
