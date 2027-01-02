@@ -23,6 +23,7 @@ import { loadCountryChainData, type ChainPuzzle, type CountryChainData } from '.
 import { getCountryChainDayNumber, getCountryChainPuzzleIndex } from '../../src/countryChainDate';
 import { buildLinkIndex, type LinkIndex } from '../../src/countryChainLinks';
 import { COUNTRY_CHAIN_PROGRESS_COOKIE } from '../../src/countryChainProgress';
+import { synonyms } from '../../src/country';
 import { formatCountdown, msUntilNextDaily } from '../../src/dailyCountdown';
 import wordlist from '../../src/wordlist';
 import { MoreGamesButton } from './GamePage';
@@ -32,6 +33,19 @@ const STARTING_LIVES = 3;
 const COUNTRY_BY_LOWER = new Map(
   (wordlist as string[]).map((country) => [country.toLowerCase(), country]),
 );
+
+const COUNTRY_BY_SYNONYM = new Map<string, string>();
+for (const [country, aliases] of Object.entries(synonyms as Record<string, string[]>)) {
+  for (const alias of aliases) {
+    const key = alias.toLowerCase();
+    if (!COUNTRY_BY_SYNONYM.has(key)) COUNTRY_BY_SYNONYM.set(key, country);
+  }
+}
+
+function resolveCountry(input: string): string | undefined {
+  const key = input.trim().toLowerCase();
+  return COUNTRY_BY_LOWER.get(key) ?? COUNTRY_BY_SYNONYM.get(key);
+}
 
 type SavedProgress = {
   day?: number;
@@ -238,7 +252,7 @@ function ChainGame({
       return;
     }
 
-    const guess = COUNTRY_BY_LOWER.get(trimmed.toLowerCase());
+    const guess = resolveCountry(trimmed);
     if (!guess) {
       setFeedback({ kind: 'error', text: `"${trimmed}" isn't in the word list. No life lost.` });
       return;
