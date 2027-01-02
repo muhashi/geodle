@@ -27,11 +27,9 @@ export default function CountryChainFacts({
           if (!facts) return null;
 
           const role = country === start ? 'Start' : country === end ? 'End' : null;
-          const currency = facts.currencyName
-            ? facts.currencyGroup && facts.currencyGroup !== facts.currencyName
-              ? `${facts.currencyName} (${facts.currencyGroup})`
-              : facts.currencyName
-            : (facts.currencyGroup ?? 'N/A');
+          const currency = (facts.currencyGroup
+              ? facts.currencyGroup
+              : facts.currencyName) ?? 'N/A';
 
           return (
             <Paper key={country} p="sm">

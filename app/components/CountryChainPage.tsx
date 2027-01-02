@@ -165,9 +165,9 @@ function ChainGame({
   const isDone = solved || isLost;
 
   const detailCountries = useMemo(() => {
-    const countries = [...chain];
-    if (!countries.includes(puzzle.end)) countries.push(puzzle.end);
-    return countries;
+    const last = chain[chain.length - 1];
+    const secondToLast = chain.length >= 2 ? chain[chain.length - 2] : null;
+    return last === puzzle.end && secondToLast ? [secondToLast, puzzle.end] : [last, puzzle.end];
   }, [chain, puzzle.end]);
 
   useEffect(() => {
@@ -276,59 +276,27 @@ function ChainGame({
     <Stack align="center" gap="md" mb="10vh" w="100%">
       <Stack align="center" gap={6} w="100%">
         <Group gap="xs" justify="center" wrap="wrap">
-          <Badge size="sm" variant="light" color="green">
-            Country Chain #{puzzleNumber}
-          </Badge>
-          <Badge size="sm">Par {puzzle.par}</Badge>
+          <Badge size="sm">Shortest Path: {puzzle.par}</Badge>
           <Badge size="sm" variant="light" color={lives > 0 ? 'red' : 'gray'}>
             Lives: {lives}/{STARTING_LIVES}
           </Badge>
         </Group>
-        <Text ta="center" c="dimmed">
-          Link <strong>{puzzle.start}</strong> to <strong>{puzzle.end}</strong> in as few links as possible.
-        </Text>
-        <Text ta="center" fw={600} fz="sm">
+        {!isDone && (
+          <Text ta="center" c="dimmed">
+            Link <strong>{puzzle.start}</strong> to <strong>{puzzle.end}</strong> in as few links as possible.
+          </Text>
+        )}
+        <Text ta="center" fw={600} fz="sm" mt="xs">
           {solved
-            ? `Solved in ${linksMade} links (par ${puzzle.par})!`
+            ? `Solved in ${linksMade} links!`
             : isLost
               ? `Not solved — ${linksMade} link${linksMade === 1 ? '' : 's'} made.`
               : `${linksMade} link${linksMade === 1 ? '' : 's'} so far.`}
         </Text>
       </Stack>
 
-      {!isDone && (
-        <Stack align="center" gap="xs" w="100%">
-          <CountryChainForm onSubmit={handleGuess} />
-          {feedback && (
-            <Text
-              ta="center"
-              c={feedback.kind === 'error' ? 'red' : 'dimmed'}
-              fz="sm"
-              role={feedback.kind === 'error' ? 'alert' : undefined}
-              style={{ maxWidth: 480, overflowWrap: 'anywhere' }}
-            >
-              {feedback.text}
-            </Text>
-          )}
-        </Stack>
-      )}
-
-      <Stack w="100%" maw={520} gap="md" align="center">
-        <CountryChainGraph
-          end={puzzle.end}
-          chain={chain}
-          index={index}
-        />
-        <CountryChainFacts
-          countries={detailCountries}
-          start={puzzle.start}
-          end={puzzle.end}
-          index={index}
-        />
-      </Stack>
-
       {isDone && (
-        <Stack align="center" gap="md" w="100%">
+        <Stack align="center" gap="md" w="100%" mb="xl" mt="lg">
           {solved && (
             <ConfettiExplosion
               style={{ position: 'absolute', top: '50vh', left: '50vw' }}
@@ -336,9 +304,6 @@ function ChainGame({
               force={0.6}
             />
           )}
-          <Text ta="center" c="dimmed">
-            New Country Chain in {countdown}
-          </Text>
           <SimpleGrid cols={2} spacing="md" w="100%" maw={420}>
             <CountryChainShare
               puzzleNumber={puzzleNumber}
@@ -367,6 +332,37 @@ function ChainGame({
           />
         </Stack>
       )}
+
+      {!isDone && (
+        <Stack align="center" gap="xs" w="100%">
+          <CountryChainForm onSubmit={handleGuess} excluded={chain} />
+          {feedback && (
+            <Text
+              ta="center"
+              c={feedback.kind === 'error' ? 'red' : 'dimmed'}
+              fz="sm"
+              role={feedback.kind === 'error' ? 'alert' : undefined}
+              style={{ maxWidth: 480, overflowWrap: 'anywhere' }}
+            >
+              {feedback.text}
+            </Text>
+          )}
+        </Stack>
+      )}
+
+      <Stack w="100%" maw={520} gap="md" align="center">
+        <CountryChainGraph
+          end={puzzle.end}
+          chain={chain}
+          index={index}
+        />
+        <CountryChainFacts
+          countries={detailCountries}
+          start={puzzle.start}
+          end={puzzle.end}
+          index={index}
+        />
+      </Stack>
     </Stack>
   );
 }

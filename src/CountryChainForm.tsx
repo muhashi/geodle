@@ -6,11 +6,13 @@ const SORTED_COUNTRIES: string[] = [...(wordlist as string[])].sort((a, b) => a.
 
 type CountryChainFormProps = {
   onSubmit: (country: string) => void;
+  excluded: string[];
   disabled?: boolean;
 };
 
-function CountryChainForm({ onSubmit, disabled = false }: CountryChainFormProps) {
+function CountryChainForm({ onSubmit, excluded, disabled = false }: CountryChainFormProps) {
   const [value, setValue] = useState('');
+  const availableCountries = SORTED_COUNTRIES.filter((country) => !excluded.includes(country));
 
   return (
     <form
@@ -23,7 +25,7 @@ function CountryChainForm({ onSubmit, disabled = false }: CountryChainFormProps)
     >
       <Group gap="sm" wrap="nowrap" align="center">
         <Autocomplete
-          data={SORTED_COUNTRIES}
+          data={availableCountries}
           value={value}
           onChange={setValue}
           placeholder="Search a country..."
