@@ -11,6 +11,12 @@ const { buildLinkIndex } = await import(pathToFileURL(path.join(root, 'src', 'co
 const { getCountryChainDayNumber, getCountryChainPuzzleIndex } = await import(
   pathToFileURL(path.join(root, 'src', 'countryChainDate.ts')).href
 );
+const {
+  DEFAULT_COUNTRY_CHAIN_STATS,
+  formatCountryChainAverageLinks,
+  normalizeCountryChainStats,
+  recordCountryChainResult,
+} = await import(pathToFileURL(path.join(root, 'src', 'countryChainStats.ts')).href);
 
 const index = buildLinkIndex({
   borders: readJson('country-borders.json'),
@@ -45,6 +51,52 @@ test('solver shortest length equals par for every puzzle', () => {
       .map((m) => `${m.start} -> ${m.end}: expected par ${m.par}, got ${m.shortest}`)
       .join('\n')}`,
   );
+});
+
+test('country chain stats track average links, best links and streak', () => {
+  let stats = recordCountryChainResult(DEFAULT_COUNTRY_CHAIN_STATS, {
+    dayNumber: 1,
+    solved: true,
+    links: 3,
+  });
+  assert.deepEqual(stats, {
+    solved: 1,
+    totalLinks: 3,
+    bestLinks: 3,
+    streak: 1,
+    lastDayNumber: 1,
+  });
+  assert.equal(formatCountryChainAverageLinks(stats), '3');
+
+  stats = recordCountryChainResult(stats, { dayNumber: 2, solved: true, links: 2 });
+  assert.equal(stats.solved, 2);
+  assert.equal(stats.totalLinks, 5);
+  assert.equal(stats.bestLinks, 2);
+  assert.equal(stats.streak, 2);
+  assert.equal(formatCountryChainAverageLinks(stats), '2.5');
+
+  const duplicate = recordCountryChainResult(stats, { dayNumber: 2, solved: true, links: 5 });
+  assert.equal(duplicate, stats, 'same day should not be counted twice');
+
+  stats = recordCountryChainResult(stats, { dayNumber: 4, solved: true, links: 4 });
+  assert.equal(stats.streak, 1, 'gap day resets streak');
+  assert.equal(stats.bestLinks, 2);
+
+  stats = recordCountryChainResult(stats, { dayNumber: 5, solved: false, links: 1 });
+  assert.equal(stats.streak, 0, 'loss resets streak');
+  assert.equal(stats.solved, 3, 'loss is not counted as solved');
+  assert.equal(stats.bestLinks, 2, 'loss does not affect best links');
+
+  stats = recordCountryChainResult(stats, { dayNumber: 6, solved: true, links: 5 });
+  assert.equal(stats.streak, 1);
+
+  assert.deepEqual(normalizeCountryChainStats({ solved: -1, totalLinks: 'bad', bestLinks: 2.9 }), {
+    solved: 0,
+    totalLinks: 0,
+    bestLinks: 2,
+    streak: 0,
+    lastDayNumber: 0,
+  });
 });
 
 test('daily numbering starts at #1 on Jan 1 2027 and wraps through the puzzle list', () => {

@@ -157,7 +157,7 @@ function ChainHomeCard({ onClick }: { onClick: () => void }) {
       <Box w="100%">
         <HomeActionCard
           title="Country Chain"
-          subtitle={`New chain in ${countdown}`}
+          subtitle={`New round in ${countdown}`}
           badge={badge}
           onClick={onClick}
           disabled

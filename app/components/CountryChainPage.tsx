@@ -17,6 +17,7 @@ import CountryChainFacts from '../../src/CountryChainFacts';
 import CountryChainForm from '../../src/CountryChainForm';
 import CountryChainGraph from '../../src/CountryChainGraph';
 import CountryChainShare from '../../src/CountryChainShare';
+import CountryChainStatistics from '../../src/CountryChainStatistics';
 import { loadCountryChainData, type ChainPuzzle, type CountryChainData } from '../../src/countryChainData';
 import { getCountryChainDayNumber, getCountryChainPuzzleIndex } from '../../src/countryChainDate';
 import { buildLinkIndex, type LinkIndex } from '../../src/countryChainLinks';
@@ -313,7 +314,7 @@ function ChainGame({
         )}
         <Text ta="center" fw={600} fz="sm" mt="xs">
           {solved
-            ? `Solved in ${linksMade} links!`
+            ? `Solved in ${linksMade} links!${linksMade === puzzle.par ? ' Amazing work, you found the shortest path!' : ''}`
             : isLost
               ? `Not solved — ${linksMade} link${linksMade === 1 ? '' : 's'} made.`
               : `${linksMade} link${linksMade === 1 ? '' : 's'} so far.`}
@@ -347,12 +348,12 @@ function ChainGame({
             </Button>
             <MoreGamesButton />
           </SimpleGrid>
+          <CountryChainStatistics dayNumber={puzzleNumber} links={linksMade} solved={solved} />
           <CountryChainBestSolutionModal
             opened={bestSolutionOpened}
             onClose={() => setBestSolutionOpened(false)}
             start={puzzle.start}
             end={puzzle.end}
-            par={puzzle.par}
             index={index}
           />
         </Stack>

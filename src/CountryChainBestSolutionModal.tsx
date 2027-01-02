@@ -7,14 +7,12 @@ export default function CountryChainBestSolutionModal({
   onClose,
   start,
   end,
-  par,
   index,
 }: {
   opened: boolean;
   onClose: () => void;
   start: string;
   end: string;
-  par: number;
   index: LinkIndex;
 }) {
   const chain = useMemo(
