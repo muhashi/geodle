@@ -20,11 +20,11 @@ import CountryChainShare from '../../src/CountryChainShare';
 import { loadCountryChainData, type ChainPuzzle, type CountryChainData } from '../../src/countryChainData';
 import { getCountryChainDayNumber, getCountryChainPuzzleIndex } from '../../src/countryChainDate';
 import { buildLinkIndex, type LinkIndex } from '../../src/countryChainLinks';
+import { COUNTRY_CHAIN_PROGRESS_COOKIE } from '../../src/countryChainProgress';
 import { formatCountdown, msUntilNextDaily } from '../../src/dailyCountdown';
 import wordlist from '../../src/wordlist';
 import { MoreGamesButton } from './GamePage';
 
-const CHAIN_PROGRESS_COOKIE = 'countryChainProgress';
 const STARTING_LIVES = 3;
 
 const COUNTRY_BY_LOWER = new Map(
@@ -178,7 +178,7 @@ function ChainGame({
     }
 
     try {
-      const raw = Cookies.get(CHAIN_PROGRESS_COOKIE);
+      const raw = Cookies.get(COUNTRY_CHAIN_PROGRESS_COOKIE);
       if (raw) {
         const saved = JSON.parse(raw) as SavedProgress;
         if (
@@ -210,14 +210,14 @@ function ChainGame({
     if (!hasLoadedSavedGame || typeof document === 'undefined') return;
     try {
       Cookies.set(
-        CHAIN_PROGRESS_COOKIE,
-        JSON.stringify({ day: puzzleNumber, chain, lives }),
+        COUNTRY_CHAIN_PROGRESS_COOKIE,
+        JSON.stringify({ day: puzzleNumber, chain, lives, solved }),
         { expires: 2 },
       );
     } catch {
       // Storage can be unavailable; gameplay still works in memory.
     }
-  }, [chain, lives, puzzleNumber, hasLoadedSavedGame]);
+  }, [chain, lives, puzzleNumber, solved, hasLoadedSavedGame]);
 
   useEffect(() => {
     if (!isDone) return undefined;

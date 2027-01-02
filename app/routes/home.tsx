@@ -3,6 +3,7 @@ import Cookies from "js-cookie";
 import { useEffect, useState, type ReactNode } from "react";
 import { Link, useNavigate } from "react-router";
 import { correctCountry, dayNumber } from "../../src/country";
+import { getCountryChainStatus, type CountryChainStatus } from "../../src/countryChainProgress";
 import { formatCountdown, msUntilNextDaily } from "../../src/dailyCountdown";
 import { Footer as FooterView } from "../../src/Footer";
 import { MoreGamesButton } from "../components/GamePage";
@@ -131,6 +132,52 @@ function DailyHomeCard({ onClick }: { onClick: () => void }) {
   );
 }
 
+function ChainHomeCard({ onClick }: { onClick: () => void }) {
+  const [status, setStatus] = useState<CountryChainStatus>('new');
+  const [countdown, setCountdown] = useState(() => formatCountdown(msUntilNextDaily()));
+
+  useEffect(() => {
+    setStatus(getCountryChainStatus());
+  }, []);
+
+  useEffect(() => {
+    if (status !== 'done') return undefined;
+    const id = setInterval(() => {
+      const nextStatus = getCountryChainStatus();
+      if (nextStatus !== 'done') setStatus(nextStatus);
+      setCountdown(formatCountdown(msUntilNextDaily()));
+    }, 1000);
+    return () => clearInterval(id);
+  }, [status]);
+
+  const badge = <Badge size="xs" color="yellow" variant="light" tt="none">Beta</Badge>;
+
+  if (status === 'done') {
+    return (
+      <Box w="100%">
+        <HomeActionCard
+          title="Country Chain"
+          subtitle={`New chain in ${countdown}`}
+          badge={badge}
+          onClick={onClick}
+          disabled
+        />
+      </Box>
+    );
+  }
+
+  return (
+    <Box w="100%" component={Link} to="/chain" prefetch="render" td="none">
+      <HomeActionCard
+        title={status === 'in-progress' ? 'Resume Country Chain' : 'Country Chain'}
+        subtitle={status === 'in-progress' ? 'Continue where you left off!' : 'Link countries by borders, languages & more'}
+        badge={badge}
+        onClick={onClick}
+      />
+    </Box>
+  );
+}
+
 export default function Home() {
   const navigate = useNavigate();
   return (
@@ -146,14 +193,7 @@ export default function Home() {
             <HomeActionCard title="Quick Play" subtitle="Unlimited practice!" onClick={() => navigate('/random')} />
           </Box>
         </Group>
-        <Box w="100%" component={Link} to="/chain" prefetch="render" td="none">
-          <HomeActionCard
-            title="Country Chain"
-            subtitle="Link countries by borders, languages & more"
-            badge={<Badge size="xs" color="yellow" variant="light" tt="none">Beta</Badge>}
-            onClick={() => navigate('/chain')}
-          />
-        </Box>
+        <ChainHomeCard onClick={() => navigate('/chain')} />
       </Stack>
 
       <Stack align="center" gap="md">
