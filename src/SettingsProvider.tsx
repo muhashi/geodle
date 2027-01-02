@@ -15,7 +15,9 @@ function useLocalStorageState<T>(key: string, defaultValue: T) {
     if (typeof window === 'undefined') return;
     try {
       window.localStorage.setItem(key, JSON.stringify(state));
-    } catch {}
+    } catch {
+      // Ignore storage errors and continue with in-memory settings.
+    }
   }, [key, state]);
 
   return [state, setState] as const;

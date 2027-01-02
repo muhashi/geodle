@@ -4,7 +4,6 @@ import populationData from './data/country-by-population.json';
 import religionData from './data/country-by-religion.json';
 import surfaceAreaData from './data/country-by-surface-area.json';
 import temperatureCelsiusData from './data/country-by-yearly-average-temperature.json';
-import bordersData from './data/country-borders.json';
 import wordlist from './wordlist';
 import { formatPopulation } from './helpers';
 
@@ -49,13 +48,6 @@ function getData(countryName: string) {
     surfaceArea,
     country: countryName,
   };
-}
-
-const borders = bordersData as Partial<Record<string, string[]>>;
-
-// Each border relationship is only listed once, so if country A borders country B, then country B will not list country A as a border.
-export function areBordering(a: string, b: string): boolean {
-  return (borders[a]?.includes(b) || borders[b]?.includes(a)) ?? false;
 }
 
 // Returns a string of description for the country

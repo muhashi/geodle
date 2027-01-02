@@ -23,11 +23,11 @@
     "react-confetti-blast": "^1.0.2",
     "react-dom": "^19.3.0",
     "react-router": "^8.3.1",
-    "typescript": "^7.0.2",
     "vite": "^8.3.0"
   },
   "scripts": {
     "predeploy": "npm run build",
+    "test": "node --test scripts/country-chain.test.mjs",
     "lint": "eslint src --ext .js,.jsx,.ts,.tsx",
     "typecheck": "react-router typegen && tsc",
     "start": "react-router dev",
@@ -59,6 +59,8 @@
     "country-json": "^2.3.0",
     "eslint": "^10.11.0",
     "eslint-plugin-react-hooks": "^7.1.1",
-    "globals": "^17.12.0"
+    "globals": "^17.12.0",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.79.0"
   }
 }

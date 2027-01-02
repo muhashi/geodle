@@ -16,6 +16,7 @@ import SettingsProvider, { useSettings } from "../src/SettingsProvider";
 import theme, { themeResolver } from "../src/theme";
 import TitleLogo from "../src/Title";
 import { dayNumber } from "../src/country";
+import { getCountryChainDayNumber } from "../src/countryChainDate";
 import "@fontsource-variable/public-sans";
 import "@fontsource-variable/public-sans/wght-italic.css";
 import "../src/index.css";
@@ -168,14 +169,18 @@ function LogoButton({ onClick }: { onClick: () => void }) {
   );
 }
 
-function HeaderPill({ mode }: { mode: "daily" | "random" }) {
+function HeaderPill({ mode }: { mode: "daily" | "random" | "chain" }) {
   const isMobile = useMediaQuery('(max-width: 450px)');
   const isXsMobile = useMediaQuery('(max-width: 400px)');
   const dailyPillText = isXsMobile ? `#${dayNumber}` : `Daily #${dayNumber}`;
+  if (mode === 'chain') {
+    const chainDayNumber = getCountryChainDayNumber();
+    return <Badge size={isMobile ? 'xs' : 'md'}>{isMobile ? `Chain #${chainDayNumber}` : `Country Chain #${chainDayNumber}`}</Badge>;
+  }
   return <Badge size={isMobile ? 'xs' : 'md'}>{mode === 'daily' ? dailyPillText : 'Random'}</Badge>;
 }
 
-function Header({ onLogoClick, mode }: { onLogoClick: () => void; mode: "daily" | "random" | null }) {
+function Header({ onLogoClick, mode }: { onLogoClick: () => void; mode: "daily" | "random" | "chain" | null }) {
   const [menuOpened, { toggle: toggleMenu, close: closeMenu }] = useDisclosure(false);
   const [displaySettings, setDisplaySettings] = useState(false);
   const badge = mode && (<HeaderPill mode={mode} />);
@@ -211,9 +216,10 @@ function AppLayout() {
   const themeMantine = useMantineTheme();
   const pathname = location.pathname;
   // headerMode derived from pathname like before
-  let headerMode: "daily" | "random" | null = null;
+  let headerMode: "daily" | "random" | "chain" | null = null;
   if (pathname.startsWith('/daily')) headerMode = 'daily';
   else if (pathname.startsWith('/random')) headerMode = 'random';
+  else if (pathname.startsWith('/chain')) headerMode = 'chain';
 
   const verticalAdRefreshKey = pathname;
 

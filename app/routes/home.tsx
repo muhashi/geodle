@@ -1,8 +1,9 @@
-import { Box, Group, Stack, Text, UnstyledButton } from "@mantine/core";
+import { Badge, Box, Group, Stack, Text, UnstyledButton } from "@mantine/core";
 import Cookies from "js-cookie";
-import { useEffect, useState } from "react";
+import { useEffect, useState, type ReactNode } from "react";
 import { Link, useNavigate } from "react-router";
 import { correctCountry, dayNumber } from "../../src/country";
+import { formatCountdown, msUntilNextDaily } from "../../src/dailyCountdown";
 import { Footer as FooterView } from "../../src/Footer";
 import { MoreGamesButton } from "../components/GamePage";
 import type { Route } from "./+types/home";
@@ -38,33 +39,20 @@ function getDailyStatus(): DailyStatus {
   }
 }
 
-function msUntilNextDaily(): number {
-  const next = new Date();
-  next.setHours(24, 0, 0, 0);
-  return next.getTime() - Date.now();
-}
-
-function formatCountdown(ms: number): string {
-  const totalSeconds = Math.max(0, Math.floor(ms / 1000));
-  const hours = Math.floor(totalSeconds / 3600);
-  const minutes = Math.floor((totalSeconds % 3600) / 60);
-  const seconds = totalSeconds % 60;
-  const pad = (n: number) => n.toString().padStart(2, '0');
-  return `${pad(hours)}:${pad(minutes)}:${pad(seconds)}`;
-}
-
 function HomeActionCard({
   title,
   subtitle,
   onClick,
   emphasized,
   disabled,
+  badge,
 }: {
   title: string;
   subtitle: string;
   onClick: () => void;
   emphasized?: boolean;
   disabled?: boolean;
+  badge?: ReactNode;
 }) {
   return (
     <UnstyledButton
@@ -88,9 +76,12 @@ function HomeActionCard({
         cursor: disabled ? 'not-allowed' : 'pointer',
       }}
     >
-      <Text fw={700} fz="lg" c={disabled ? 'dimmed' : (emphasized ? 'white' : 'ink')}>
-        {title}
-      </Text>
+      <Group gap={6} justify="center" align="center" wrap="wrap">
+        <Text fw={700} fz="lg" c={disabled ? 'dimmed' : (emphasized ? 'white' : 'ink')}>
+          {title}
+        </Text>
+        {badge}
+      </Group>
       <Text fz="xs" c={disabled ? 'dimmed' : (emphasized ? 'ink.1' : 'dimmed')} style={{ fontVariantNumeric: 'tabular-nums' }}>
         {subtitle}
       </Text>
@@ -155,6 +146,14 @@ export default function Home() {
             <HomeActionCard title="Quick Play" subtitle="Unlimited practice!" onClick={() => navigate('/random')} />
           </Box>
         </Group>
+        <Box w="100%" component={Link} to="/chain" prefetch="render" td="none">
+          <HomeActionCard
+            title="Country Chain"
+            subtitle="Link countries by borders, languages & more"
+            badge={<Badge size="xs" color="yellow" variant="light" tt="none">Beta</Badge>}
+            onClick={() => navigate('/chain')}
+          />
+        </Box>
       </Stack>
 
       <Stack align="center" gap="md">

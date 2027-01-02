@@ -388,8 +388,9 @@ function Results({
   isAreaMiles: boolean;
   isMobile?: boolean;
 }) {
+  const mediaIsMobile = useMediaQuery('(max-width: 600px)');
   if (guessesData.length === 0) return null;
-  const mobile = isMobile || useMediaQuery('(max-width: 600px)');
+  const mobile = isMobile || mediaIsMobile;
 
   if (mobile) {
     return <MobileResults guessesData={guessesData} correctData={correctData} isTempFahrenheit={isTempFahrenheit} isAreaMiles={isAreaMiles} />;
