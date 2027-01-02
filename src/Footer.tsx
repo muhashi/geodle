@@ -264,6 +264,13 @@ export function UpdatesPage({ onBack }: { onBack: () => void }) {
   return (
     <StaticPage title="Updates" onBack={onBack}>
       <Update
+        date="Jan 2, 2027"
+        lines={[
+          "Add beta of new game mode: Country Chain!",
+          "Update most populous religions to reflect latest census data: <ul><li>Eritrea: Christianity → Islam</li><li>Netherlands: Christianity → No religion</li><li>New Zealand: Christianity → No religion</li><li>Nigeria: Christianity → Islam</li></ul>",
+        ]}
+      />
+      <Update
         date="Dec 31, 2026"
         lines={[
           "Update temperature to show as correct if within 2°C of the mystery country's temperature.",
